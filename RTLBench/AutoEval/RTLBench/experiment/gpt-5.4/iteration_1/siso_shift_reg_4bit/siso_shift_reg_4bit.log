@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error Test case 3 at cycle           3: Input=1110, Output=0, Expected=1
+Exist Function Error
+tb_siso_shift_reg_4bit.v:101: $finish called at 210000 (1ps)

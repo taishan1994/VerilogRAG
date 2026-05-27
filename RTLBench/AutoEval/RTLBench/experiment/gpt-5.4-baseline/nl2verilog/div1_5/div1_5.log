@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at time 25000: Expected clk_out=0 after reset, got 1
+Exist Function Error
+tb_div1_5.v:95: $finish called at 135000 (1ps)

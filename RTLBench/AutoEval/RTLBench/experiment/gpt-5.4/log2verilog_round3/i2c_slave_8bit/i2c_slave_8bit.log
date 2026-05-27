@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test 1 failed: Input=8'hA5, Output=Zz, Expected=8'hA5
+Test 2 failed: Expected no change (8'hA5), Output=Zz
+Test 3 failed: Input=8'hC3, Output=Zz, Expected=8'hC3
+Test 4 failed: Expected no change (8'hC3), Output=Zz
+Exist Function Error
+tb_i2c_slave_8bit.v:102: $finish called at 12400000 (1ps)

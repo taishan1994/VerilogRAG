@@ -1,0 +1,28 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time=0: rst=1, trigger=0, pulse=0
+Time=20000: rst=0, trigger=1, pulse=0
+Time=25000: rst=0, trigger=1, pulse=1
+Time=35000: rst=0, trigger=1, pulse=0
+Time=40000: rst=0, trigger=0, pulse=0
+Time=60000: rst=0, trigger=1, pulse=0
+Time=65000: rst=0, trigger=1, pulse=1
+Time=75000: rst=0, trigger=1, pulse=0
+Time=90000: rst=0, trigger=0, pulse=0
+Time=110000: rst=0, trigger=1, pulse=0
+Time=115000: rst=0, trigger=1, pulse=1
+Time=120000: rst=0, trigger=0, pulse=1
+Time=125000: rst=0, trigger=0, pulse=0
+Time=130000: rst=0, trigger=1, pulse=0
+Time=135000: rst=0, trigger=1, pulse=1
+Error: Test case 3 failed - Input: trigger=1, Output: pulse=1, Expected: pulse=0
+Time=140000: rst=0, trigger=0, pulse=1
+Time=145000: rst=0, trigger=0, pulse=0
+Time=160000: rst=0, trigger=1, pulse=0
+Time=165000: rst=0, trigger=1, pulse=1
+Time=170000: rst=1, trigger=1, pulse=0
+Time=180000: rst=0, trigger=0, pulse=0
+Exist Function Error
+tb_single_pulse_generator.v:104: $finish called at 200000 (1ps)

@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test Case 4 - Timeout should clear after one clock
+Input: en=1, rst=0
+Output: 1
+Expected: 0
+Exist Function Error
+tb_watchdog_16bit.v:93: $finish called at 1320940000 (1ps)

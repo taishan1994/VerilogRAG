@@ -1,0 +1,8 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Warning not triggered at cycle 5
+Error: Alarm not triggered at cycle 10
+Exist Function Error
+tb_smoke_detector_controller.v:104: $finish called at 175000 (1ps)

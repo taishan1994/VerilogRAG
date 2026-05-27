@@ -1,0 +1,12 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+VCD info: dumpfile crc8_tb.vcd opened for output.
+Error at test case 1: Input=0xff, Output=0xf3, Expected=0xf7
+Error at test case 2: Input=0x55, Output=0x7b, Expected=0x8c
+Error at test case 3: Input=0xaa, Output=0x39, Expected=0x3e
+Error in multi-byte test: Output=0x2b, Expected=0xd8
+Error: CRC changed when disabled, got 0x2b
+Exist Function Error
+tb_crc8.v:114: $finish called at 140000 (1ps)

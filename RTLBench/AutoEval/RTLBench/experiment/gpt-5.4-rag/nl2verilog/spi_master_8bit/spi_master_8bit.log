@@ -1,0 +1,24 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+SCLK negedge at time                    0
+SCLK posedge at time                75000, MOSI=1
+SCLK negedge at time               115000
+SCLK posedge at time               155000, MOSI=0
+SCLK negedge at time               195000
+Error [Test 1]: CS should be high after transmission. Got 0, expected 1
+SCLK posedge at time               235000, MOSI=1
+SCLK negedge at time               275000
+SCLK posedge at time               315000, MOSI=0
+SCLK negedge at time               355000
+SCLK posedge at time               395000, MOSI=1
+SCLK negedge at time               435000
+Error [Test 2]: CS should be high after transmission. Got 0, expected 1
+SCLK posedge at time               475000, MOSI=0
+Error [Test 3]: All outputs should be idle when SPI disabled. Got cs=0, sclk=1, mosi=0
+SCLK negedge at time               515000
+Exist Function Error
+SCLK posedge at time               605000, MOSI=1
+SCLK negedge at time               645000
+tb_spi_master_8bit.v:104: $finish called at 660000 (1ps)

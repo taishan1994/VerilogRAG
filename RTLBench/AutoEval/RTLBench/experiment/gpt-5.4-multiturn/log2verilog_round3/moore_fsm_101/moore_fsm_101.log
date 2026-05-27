@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at t=50000: in=1, out=1, expected=0
+Error at t=70000: in=1, out=0, expected=1
+Error at t=90000: in=1, out=1, expected=0
+Exist Function Error
+tb_moore_fsm_101.v:142: $finish called at 160000 (1ps)

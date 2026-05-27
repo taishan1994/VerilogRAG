@@ -1,0 +1,8 @@
+## Syntax Result:
+array_multiplier_4bit.v:69: syntax error
+array_multiplier_4bit.v:69: error: Syntax error in continuous assignment
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

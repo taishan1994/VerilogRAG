@@ -1,0 +1,12 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 3 - Inputs: rst=0, sensor=1, tx_en=1
+       Output: tx=0, sleep=0, Expected: tx=1, sleep=0
+Error: Test case 4 - Inputs: rst=0, sensor=1, tx_en=0
+       Output: tx=0, sleep=0, Expected: tx=0, sleep=1
+Error: Test case 5 - Inputs: rst=0, sensor=0, tx_en=0
+       Output: tx=0, sleep=0, Expected: tx=0, sleep=1
+Exist Function Error
+tb_iot_node_controller.v:105: $finish called at 70000 (1ps)

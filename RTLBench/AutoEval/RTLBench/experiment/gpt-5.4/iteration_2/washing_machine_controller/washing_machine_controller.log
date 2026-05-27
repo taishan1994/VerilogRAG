@@ -1,0 +1,27 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time = 0: state = 00, wash = 0, rinse = 0, spin = 0
+Time = 35000: state = 01, wash = 1, rinse = 0, spin = 0
+Time = 55000: state = 10, wash = 0, rinse = 1, spin = 0
+Time = 65000: state = 11, wash = 0, rinse = 0, spin = 1
+Time = 75000: state = 00, wash = 0, rinse = 0, spin = 0
+Time = 2065000: state = 01, wash = 1, rinse = 0, spin = 0
+Time = 2105000: state = 10, wash = 0, rinse = 1, spin = 0
+Time = 2125000: state = 11, wash = 0, rinse = 0, spin = 1
+Time = 2145000: state = 00, wash = 0, rinse = 0, spin = 0
+Time = 6095000: state = 01, wash = 1, rinse = 0, spin = 0
+Time = 6155000: state = 10, wash = 0, rinse = 1, spin = 0
+Time = 6185000: state = 11, wash = 0, rinse = 0, spin = 1
+Time = 6215000: state = 00, wash = 0, rinse = 0, spin = 0
+Time = 12125000: state = 01, wash = 1, rinse = 0, spin = 0
+Time = 12165000: state = 10, wash = 0, rinse = 1, spin = 0
+Time = 12185000: state = 11, wash = 0, rinse = 0, spin = 1
+Time = 12205000: state = 00, wash = 0, rinse = 0, spin = 0
+Time = 16155000: state = 01, wash = 1, rinse = 0, spin = 0
+Time = 16195000: state = 10, wash = 0, rinse = 1, spin = 0
+Time = 16215000: state = 11, wash = 0, rinse = 0, spin = 1
+Time = 16235000: state = 00, wash = 0, rinse = 0, spin = 0
+No Function Error
+tb_washing_machine_controller.v:141: $finish called at 16670000 (1ps)

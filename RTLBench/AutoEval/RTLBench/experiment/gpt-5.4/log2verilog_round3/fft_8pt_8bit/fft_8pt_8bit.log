@@ -1,0 +1,8 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at output 0: Input (127, 0), Expected (127, 0), Got (0, 0)
+Error at output 0: Input (127, 0), Expected (127, 0), Got (0, 0)
+Exist Function Error
+tb_fft_8pt_8bit.v:139: $finish called at 440000 (1ps)

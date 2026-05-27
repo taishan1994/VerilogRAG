@@ -1,0 +1,39 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at time 10000: After reset - q = 0001, expected = ace1
+Error at time 20000: q = 0002, expected = 59c3
+Error at time 30000: q = 0004, expected = b387
+Error at time 40000: q = 0008, expected = 670f
+Error at time 50000: q = 0010, expected = ce1e
+Error at time 60000: q = 0020, expected = 9c3c
+Error at time 70000: q = 0040, expected = 3879
+Error at time 80000: q = 0080, expected = 70f2
+Error at time 90000: q = 0100, expected = e1e4
+Error at time 100000: q = 0200, expected = c3c8
+Error at time 110000: q = 0400, expected = 8791
+Error at time 120000: q = 0801, expected = 0f22
+Error at time 130000: q = 1002, expected = 1e45
+Error at time 140000: q = 2005, expected = 3c8a
+Error at time 150000: q = 400b, expected = 7915
+Error at time 160000: q = 8016, expected = f22a
+Error at time 170000: q = 002d, expected = e455
+Error at time 180000: q = 005a, expected = c8ab
+Error at time 190000: q = 00b4, expected = 9157
+Error at time 200000: q = 0168, expected = 22ae
+Error at time 210000: q = 02d0, expected = 455d
+Error at time 220000: q = 05a0, expected = 8abb
+Error at time 230000: q = 0b41, expected = 1577
+Error at time 240000: q = 1682, expected = 2aee
+Error at time 250000: q = 2d04, expected = 55dd
+Error at time 260000: q = 5a08, expected = abba
+Error at time 270000: q = b411, expected = 5774
+Error at time 280000: q = 6822, expected = aee8
+Error at time 290000: q = d045, expected = 5dd1
+Error at time 300000: q = a08a, expected = bba2
+Error at time 310000: q = 4114, expected = 7745
+Error at time 320000: q = 8228, expected = ee8b
+Error at time 330000: q = 0451, expected = dd17
+Exist Function Error
+tb_lfsr_16bit.v:71: $finish called at 330000 (1ps)

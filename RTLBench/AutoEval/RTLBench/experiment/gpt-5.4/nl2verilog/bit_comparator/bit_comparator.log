@@ -1,0 +1,16 @@
+## Syntax Result:
+tb_bit_comparator.v:20: warning: Port 3 (gt) of bit_comparator expects 1 bits, got 3.
+tb_bit_comparator.v:20:        : Padding 2 high bits of the expression.
+tb_bit_comparator.v:20: warning: Port 4 (eq) of bit_comparator expects 1 bits, got 3.
+tb_bit_comparator.v:20:        : Padding 2 high bits of the expression.
+tb_bit_comparator.v:20: warning: Port 5 (lt) of bit_comparator expects 1 bits, got 3.
+tb_bit_comparator.v:20:        : Padding 2 high bits of the expression.
+Exist Syntax Error
+
+## Function Result:
+Error in Test 1: a=0, b=0, gt=000 (exp:000), eq=001 (exp:111), lt=000 (exp:000)
+Error in Test 2: a=0, b=1, gt=000 (exp:000), eq=000 (exp:000), lt=001 (exp:111)
+Error in Test 3: a=1, b=0, gt=001 (exp:111), eq=000 (exp:000), lt=000 (exp:000)
+Error in Test 4: a=1, b=1, gt=000 (exp:000), eq=001 (exp:111), lt=000 (exp:000)
+Exist Function Error
+tb_bit_comparator.v:78: $finish called at 40000 (1ps)

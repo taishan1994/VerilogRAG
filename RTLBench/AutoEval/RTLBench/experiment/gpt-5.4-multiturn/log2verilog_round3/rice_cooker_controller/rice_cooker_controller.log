@@ -1,0 +1,24 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 2 - COOK mode failed
+Input: mode=00, start=0
+Expected: heater=1, keep_warm=0, done=0
+Got: heater=0, keep_warm=0, done=0
+Error: Transition to WARMING state failed
+Expected: heater=0, keep_warm=1, done=0
+Got: heater=0, keep_warm=0, done=0
+Error: Transition to FINISHED state failed
+Expected: heater=0, keep_warm=0, done=1
+Got: heater=0, keep_warm=0, done=0
+Error: Test case 3 - PORRIDGE mode failed
+Input: mode=10, start=0
+Expected: heater=1, keep_warm=0, done=0
+Got: heater=0, keep_warm=1, done=0
+Error: Test case 4 - WARMING mode failed
+Input: mode=01, start=0
+Expected: heater=0, keep_warm=1, done=0
+Got: heater=0, keep_warm=0, done=0
+Exist Function Error
+tb_rice_cooker_controller.v:135: $finish called at 170000 (1ps)

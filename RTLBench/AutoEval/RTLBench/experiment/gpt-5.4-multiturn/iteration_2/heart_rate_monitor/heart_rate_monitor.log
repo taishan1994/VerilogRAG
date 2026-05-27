@@ -1,0 +1,15 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 failed - Input: 60 pulses/min
+       Expected: bpm=60, alert=0
+       Got:      bpm=  0, alert=1
+Error: Test case 2 failed - Input: 30 pulses/min
+       Expected: bpm=30, alert=1
+       Got:      bpm=  0, alert=1
+Error: Test case 3 failed - Input: 130 pulses/min
+       Expected: bpm=130, alert=1
+       Got:      bpm=  0, alert=1
+Exist Function Error
+tb_heart_rate_monitor.v:109: $finish called at 235930000 (1ps)

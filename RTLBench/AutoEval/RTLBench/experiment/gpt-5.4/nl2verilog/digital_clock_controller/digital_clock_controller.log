@@ -1,0 +1,13 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Normal counting failed after 1 minute. Got hour=01, minute=00, expected hour=00, minute=01
+Error: Minute adjustment failed. Got minute=01, expected minute=06
+Error: Hour adjustment failed. Got hour=06, expected hour=03
+Error: Reserved adjustment (adj=11) modified time. Got hour=06, minute=05, expected hour=03, minute=06
+Error: Minute adjustment rollover failed. Got hour=10, minute=01, expected hour=00, minute=00
+Error: Hour adjustment rollover failed. Got hour=10, minute=25, expected hour=00, minute=00
+Error: 23:59 to 00:00 rollover failed. Got hour=11, minute=23, expected hour=00, minute=00
+Exist Function Error
+tb_digital_clock_controller.v:194: $finish called at 2395000 (1ps)

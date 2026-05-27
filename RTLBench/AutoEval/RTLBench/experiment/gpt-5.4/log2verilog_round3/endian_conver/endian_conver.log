@@ -1,0 +1,11 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Input a=1010, b=0101 | Expected c=0101, d=1010 | Got c=1010, d=0101
+Error: Input a=1100, b=0011 | Expected c=0011, d=1100 | Got c=1100, d=0011
+Error: Input a=0001, b=1000 | Expected c=1000, d=0001 | Got c=0001, d=1000
+Error: Input a=1011, b=1101 | Expected c=1101, d=1011 | Got c=1011, d=1101
+Error: Input a=0110, b=1001 | Expected c=0000, d=0000 | Got c=0110, d=1001
+Exist Function Error
+tb_endian_conver.v:116: $finish called at 102000 (1ps)

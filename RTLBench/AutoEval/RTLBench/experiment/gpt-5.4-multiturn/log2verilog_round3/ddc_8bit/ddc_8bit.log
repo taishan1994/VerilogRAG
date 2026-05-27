@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error case 2: Input=-128, Expected i=-90, q=-90, Got i=166, q=166
+Exist Function Error
+tb_ddc_8bit.v:110: $finish called at 166000 (1ps)

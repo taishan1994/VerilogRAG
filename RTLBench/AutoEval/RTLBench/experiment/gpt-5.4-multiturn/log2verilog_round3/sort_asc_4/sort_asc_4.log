@@ -1,0 +1,18 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error Case 5.2: Inputs 1,13,6,13
+Expected: 1,6,13,13
+Got: 1,1,6,13
+Error Case 5.4: Inputs 5,10,5,7
+Expected: 5,5,7,10
+Got: 5,7,10,10
+Error Case 5.5: Inputs 2,15,2,14
+Expected: 2,2,14,15
+Got: 2,14,15,15
+Error Case 5.9: Inputs 6,3,13,3
+Expected: 3,3,6,13
+Got: 3,6,13,13
+Exist Function Error
+tb_sort_asc_4.v:130: $finish called at 140000 (1ps)

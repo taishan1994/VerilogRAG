@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 failed. Input pass=1010, unlock=1. Output open=0, error=0. Expected open=1, error=0
+Error: Test case 2b failed. Input pass=1010, unlock=1. Output open=0, error=0. Expected open=1, error=0
+Error: Test case 4 failed. Input pass=1010, unlock=1. Output open=0, error=0. Expected open=1, error=0
+Exist Function Error
+tb_smart_door_lock.v:114: $finish called at 250000 (1ps)

@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_or_gate.v:71: $finish called at 50000 (1ps)

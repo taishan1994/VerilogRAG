@@ -1,0 +1,9 @@
+## Syntax Result:
+tb_cnn_accelerator.v:1: error: Variable declaration in unnamed block requires SystemVerilog.
+tb_cnn_accelerator.v:1: error: Variable declaration in unnamed block requires SystemVerilog.
+tb_cnn_accelerator.v:1: error: Variable declaration in unnamed block requires SystemVerilog.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error case 2: Input = 11111111111, Output = 111111111111111, Expected = 111111111110100
+Error case 3: Input = 10101010101, Output = 101010101011011, Expected = 101010101010000
+Error case 5: Input = 00101110101, Output = 001011101011000, Expected = 001011101011100
+Exist Function Error
+tb_rs_encoder_15_11.v:77: $finish called at 50000 (1ps)

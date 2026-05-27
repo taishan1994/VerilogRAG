@@ -1,0 +1,30 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 0 failed
+Input angle: 0000
+Output sin: 0001, Expected sin: 0000
+Output cos: 8002, Expected cos: 136e
+Error: Test case 1 failed
+Input angle: 2000
+Output sin: 5a84, Expected sin: 0ccf
+Output cos: 5a81, Expected cos: 0ccf
+Error: Test case 2 failed
+Input angle: 4000
+Output sin: 8000, Expected sin: 136e
+Output cos: fffb, Expected cos: 0000
+Error: Test case 3 failed
+Input angle: 6000
+Output sin: 5a7d, Expected sin: 0ccf
+Output cos: a57c, Expected cos: f331
+Error: Test case 4 failed
+Input angle: e000
+Output sin: a581, Expected sin: f331
+Output cos: 5a86, Expected cos: 0ccf
+Error: Test case 5 failed
+Input angle: 3fff
+Output sin: 8002, Expected sin: 136e
+Output cos: 0001, Expected cos: 0002
+Exist Function Error
+tb_cordic_16bit.v:106: $finish called at 1295000 (1ps)

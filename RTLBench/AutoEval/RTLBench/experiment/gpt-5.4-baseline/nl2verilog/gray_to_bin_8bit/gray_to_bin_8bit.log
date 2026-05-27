@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_gray_to_bin_8bit.v:57: $finish called at 2660000 (1ps)

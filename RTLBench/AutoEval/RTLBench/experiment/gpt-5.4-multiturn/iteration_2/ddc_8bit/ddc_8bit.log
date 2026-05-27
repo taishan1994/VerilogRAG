@@ -1,0 +1,12 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error case 2: Input=-128, Expected i=-90, q=-90, Got i=166, q=166
+Error case 6: Dynamic input=149, Expected i=104, q=104, Got i=180, q=180
+Error case 6: Dynamic input=130, Expected i=91, q=91, Got i=167, q=167
+Error case 6: Dynamic input=159, Expected i=111, q=111, Got i=187, q=187
+Error case 6: Dynamic input=225, Expected i=158, q=158, Got i=234, q=234
+Error case 6: Dynamic input=210, Expected i=147, q=147, Got i=223, q=223
+Exist Function Error
+tb_ddc_8bit.v:110: $finish called at 166000 (1ps)

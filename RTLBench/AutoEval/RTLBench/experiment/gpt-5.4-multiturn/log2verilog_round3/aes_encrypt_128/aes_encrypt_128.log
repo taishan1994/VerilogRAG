@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test 1 warning: Encryption took 11 cycles, expected <= 10
+Test 2 warning: Encryption took 11 cycles, expected <= 10
+Test 3 warning: Encryption took 11 cycles, expected <= 10
+No Function Error
+tb_aes_encrypt_128.v:134: $finish called at 605000 (1ps)

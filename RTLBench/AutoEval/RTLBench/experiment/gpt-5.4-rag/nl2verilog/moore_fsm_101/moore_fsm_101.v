@@ -1,0 +1,78 @@
+module moore_fsm_101 (
+    clk,
+    rst,
+    in,
+    out
+);
+
+    input  clk;
+    input  rst;
+    input  in;
+    output reg out;
+
+    // State encoding for Moore FSM
+    parameter S0  = 2'b00, // Initial state
+              S1  = 2'b01, // Detected '1'
+              S10 = 2'b10, // Detected '10'
+              S101= 2'b11; // Detected '101' -> output asserted
+
+    reg [1:0] current_state;
+    reg [1:0] next_state;
+
+    // Sequential logic: state register
+    always @(posedge clk or posedge rst) begin
+        if (rst)
+            current_state <= S0;
+        else
+            current_state <= next_state;
+    end
+
+    // Combinational logic: next-state decoding
+    always @(current_state or in) begin
+        case (current_state)
+            S0: begin
+                if (in)
+                    next_state = S1;
+                else
+                    next_state = S0;
+            end
+
+            S1: begin
+                if (in)
+                    next_state = S1;
+                else
+                    next_state = S10;
+            end
+
+            S10: begin
+                if (in)
+                    next_state = S101;
+                else
+                    next_state = S0;
+            end
+
+            S101: begin
+                if (in)
+                    next_state = S1;
+                else
+                    next_state = S10;
+            end
+
+            default: begin
+                next_state = S0;
+            end
+        endcase
+    end
+
+    // Combinational logic: Moore output depends only on current state
+    always @(current_state) begin
+        case (current_state)
+            S0:   out = 1'b0;
+            S1:   out = 1'b0;
+            S10:  out = 1'b0;
+            S101: out = 1'b1;
+            default: out = 1'b0;
+        endcase
+    end
+
+endmodule

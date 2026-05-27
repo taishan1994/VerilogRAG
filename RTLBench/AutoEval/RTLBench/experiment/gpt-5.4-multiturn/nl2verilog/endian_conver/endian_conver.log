@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Input a=0000, b=0000 | Expected c=0000, d=0000 | Got c=xxxx, d=xxxx
+Exist Function Error
+tb_endian_conver.v:116: $finish called at 102000 (1ps)

@@ -1,0 +1,14 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 3 failed
+Inputs: rst=0, switch=0, light_sensor=1
+Output: light_on=1, level=000
+Expected: light_on=1, level=001
+Error: Test case 4 failed
+Inputs: rst=0, switch=0, light_sensor=1
+Output: light_on=1, level=000
+Expected: light_on=1, level=010
+Exist Function Error
+tb_smart_light_controller.v:130: $finish called at 171000 (1ps)

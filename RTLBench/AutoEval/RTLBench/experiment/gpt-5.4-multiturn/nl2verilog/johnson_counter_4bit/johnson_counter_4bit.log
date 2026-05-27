@@ -1,0 +1,14 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at step 0: Input rst=0, Output q=0001, Expected q=0000
+Error at step 1: Input rst=0, Output q=0011, Expected q=1000
+Error at step 2: Input rst=0, Output q=0111, Expected q=1100
+Error at step 3: Input rst=0, Output q=1111, Expected q=1110
+Error at step 4: Input rst=0, Output q=1110, Expected q=1111
+Error at step 5: Input rst=0, Output q=1100, Expected q=0111
+Error at step 6: Input rst=0, Output q=1000, Expected q=0011
+Error at step 7: Input rst=0, Output q=0000, Expected q=0001
+Exist Function Error
+tb_johnson_counter_4bit.v:76: $finish called at 100000 (1ps)

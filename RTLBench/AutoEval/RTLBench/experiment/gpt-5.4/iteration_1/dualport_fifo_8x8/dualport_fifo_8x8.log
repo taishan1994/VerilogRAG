@@ -1,0 +1,26 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: FIFO should be full. empty=0, full=0
+Error: Read data mismatch. Expected=10, Got=00
+Error: Read data mismatch. Expected=11, Got=10
+Error: Read data mismatch. Expected=12, Got=11
+Error: Read data mismatch. Expected=13, Got=12
+Error: Read data mismatch. Expected=14, Got=13
+Error: Read data mismatch. Expected=15, Got=14
+Error: Read data mismatch. Expected=16, Got=15
+Error: Read data mismatch. Expected=17, Got=16
+Error: FIFO should be empty. empty=0, full=0
+Error: FIFO should have 1 item. empty=1, full=0
+Error: Read data mismatch. Expected=aa, Got=17
+Error: Read data mismatch after write when full. Expected=20, Got=aa
+Error: Read data mismatch after write when full. Expected=21, Got=20
+Error: Read data mismatch after write when full. Expected=22, Got=21
+Error: Read data mismatch after write when full. Expected=23, Got=22
+Error: Read data mismatch after write when full. Expected=24, Got=23
+Error: Read data mismatch after write when full. Expected=25, Got=24
+Error: Read data mismatch after write when full. Expected=26, Got=25
+Error: Read data mismatch after write when full. Expected=27, Got=26
+Exist Function Error
+tb_dualport_fifo_8x8.v:170: $finish called at 895000 (1ps)

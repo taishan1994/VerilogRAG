@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_xor_gate.v:64: $finish called at 100000 (1ps)

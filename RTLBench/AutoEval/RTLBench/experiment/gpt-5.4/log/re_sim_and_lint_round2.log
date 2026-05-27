@@ -1,0 +1,651 @@
+[2026-04-03 12:02:27] [Info] Total Designs: 160
+[2026-04-03 12:02:27] [Resume] Completed designs: 0
+[2026-04-03 12:02:27] [Resume] Remaining designs: 160
+[2026-04-03 12:02:27] --------------------------------------------------------------------------------
+[2026-04-03 12:02:27] [Info] Processing design: fft_8pt_8bit (1/160)
+[2026-04-03 12:02:27] [Info] Running simulation
+[2026-04-03 12:02:27] [Info] Running Lint
+[2026-04-03 12:02:27] [Info] Running Score
+[2026-04-03 12:02:34] [Info] Processing design: aes_encrypt_128 (2/160)
+[2026-04-03 12:02:34] [Info] Running simulation
+[2026-04-03 12:02:34] [Info] Running Lint
+[2026-04-03 12:02:34] [Info] Running Score
+[2026-04-03 12:02:41] [Info] Processing design: sort_asc_4 (3/160)
+[2026-04-03 12:02:41] [Info] Running simulation
+[2026-04-03 12:02:41] [Info] Running Lint
+[2026-04-03 12:02:41] [Info] Running Score
+[2026-04-03 12:02:48] [Info] Processing design: spi_master_32bit (4/160)
+[2026-04-03 12:02:48] [Info] Running simulation
+[2026-04-03 12:02:48] [Info] Running Lint
+[2026-04-03 12:02:48] [Info] Running Score
+[2026-04-03 12:02:54] [Info] Processing design: ddc_32bit (5/160)
+[2026-04-03 12:02:54] [Info] Running simulation
+[2026-04-03 12:02:56] [Info] Running Lint
+[2026-04-03 12:02:56] [Info] Running Score
+[2026-04-03 12:03:05] [Info] Processing design: async_fifo_8x8 (6/160)
+[2026-04-03 12:03:05] [Info] Running simulation
+[2026-04-03 12:03:05] [Info] Running Lint
+[2026-04-03 12:03:05] [Info] Running Score
+[2026-04-03 12:03:14] [Info] Processing design: uart_tx_32bit (7/160)
+[2026-04-03 12:03:14] [Info] Running simulation
+[2026-04-03 12:03:14] [Info] Running Lint
+[2026-04-03 12:03:14] [Info] Running Score
+[2026-04-03 12:03:20] [Info] Processing design: spi_master_16bit (8/160)
+[2026-04-03 12:03:20] [Info] Running simulation
+[2026-04-03 12:03:20] [Info] Running Lint
+[2026-04-03 12:03:20] [Info] Running Score
+[2026-04-03 12:03:27] [Info] Processing design: encoder_4to2 (9/160)
+[2026-04-03 12:03:27] [Info] Running simulation
+[2026-04-03 12:03:27] [Info] Running Lint
+[2026-04-03 12:03:27] [Info] Running Score
+[2026-04-03 12:03:32] [Info] Processing design: or_clock_gating (10/160)
+[2026-04-03 12:03:32] [Info] Running simulation
+[2026-04-03 12:03:32] [Info] Running Lint
+[2026-04-03 12:03:32] [Info] Running Score
+[2026-04-03 12:03:37] [Info] Processing design: half_adder (11/160)
+[2026-04-03 12:03:37] [Info] Running simulation
+[2026-04-03 12:03:37] [Info] Running Lint
+[2026-04-03 12:03:37] [Info] Running Score
+[2026-04-03 12:03:38] [Info] Processing design: i2c_master_8bit (12/160)
+[2026-04-03 12:03:38] [Info] Running simulation
+[2026-04-03 12:03:39] [Info] Running Lint
+[2026-04-03 12:03:39] [Info] Running Score
+[2026-04-03 12:03:49] [Info] Processing design: ring_counter_16bit (13/160)
+[2026-04-03 12:03:49] [Info] Running simulation
+[2026-04-03 12:03:49] [Info] Running Lint
+[2026-04-03 12:03:49] [Info] Running Score
+[2026-04-03 12:03:58] [Info] Processing design: fan_controller (14/160)
+[2026-04-03 12:03:58] [Info] Running simulation
+[2026-04-03 12:03:58] [Info] Running Lint
+[2026-04-03 12:03:58] [Info] Running Score
+[2026-04-03 12:04:04] [Info] Processing design: lcm_8bit (15/160)
+[2026-04-03 12:04:04] [Info] Running simulation
+[2026-04-03 12:04:04] [Info] Running Lint
+[2026-04-03 12:04:04] [Info] Running Score
+[2026-04-03 12:04:11] [Info] Processing design: siso_shift_reg_4bit (16/160)
+[2026-04-03 12:04:11] [Info] Running simulation
+[2026-04-03 12:04:11] [Info] Running Lint
+[2026-04-03 12:04:11] [Info] Running Score
+[2026-04-03 12:04:18] [Info] Processing design: async_reset_sync_release (17/160)
+[2026-04-03 12:04:19] [Info] Running simulation
+[2026-04-03 12:04:19] [Info] Running Lint
+[2026-04-03 12:04:19] [Info] Running Score
+[2026-04-03 12:04:25] [Info] Processing design: sync_fsm_110 (18/160)
+[2026-04-03 12:04:25] [Info] Running simulation
+[2026-04-03 12:04:26] [Info] Running Lint
+[2026-04-03 12:04:26] [Info] Running Score
+[2026-04-03 12:04:32] [Info] Processing design: multicycle_multiplier_16bit (19/160)
+[2026-04-03 12:04:32] [Info] Running simulation
+[2026-04-03 12:04:32] [Info] Running Lint
+[2026-04-03 12:04:32] [Info] Running Score
+[2026-04-03 12:04:38] [Info] Processing design: fp_adder_32bit (20/160)
+[2026-04-03 12:04:38] [Info] Running simulation
+[2026-04-03 12:04:38] [Info] Running Lint
+[2026-04-03 12:04:38] [Info] Running Score
+[2026-04-03 12:04:44] [Info] Processing design: pipeline_fft_8pt (21/160)
+[2026-04-03 12:04:44] [Info] Running simulation
+[2026-04-03 12:04:44] [Info] Running Lint
+[2026-04-03 12:04:44] [Info] Running Score
+[2026-04-03 12:04:53] [Info] Processing design: cnn_accelerator (22/160)
+[2026-04-03 12:04:53] [Info] Running simulation
+[2026-04-03 12:04:53] [Info] Running Lint
+[2026-04-03 12:04:53] [Info] Running Score
+[2026-04-03 12:04:59] [Info] Processing design: signed_divider_8bit (23/160)
+[2026-04-03 12:04:59] [Info] Running simulation
+[2026-04-03 12:04:59] [Info] Running Lint
+[2026-04-03 12:04:59] [Info] Running Score
+[2026-04-03 12:05:05] [Info] Processing design: or_gate_32bit (24/160)
+[2026-04-03 12:05:05] [Info] Running simulation
+[2026-04-03 12:05:05] [Info] Running Lint
+[2026-04-03 12:05:05] [Info] Running Score
+[2026-04-03 12:05:10] [Info] Processing design: tmr_voter_8bit (25/160)
+[2026-04-03 12:05:10] [Info] Running simulation
+[2026-04-03 12:05:10] [Info] Running Lint
+[2026-04-03 12:05:10] [Info] Running Score
+[2026-04-03 12:05:17] [Info] Processing design: multicycle_divider_16bit (26/160)
+[2026-04-03 12:05:17] [Info] Running simulation
+[2026-04-03 12:05:19] [Info] Running Lint
+[2026-04-03 12:05:19] [Info] Running Score
+[2026-04-03 12:05:25] [Info] Processing design: sram_8x8 (27/160)
+[2026-04-03 12:05:25] [Info] Running simulation
+[2026-04-03 12:05:25] [Info] Running Lint
+[2026-04-03 12:05:25] [Info] Running Score
+[2026-04-03 12:05:31] [Info] Processing design: uart_tx_16bit (28/160)
+[2026-04-03 12:05:31] [Info] Running simulation
+[2026-04-03 12:05:31] [Info] Running Lint
+[2026-04-03 12:05:31] [Info] Running Score
+[2026-04-03 12:05:36] [Info] Processing design: wallace_multiplier_32bit (29/160)
+[2026-04-03 12:05:36] [Info] Running simulation
+[2026-04-03 12:05:36] [Info] Running Lint
+[2026-04-03 12:05:36] [Info] Running Score
+[2026-04-03 12:05:52] [Info] Processing design: full_subtractor (30/160)
+[2026-04-03 12:05:52] [Info] Running simulation
+[2026-04-03 12:05:52] [Info] Running Lint
+[2026-04-03 12:05:52] [Info] Running Score
+[2026-04-03 12:06:00] [Info] Processing design: rom_8x8 (31/160)
+[2026-04-03 12:06:00] [Info] Running simulation
+[2026-04-03 12:06:00] [Info] Running Lint
+[2026-04-03 12:06:00] [Info] Running Score
+[2026-04-03 12:06:05] [Info] Processing design: crc8 (32/160)
+[2026-04-03 12:06:05] [Info] Running simulation
+[2026-04-03 12:06:05] [Info] Running Lint
+[2026-04-03 12:06:05] [Info] Running Score
+[2026-04-03 12:06:09] [Info] Processing design: heart_rate_monitor (33/160)
+[2026-04-03 12:06:09] [Info] Running simulation
+[2026-04-03 12:06:09] [Info] Running Lint
+[2026-04-03 12:06:09] [Info] Running Score
+[2026-04-03 12:06:15] [Info] Processing design: jk_ff (34/160)
+[2026-04-03 12:06:15] [Info] Running simulation
+[2026-04-03 12:06:15] [Info] Running Lint
+[2026-04-03 12:06:15] [Info] Running Score
+[2026-04-03 12:06:20] [Info] Processing design: auto_door_controller (35/160)
+[2026-04-03 12:06:21] [Info] Running simulation
+[2026-04-03 12:06:21] [Info] Running Lint
+[2026-04-03 12:06:21] [Info] Running Score
+[2026-04-03 12:06:26] [Info] Processing design: and_clock_gating (36/160)
+[2026-04-03 12:06:26] [Info] Running simulation
+[2026-04-03 12:06:26] [Info] Running Lint
+[2026-04-03 12:06:26] [Info] Running Score
+[2026-04-03 12:06:30] [Info] Processing design: data_minus (37/160)
+[2026-04-03 12:06:30] [Info] Running simulation
+[2026-04-03 12:06:30] [Info] Running Lint
+[2026-04-03 12:06:30] [Info] Running Score
+[2026-04-03 12:06:35] [Info] Processing design: bin_to_bcd_8bit (38/160)
+[2026-04-03 12:06:35] [Info] Running simulation
+[2026-04-03 12:06:35] [Info] Running Lint
+[2026-04-03 12:06:35] [Info] Running Score
+[2026-04-03 12:06:43] [Info] Processing design: moore_fsm_101 (39/160)
+[2026-04-03 12:06:43] [Info] Running simulation
+[2026-04-03 12:06:43] [Info] Running Lint
+[2026-04-03 12:06:43] [Info] Running Score
+[2026-04-03 12:06:47] [Info] Processing design: simple_taxi_meter (40/160)
+[2026-04-03 12:06:47] [Info] Running simulation
+[2026-04-03 12:06:47] [Info] Running Lint
+[2026-04-03 12:06:47] [Info] Running Score
+[2026-04-03 12:06:54] [Info] Processing design: pipelined_cordic_16bit (41/160)
+[2026-04-03 12:06:54] [Info] Running simulation
+[2026-04-03 12:06:54] [Info] Running Lint
+[2026-04-03 12:06:54] [Info] Running Score
+[2026-04-03 12:07:06] [Info] Processing design: booth_multiplier_16bit (42/160)
+[2026-04-03 12:07:06] [Info] Running simulation
+[2026-04-03 12:07:06] [Info] Running Lint
+[2026-04-03 12:07:06] [Info] Running Score
+[2026-04-03 12:07:16] [Info] Processing design: bch_encoder_15_11 (43/160)
+[2026-04-03 12:07:16] [Info] Running simulation
+[2026-04-03 12:07:17] [Info] Running Lint
+[2026-04-03 12:07:17] [Info] Running Score
+[2026-04-03 12:07:21] [Info] Processing design: cordic_16bit (44/160)
+[2026-04-03 12:07:21] [Info] Running simulation
+[2026-04-03 12:07:21] [Info] Running Lint
+[2026-04-03 12:07:21] [Info] Running Score
+[2026-04-03 12:07:28] [Info] Processing design: reset_1bit (45/160)
+[2026-04-03 12:07:28] [Info] Running simulation
+[2026-04-03 12:07:28] [Info] Running Lint
+[2026-04-03 12:07:28] [Info] Running Score
+[2026-04-03 12:07:32] [Info] Processing design: fir_lowpass_4tap (46/160)
+[2026-04-03 12:07:32] [Info] Running simulation
+[2026-04-03 12:07:32] [Info] Running Lint
+[2026-04-03 12:07:32] [Info] Running Score
+[2026-04-03 12:07:39] [Info] Processing design: factory_temp_monitor (47/160)
+[2026-04-03 12:07:39] [Info] Running simulation
+[2026-04-03 12:07:39] [Info] Running Lint
+[2026-04-03 12:07:39] [Info] Running Score
+[2026-04-03 12:07:42] [Info] Processing design: lfsr_16bit (48/160)
+[2026-04-03 12:07:42] [Info] Running simulation
+[2026-04-03 12:07:42] [Info] Running Lint
+[2026-04-03 12:07:42] [Info] Running Score
+[2026-04-03 12:07:48] [Info] Processing design: sqrt_32bit (49/160)
+[2026-04-03 12:07:48] [Info] Running simulation
+[2026-04-03 12:07:48] [Info] Running Lint
+[2026-04-03 12:07:48] [Info] Running Score
+[2026-04-03 12:07:52] [Info] Processing design: assembly_line_controller (50/160)
+[2026-04-03 12:07:52] [Info] Running simulation
+[2026-04-03 12:07:52] [Info] Running Lint
+[2026-04-03 12:07:52] [Info] Running Score
+[2026-04-03 12:07:56] [Info] Processing design: smart_curtain_controller (51/160)
+[2026-04-03 12:07:56] [Info] Running simulation
+[2026-04-03 12:07:56] [Info] Running Lint
+[2026-04-03 12:07:56] [Info] Running Score
+[2026-04-03 12:08:00] [Info] Processing design: bin_to_gray_4bit (52/160)
+[2026-04-03 12:08:00] [Info] Running simulation
+[2026-04-03 12:08:00] [Info] Running Lint
+[2026-04-03 12:08:00] [Info] Running Score
+[2026-04-03 12:08:04] [Info] Processing design: pipo_shift_reg_4bit (53/160)
+[2026-04-03 12:08:04] [Info] Running simulation
+[2026-04-03 12:08:04] [Info] Running Lint
+[2026-04-03 12:08:04] [Info] Running Score
+[2026-04-03 12:08:08] [Info] Processing design: unsigned_divider_8bit (54/160)
+[2026-04-03 12:08:08] [Info] Running simulation
+[2026-04-03 12:08:08] [Info] Running Lint
+[2026-04-03 12:08:08] [Info] Running Score
+[2026-04-03 12:08:13] [Info] Processing design: bcd_to_7seg (55/160)
+[2026-04-03 12:08:13] [Info] Running simulation
+[2026-04-03 12:08:13] [Info] Running Lint
+[2026-04-03 12:08:13] [Info] Running Score
+[2026-04-03 12:08:19] [Info] Processing design: d_ff_en (56/160)
+[2026-04-03 12:08:19] [Info] Running simulation
+[2026-04-03 12:08:19] [Info] Running Lint
+[2026-04-03 12:08:19] [Info] Running Score
+[2026-04-03 12:08:25] [Info] Processing design: not_gate (57/160)
+[2026-04-03 12:08:25] [Info] Running simulation
+[2026-04-03 12:08:25] [Info] Running Lint
+[2026-04-03 12:08:25] [Info] Running Score
+[2026-04-03 12:08:29] [Info] Processing design: bit_comparator (58/160)
+[2026-04-03 12:08:29] [Info] Running simulation
+[2026-04-03 12:08:29] [Info] Running Lint
+[2026-04-03 12:08:29] [Info] Running Score
+[2026-04-03 12:08:34] [Info] Processing design: fp_adder_16bit (59/160)
+[2026-04-03 12:08:34] [Info] Running simulation
+[2026-04-03 12:08:34] [Info] Running Lint
+[2026-04-03 12:08:34] [Info] Running Score
+[2026-04-03 12:08:40] [Info] Processing design: mag_comparator_8bit (60/160)
+[2026-04-03 12:08:40] [Info] Running simulation
+[2026-04-03 12:08:40] [Info] Running Lint
+[2026-04-03 12:08:40] [Info] Running Score
+[2026-04-03 12:08:44] [Info] Processing design: pipelined_adder_16bit_4stage (61/160)
+[2026-04-03 12:08:44] [Info] Running simulation
+[2026-04-03 12:08:44] [Info] Running Lint
+[2026-04-03 12:08:44] [Info] Running Score
+[2026-04-03 12:08:53] [Info] Processing design: nor_gate (62/160)
+[2026-04-03 12:08:53] [Info] Running simulation
+[2026-04-03 12:08:53] [Info] Running Lint
+[2026-04-03 12:08:53] [Info] Running Score
+[2026-04-03 12:08:57] [Info] Processing design: and_gate_32bit (63/160)
+[2026-04-03 12:08:57] [Info] Running simulation
+[2026-04-03 12:08:57] [Info] Running Lint
+[2026-04-03 12:08:57] [Info] Running Score
+[2026-04-03 12:09:00] [Info] Processing design: temp_sensor_interface (64/160)
+[2026-04-03 12:09:00] [Info] Running simulation
+[2026-04-03 12:09:00] [Info] Running Lint
+[2026-04-03 12:09:00] [Info] Running Score
+[2026-04-03 12:09:08] [Info] Processing design: ddc_8bit (65/160)
+[2026-04-03 12:09:08] [Info] Running simulation
+[2026-04-03 12:09:08] [Info] Running Lint
+[2026-04-03 12:09:08] [Info] Running Score
+[2026-04-03 12:09:12] [Info] Processing design: mux_2to1_32bit (66/160)
+[2026-04-03 12:09:12] [Info] Running simulation
+[2026-04-03 12:09:12] [Info] Running Lint
+[2026-04-03 12:09:12] [Info] Running Score
+[2026-04-03 12:09:16] [Info] Processing design: reset_8bit (67/160)
+[2026-04-03 12:09:16] [Info] Running simulation
+[2026-04-03 12:09:16] [Info] Running Lint
+[2026-04-03 12:09:16] [Info] Running Score
+[2026-04-03 12:09:19] [Info] Processing design: i2c_slave_8bit (68/160)
+[2026-04-03 12:09:20] [Info] Running simulation
+[2026-04-03 12:09:20] [Info] Running Lint
+[2026-04-03 12:09:20] [Info] Running Score
+[2026-04-03 12:09:28] [Info] Processing design: fft_8pt_16bit (69/160)
+[2026-04-03 12:09:28] [Info] Running simulation
+[2026-04-03 12:09:28] [Info] Running Lint
+[2026-04-03 12:09:28] [Info] Running Score
+[2026-04-03 12:09:33] [Info] Processing design: mealy_fsm_101 (70/160)
+[2026-04-03 12:09:33] [Info] Running simulation
+[2026-04-03 12:09:33] [Info] Running Lint
+[2026-04-03 12:09:33] [Info] Running Score
+[2026-04-03 12:09:38] [Info] Processing design: iot_node_controller (71/160)
+[2026-04-03 12:09:38] [Info] Running simulation
+[2026-04-03 12:09:38] [Info] Running Lint
+[2026-04-03 12:09:38] [Info] Running Score
+[2026-04-03 12:09:43] [Info] Processing design: single_pulse_generator (72/160)
+[2026-04-03 12:09:43] [Info] Running simulation
+[2026-04-03 12:09:43] [Info] Running Lint
+[2026-04-03 12:09:43] [Info] Running Score
+[2026-04-03 12:09:46] [Info] Processing design: or_gate (73/160)
+[2026-04-03 12:09:46] [Info] Running simulation
+[2026-04-03 12:09:46] [Info] Running Lint
+[2026-04-03 12:09:46] [Info] Running Score
+[2026-04-03 12:09:50] [Info] Processing design: dec_to_bcd (74/160)
+[2026-04-03 12:09:50] [Info] Running simulation
+[2026-04-03 12:09:50] [Info] Running Lint
+[2026-04-03 12:09:50] [Info] Running Score
+[2026-04-03 12:09:57] [Info] Processing design: smart_door_lock (75/160)
+[2026-04-03 12:09:57] [Info] Running simulation
+[2026-04-03 12:09:57] [Info] Running Lint
+[2026-04-03 12:09:57] [Info] Running Score
+[2026-04-03 12:10:02] [Info] Processing design: div2 (76/160)
+[2026-04-03 12:10:02] [Info] Running simulation
+[2026-04-03 12:10:02] [Info] Running Lint
+[2026-04-03 12:10:02] [Info] Running Score
+[2026-04-03 12:10:06] [Info] Processing design: elevator_controller_4floor (77/160)
+[2026-04-03 12:10:06] [Info] Running simulation
+[2026-04-03 12:10:06] [Info] Running Lint
+[2026-04-03 12:10:06] [Info] Running Score
+[2026-04-03 12:10:13] [Info] Processing design: dram_8x8 (78/160)
+[2026-04-03 12:10:13] [Info] Running simulation
+[2026-04-03 12:10:13] [Info] Running Lint
+[2026-04-03 12:10:13] [Info] Running Score
+[2026-04-03 12:10:17] [Info] Processing design: t_ff (79/160)
+[2026-04-03 12:10:17] [Info] Running simulation
+[2026-04-03 12:10:17] [Info] Running Lint
+[2026-04-03 12:10:17] [Info] Running Score
+[2026-04-03 12:10:22] [Info] Processing design: parking_lot_manager (80/160)
+[2026-04-03 12:10:22] [Info] Running simulation
+[2026-04-03 12:10:22] [Info] Running Lint
+[2026-04-03 12:10:22] [Info] Running Score
+[2026-04-03 12:10:27] [Info] Processing design: async_fsm_11 (81/160)
+[2026-04-03 12:10:27] [Info] Running simulation
+[2026-04-03 12:10:27] [Info] Running Lint
+[2026-04-03 12:10:27] [Info] Running Score
+[2026-04-03 12:10:33] [Info] Processing design: div3 (82/160)
+[2026-04-03 12:10:33] [Info] Running simulation
+[2026-04-03 12:10:33] [Info] Running Lint
+[2026-04-03 12:10:33] [Info] Running Score
+[2026-04-03 12:10:39] [Info] Processing design: div1_5 (83/160)
+[2026-04-03 12:10:39] [Info] Running simulation
+[2026-04-03 12:10:39] [Info] Running Lint
+[2026-04-03 12:10:39] [Info] Running Score
+[2026-04-03 12:10:53] [Info] Processing design: mux_4to1_32bit (84/160)
+[2026-04-03 12:10:53] [Info] Running simulation
+[2026-04-03 12:10:53] [Info] Running Lint
+[2026-04-03 12:10:53] [Info] Running Score
+[2026-04-03 12:10:59] [Info] Processing design: gray_counter_4bit (85/160)
+[2026-04-03 12:10:59] [Info] Running simulation
+[2026-04-03 12:10:59] [Info] Running Lint
+[2026-04-03 12:10:59] [Info] Running Score
+[2026-04-03 12:11:06] [Info] Processing design: cdc_data_transfer_8bit (86/160)
+[2026-04-03 12:11:06] [Info] Running simulation
+[2026-04-03 12:11:08] [Info] Running Lint
+[2026-04-03 12:11:08] [Info] Running Score
+[2026-04-03 12:11:21] [Info] Processing design: johnson_counter_4bit (87/160)
+[2026-04-03 12:11:21] [Info] Running simulation
+[2026-04-03 12:11:21] [Info] Running Lint
+[2026-04-03 12:11:21] [Info] Running Score
+[2026-04-03 12:11:27] [Info] Processing design: decoder_3to8 (88/160)
+[2026-04-03 12:11:27] [Info] Running simulation
+[2026-04-03 12:11:27] [Info] Running Lint
+[2026-04-03 12:11:27] [Info] Running Score
+[2026-04-03 12:11:32] [Info] Processing design: water_pump_controller (89/160)
+[2026-04-03 12:11:32] [Info] Running simulation
+[2026-04-03 12:11:32] [Info] Running Lint
+[2026-04-03 12:11:32] [Info] Running Score
+[2026-04-03 12:11:36] [Info] Processing design: comb_multiplier_4bit (90/160)
+[2026-04-03 12:11:36] [Info] Running simulation
+[2026-04-03 12:11:36] [Info] Running Lint
+[2026-04-03 12:11:36] [Info] Running Score
+[2026-04-03 12:11:41] [Info] Processing design: endian_conver (91/160)
+[2026-04-03 12:11:41] [Info] Running simulation
+[2026-04-03 12:11:41] [Info] Running Lint
+[2026-04-03 12:11:41] [Info] Running Score
+[2026-04-03 12:11:44] [Info] Processing design: gray_to_bin_8bit (92/160)
+[2026-04-03 12:11:44] [Info] Running simulation
+[2026-04-03 12:11:44] [Info] Running Lint
+[2026-04-03 12:11:44] [Info] Running Score
+[2026-04-03 12:11:48] [Info] Processing design: full_adder (93/160)
+[2026-04-03 12:11:48] [Info] Running simulation
+[2026-04-03 12:11:48] [Info] Running Lint
+[2026-04-03 12:11:48] [Info] Running Score
+[2026-04-03 12:11:52] [Info] Processing design: hamming_encoder_12bit (94/160)
+[2026-04-03 12:11:52] [Info] Running simulation
+[2026-04-03 12:11:52] [Info] Running Lint
+[2026-04-03 12:11:52] [Info] Running Score
+[2026-04-03 12:11:56] [Info] Processing design: mux_2to1 (95/160)
+[2026-04-03 12:11:56] [Info] Running simulation
+[2026-04-03 12:11:56] [Info] Running Lint
+[2026-04-03 12:11:56] [Info] Running Score
+[2026-04-03 12:12:00] [Info] Processing design: mux_4to1 (96/160)
+[2026-04-03 12:12:00] [Info] Running simulation
+[2026-04-03 12:12:00] [Info] Running Lint
+[2026-04-03 12:12:00] [Info] Running Score
+[2026-04-03 12:12:05] [Info] Processing design: sha256 (97/160)
+[2026-04-03 12:12:05] [Info] Running simulation
+[2026-04-03 12:12:05] [Info] Running Lint
+[2026-04-03 12:12:05] [Info] Running Score
+[2026-04-03 12:12:10] [Info] Processing design: rice_cooker_controller (98/160)
+[2026-04-03 12:12:10] [Info] Running simulation
+[2026-04-03 12:12:10] [Info] Running Lint
+[2026-04-03 12:12:10] [Info] Running Score
+[2026-04-03 12:12:15] [Info] Processing design: ring_fifo_8x8 (99/160)
+[2026-04-03 12:12:15] [Info] Running simulation
+[2026-04-03 12:12:15] [Info] Running Lint
+[2026-04-03 12:12:15] [Info] Running Score
+[2026-04-03 12:12:19] [Info] Processing design: bcd_counter_4bit (100/160)
+[2026-04-03 12:12:19] [Info] Running simulation
+[2026-04-03 12:12:19] [Info] Running Lint
+[2026-04-03 12:12:19] [Info] Running Score
+[2026-04-03 12:12:26] [Info] Processing design: clock_gating (101/160)
+[2026-04-03 12:12:26] [Info] Running simulation
+[2026-04-03 12:12:26] [Info] Running Lint
+[2026-04-03 12:12:26] [Info] Running Score
+[2026-04-03 12:12:32] [Info] Processing design: edge_detect (102/160)
+[2026-04-03 12:12:32] [Info] Running simulation
+[2026-04-03 12:12:32] [Info] Running Lint
+[2026-04-03 12:12:32] [Info] Running Score
+[2026-04-03 12:12:36] [Info] Processing design: ddc_16bit (103/160)
+[2026-04-03 12:12:36] [Info] Running simulation
+[2026-04-03 12:12:36] [Info] Running Lint
+[2026-04-03 12:12:36] [Info] Running Score
+[2026-04-03 12:12:40] [Info] Processing design: cordic_8bit (104/160)
+[2026-04-03 12:12:40] [Info] Running simulation
+[2026-04-03 12:12:40] [Info] Running Lint
+[2026-04-03 12:12:40] [Info] Running Score
+[2026-04-03 12:12:49] [Info] Processing design: demux_1to4_en (105/160)
+[2026-04-03 12:12:49] [Info] Running simulation
+[2026-04-03 12:12:49] [Info] Running Lint
+[2026-04-03 12:12:49] [Info] Running Score
+[2026-04-03 12:12:50] [Info] Processing design: dualport_fifo_8x8 (106/160)
+[2026-04-03 12:12:50] [Info] Running simulation
+[2026-04-03 12:12:51] [Info] Running Lint
+[2026-04-03 12:12:51] [Info] Running Score
+[2026-04-03 12:12:57] [Info] Processing design: handshake (107/160)
+[2026-04-03 12:12:57] [Info] Running simulation
+[2026-04-03 12:12:57] [Info] Running Lint
+[2026-04-03 12:12:57] [Info] Running Score
+[2026-04-03 12:13:02] [Info] Processing design: restoring_divider_16bit (108/160)
+[2026-04-03 12:13:02] [Info] Running simulation
+[2026-04-03 12:13:02] [Info] Running Lint
+[2026-04-03 12:13:02] [Info] Running Score
+[2026-04-03 12:13:08] [Info] Processing design: parity_checker_8bit (109/160)
+[2026-04-03 12:13:08] [Info] Running simulation
+[2026-04-03 12:13:08] [Info] Running Lint
+[2026-04-03 12:13:08] [Info] Running Score
+[2026-04-03 12:13:16] [Info] Processing design: piso_shift_reg_4bit (110/160)
+[2026-04-03 12:13:16] [Info] Running simulation
+[2026-04-03 12:13:16] [Info] Running Lint
+[2026-04-03 12:13:16] [Info] Running Score
+[2026-04-03 12:13:22] [Info] Processing design: crc16 (111/160)
+[2026-04-03 12:13:22] [Info] Running simulation
+[2026-04-03 12:13:22] [Info] Running Lint
+[2026-04-03 12:13:22] [Info] Running Score
+[2026-04-03 12:13:30] [Info] Processing design: two_stage_synchronizer (112/160)
+[2026-04-03 12:13:30] [Info] Running simulation
+[2026-04-03 12:13:30] [Info] Running Lint
+[2026-04-03 12:13:30] [Info] Running Score
+[2026-04-03 12:13:32] [Info] Processing design: fp_adder_64bit (113/160)
+[2026-04-03 12:13:32] [Info] Running simulation
+[2026-04-03 12:13:32] [Info] Running Lint
+[2026-04-03 12:13:32] [Info] Running Score
+[2026-04-03 12:13:38] [Info] Processing design: risc_alu_8bit (114/160)
+[2026-04-03 12:13:38] [Info] Running simulation
+[2026-04-03 12:13:38] [Info] Running Lint
+[2026-04-03 12:13:38] [Info] Running Score
+[2026-04-03 12:13:44] [Info] Processing design: up_down_counter_4bit (115/160)
+[2026-04-03 12:13:44] [Info] Running simulation
+[2026-04-03 12:13:44] [Info] Running Lint
+[2026-04-03 12:13:44] [Info] Running Score
+[2026-04-03 12:13:48] [Info] Processing design: pedometer_controller (116/160)
+[2026-04-03 12:13:48] [Info] Running simulation
+[2026-04-03 12:13:48] [Info] Running Lint
+[2026-04-03 12:13:49] [Info] Running Score
+[2026-04-03 12:13:53] [Info] Processing design: xor_gate (117/160)
+[2026-04-03 12:13:53] [Info] Running simulation
+[2026-04-03 12:13:53] [Info] Running Lint
+[2026-04-03 12:13:53] [Info] Running Score
+[2026-04-03 12:13:54] [Info] Processing design: d_ff (118/160)
+[2026-04-03 12:13:54] [Info] Running simulation
+[2026-04-03 12:13:54] [Info] Running Lint
+[2026-04-03 12:13:54] [Info] Running Score
+[2026-04-03 12:13:59] [Info] Processing design: cla_adder_16bit (119/160)
+[2026-04-03 12:13:59] [Info] Running simulation
+[2026-04-03 12:14:00] [Info] Running Lint
+[2026-04-03 12:14:00] [Info] Running Score
+[2026-04-03 12:14:02] [Info] Processing design: sr_ff (120/160)
+[2026-04-03 12:14:02] [Info] Running simulation
+[2026-04-03 12:14:02] [Info] Running Lint
+[2026-04-03 12:14:02] [Info] Running Score
+[2026-04-03 12:14:08] [Info] Processing design: uart_tx_8bit (121/160)
+[2026-04-03 12:14:08] [Info] Running simulation
+[2026-04-03 12:14:08] [Info] Running Lint
+[2026-04-03 12:14:08] [Info] Running Score
+[2026-04-03 12:14:12] [Info] Processing design: round_robin_arbiter_4 (122/160)
+[2026-04-03 12:14:12] [Info] Running simulation
+[2026-04-03 12:14:12] [Info] Running Lint
+[2026-04-03 12:14:12] [Info] Running Score
+[2026-04-03 12:14:17] [Info] Processing design: demux_1to16 (123/160)
+[2026-04-03 12:14:17] [Info] Running simulation
+[2026-04-03 12:14:17] [Info] Running Lint
+[2026-04-03 12:14:17] [Info] Running Score
+[2026-04-03 12:14:18] [Info] Processing design: smoke_detector_controller (124/160)
+[2026-04-03 12:14:18] [Info] Running simulation
+[2026-04-03 12:14:18] [Info] Running Lint
+[2026-04-03 12:14:18] [Info] Running Score
+[2026-04-03 12:14:24] [Info] Processing design: half_subtractor (125/160)
+[2026-04-03 12:14:24] [Info] Running simulation
+[2026-04-03 12:14:24] [Info] Running Lint
+[2026-04-03 12:14:24] [Info] Running Score
+[2026-04-03 12:14:30] [Info] Processing design: sort_desc_4 (126/160)
+[2026-04-03 12:14:30] [Info] Running simulation
+[2026-04-03 12:14:30] [Info] Running Lint
+[2026-04-03 12:14:30] [Info] Running Score
+[2026-04-03 12:14:34] [Info] Processing design: and_gate_4input (127/160)
+[2026-04-03 12:14:35] [Info] Running simulation
+[2026-04-03 12:14:35] [Info] Running Lint
+[2026-04-03 12:14:35] [Info] Running Score
+[2026-04-03 12:14:36] [Info] Processing design: fp_multiplier_32bit (128/160)
+[2026-04-03 12:14:36] [Info] Running simulation
+[2026-04-03 12:14:36] [Info] Running Lint
+[2026-04-03 12:14:36] [Info] Running Score
+[2026-04-03 12:14:43] [Info] Processing design: hamming_decoder_12bit (129/160)
+[2026-04-03 12:14:43] [Info] Running simulation
+[2026-04-03 12:14:43] [Info] Running Lint
+[2026-04-03 12:14:43] [Info] Running Score
+[2026-04-03 12:14:48] [Info] Processing design: array_multiplier_4bit (130/160)
+[2026-04-03 12:14:48] [Info] Running simulation
+[2026-04-03 12:14:48] [Info] Running Lint
+[2026-04-03 12:14:48] [Info] Running Score
+[2026-04-03 12:14:51] [Info] Processing design: xnor_gate (131/160)
+[2026-04-03 12:14:51] [Info] Running simulation
+[2026-04-03 12:14:52] [Info] Running Lint
+[2026-04-03 12:14:52] [Info] Running Score
+[2026-04-03 12:14:55] [Info] Processing design: vend_controller (132/160)
+[2026-04-03 12:14:55] [Info] Running simulation
+[2026-04-03 12:14:55] [Info] Running Lint
+[2026-04-03 12:14:55] [Info] Running Score
+[2026-04-03 12:15:01] [Info] Processing design: phone_billing (133/160)
+[2026-04-03 12:15:01] [Info] Running simulation
+[2026-04-03 12:15:01] [Info] Running Lint
+[2026-04-03 12:15:01] [Info] Running Score
+[2026-04-03 12:15:05] [Info] Processing design: mcd_8bit (134/160)
+[2026-04-03 12:15:05] [Info] Running simulation
+[2026-04-03 12:15:06] [Info] Running Lint
+[2026-04-03 12:15:06] [Info] Running Score
+[2026-04-03 12:15:13] [Info] Processing design: gpio_8bit (135/160)
+[2026-04-03 12:15:13] [Info] Running simulation
+[2026-04-03 12:15:13] [Info] Running Lint
+[2026-04-03 12:15:13] [Info] Running Score
+[2026-04-03 12:15:18] [Info] Processing design: eq_comparator_8bit (136/160)
+[2026-04-03 12:15:18] [Info] Running simulation
+[2026-04-03 12:15:18] [Info] Running Lint
+[2026-04-03 12:15:18] [Info] Running Score
+[2026-04-03 12:15:22] [Info] Processing design: decoder_2to4_en (137/160)
+[2026-04-03 12:15:22] [Info] Running simulation
+[2026-04-03 12:15:22] [Info] Running Lint
+[2026-04-03 12:15:22] [Info] Running Score
+[2026-04-03 12:15:26] [Info] Processing design: demux_1to8 (138/160)
+[2026-04-03 12:15:26] [Info] Running simulation
+[2026-04-03 12:15:26] [Info] Running Lint
+[2026-04-03 12:15:26] [Info] Running Score
+[2026-04-03 12:15:30] [Info] Processing design: watchdog_16bit (139/160)
+[2026-04-03 12:15:30] [Info] Running simulation
+[2026-04-03 12:15:31] [Info] Running Lint
+[2026-04-03 12:15:31] [Info] Running Score
+[2026-04-03 12:15:34] [Info] Processing design: smart_light_controller (140/160)
+[2026-04-03 12:15:34] [Info] Running simulation
+[2026-04-03 12:15:34] [Info] Running Lint
+[2026-04-03 12:15:34] [Info] Running Score
+[2026-04-03 12:15:40] [Info] Processing design: decoder_4to16 (141/160)
+[2026-04-03 12:15:40] [Info] Running simulation
+[2026-04-03 12:15:40] [Info] Running Lint
+[2026-04-03 12:15:40] [Info] Running Score
+[2026-04-03 12:15:45] [Info] Processing design: rs_encoder_15_11 (142/160)
+[2026-04-03 12:15:45] [Info] Running simulation
+[2026-04-03 12:15:45] [Info] Running Lint
+[2026-04-03 12:15:45] [Info] Running Score
+[2026-04-03 12:15:50] [Info] Processing design: pipeline_reg_3stage_8bit (143/160)
+[2026-04-03 12:15:50] [Info] Running simulation
+[2026-04-03 12:15:50] [Info] Running Lint
+[2026-04-03 12:15:51] [Info] Running Score
+[2026-04-03 12:15:55] [Info] Processing design: fixed_priority_arbiter_4 (144/160)
+[2026-04-03 12:15:55] [Info] Running simulation
+[2026-04-03 12:15:55] [Info] Running Lint
+[2026-04-03 12:15:55] [Info] Running Score
+[2026-04-03 12:16:01] [Info] Processing design: gpio_1bit (145/160)
+[2026-04-03 12:16:01] [Info] Running simulation
+[2026-04-03 12:16:01] [Info] Running Lint
+[2026-04-03 12:16:01] [Info] Running Score
+[2026-04-03 12:16:02] [Info] Processing design: subway_ticket_controller (146/160)
+[2026-04-03 12:16:03] [Info] Running simulation
+[2026-04-03 12:16:03] [Info] Running Lint
+[2026-04-03 12:16:03] [Info] Running Score
+[2026-04-03 12:16:11] [Info] Processing design: sync_fifo_8x8 (147/160)
+[2026-04-03 12:16:11] [Info] Running simulation
+[2026-04-03 12:16:11] [Info] Running Lint
+[2026-04-03 12:16:11] [Info] Running Score
+[2026-04-03 12:16:26] [Info] Processing design: sequence_generator (148/160)
+[2026-04-03 12:16:26] [Info] Running simulation
+[2026-04-03 12:16:27] [Info] Running Lint
+[2026-04-03 12:16:27] [Info] Running Score
+[2026-04-03 12:16:36] [Info] Processing design: traffic_light (149/160)
+[2026-04-03 12:16:36] [Info] Running simulation
+[2026-04-03 12:16:36] [Info] Running Lint
+[2026-04-03 12:16:36] [Info] Running Score
+[2026-04-03 12:16:40] [Info] Processing design: irrigation_controller (150/160)
+[2026-04-03 12:16:40] [Info] Running simulation
+[2026-04-03 12:16:40] [Info] Running Lint
+[2026-04-03 12:16:40] [Info] Running Score
+[2026-04-03 12:16:46] [Info] Processing design: demux_1to4 (151/160)
+[2026-04-03 12:16:46] [Info] Running simulation
+[2026-04-03 12:16:46] [Info] Running Lint
+[2026-04-03 12:16:46] [Info] Running Score
+[2026-04-03 12:16:53] [Info] Processing design: gray_code_synchronizer_4bit (152/160)
+[2026-04-03 12:16:53] [Info] Running simulation
+[2026-04-03 12:16:53] [Info] Running Lint
+[2026-04-03 12:16:53] [Info] Running Score
+[2026-04-03 12:16:57] [Info] Processing design: binary_counter_8bit (153/160)
+[2026-04-03 12:16:57] [Info] Running simulation
+[2026-04-03 12:16:57] [Info] Running Lint
+[2026-04-03 12:16:57] [Info] Running Score
+[2026-04-03 12:17:03] [Info] Processing design: spi_master_8bit (154/160)
+[2026-04-03 12:17:03] [Info] Running simulation
+[2026-04-03 12:17:03] [Info] Running Lint
+[2026-04-03 12:17:03] [Info] Running Score
+[2026-04-03 12:17:08] [Info] Processing design: digital_clock_controller (155/160)
+[2026-04-03 12:17:08] [Info] Running simulation
+[2026-04-03 12:17:08] [Info] Running Lint
+[2026-04-03 12:17:08] [Info] Running Score
+[2026-04-03 12:17:13] [Info] Processing design: fir_highpass_4tap (156/160)
+[2026-04-03 12:17:13] [Info] Running simulation
+[2026-04-03 12:17:13] [Info] Running Lint
+[2026-04-03 12:17:13] [Info] Running Score
+[2026-04-03 12:17:20] [Info] Processing design: encoder_8to3 (157/160)
+[2026-04-03 12:17:20] [Info] Running simulation
+[2026-04-03 12:17:21] [Info] Running Lint
+[2026-04-03 12:17:21] [Info] Running Score
+[2026-04-03 12:17:24] [Info] Processing design: security_alarm (158/160)
+[2026-04-03 12:17:24] [Info] Running simulation
+[2026-04-03 12:17:24] [Info] Running Lint
+[2026-04-03 12:17:24] [Info] Running Score
+[2026-04-03 12:17:28] [Info] Processing design: washing_machine_controller (159/160)
+[2026-04-03 12:17:28] [Info] Running simulation
+[2026-04-03 12:17:28] [Info] Running Lint
+[2026-04-03 12:17:28] [Info] Running Score
+[2026-04-03 12:17:35] [Info] Processing design: decoder_2to4 (160/160)
+[2026-04-03 12:17:35] [Info] Running simulation
+[2026-04-03 12:17:35] [Info] Running Lint
+[2026-04-03 12:17:35] [Info] Running Score
+[2026-04-03 12:17:40] [Info] Processing complete. Logs saved to ../log/re_sim_and_lint_round2.log
+[2026-04-03 12:17:40] 
+Round 2 Pass Rate - Syntax: 98.1%, Function: 71.2%
+[2026-04-03 12:17:40] 
+=== Round 3: Optimization Iteration ===
+[2026-04-03 12:17:40] Input: ../iteration_2
+[2026-04-03 12:17:40] Output: ../log2verilog_round3

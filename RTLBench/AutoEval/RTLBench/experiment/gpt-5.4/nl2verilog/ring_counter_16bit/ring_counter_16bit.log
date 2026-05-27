@@ -1,0 +1,23 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time =                    0, clk = 0, rst = 1, q = xxxx
+Time =                 5000, clk = 1, rst = 1, q = 0001
+Time =                10000, clk = 0, rst = 0, q = 0001
+Time =                15000, clk = 1, rst = 0, q = 0002
+Error: First rotation incorrect. Got 0002, expected 16'h8000
+Time =                20000, clk = 0, rst = 0, q = 0002
+Time =                25000, clk = 1, rst = 0, q = 0004
+Error: Second rotation incorrect. Got 0004, expected 16'h4000
+Time =                30000, clk = 0, rst = 0, q = 0004
+Time =                35000, clk = 1, rst = 0, q = 0008
+Error: Third rotation incorrect. Got 0008, expected 16'h2000
+Time =                40000, clk = 0, rst = 1, q = 0008
+Time =                45000, clk = 1, rst = 1, q = 0001
+Time =                50000, clk = 0, rst = 0, q = 0001
+Time =                55000, clk = 1, rst = 0, q = 0002
+Error: Post-reset rotation incorrect. Got 0002, expected 16'h8000
+Exist Function Error
+tb_ring_counter_16bit.v:83: $finish called at 60000 (1ps)
+Time =                60000, clk = 0, rst = 0, q = 0002

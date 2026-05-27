@@ -1,0 +1,14 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test Case 4 - Count should be 1 after write to full FIFO
+Input: wr=0, din=ff
+Output: count=2
+Expected: count=1
+Error: Test Case 5 - FIFO should be empty after read
+Input: rd=0
+Output: empty=0
+Expected: empty=1
+Exist Function Error
+tb_sync_fifo_8x8.v:151: $finish called at 390000 (1ps)

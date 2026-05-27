@@ -1,0 +1,11 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 2 failed (Sensor only). Inputs: rst=0, sensor=1, start=0. Output: motor=0, belt=0, stop=0. Expected: motor=0, belt=0, stop=1
+Error: Test case 4 failed (Sensor lost). Inputs: rst=0, sensor=0, start=1. Output: motor=0, belt=0, stop=1. Expected: motor=0, belt=0, stop=0
+Error: Test case 5 failed (Sensor restart). Inputs: rst=0, sensor=1, start=1. Output: motor=0, belt=0, stop=1. Expected: motor=1, belt=1, stop=0
+Error: Test case 6 failed (Start lost). Inputs: rst=0, sensor=1, start=0. Output: motor=0, belt=0, stop=0. Expected: motor=0, belt=0, stop=1
+Error: Test case 7 failed (Async reset). Inputs: rst=0, sensor=1, start=1. Output: motor=1, belt=1, stop=0. Expected: motor=0, belt=0, stop=0
+Exist Function Error
+tb_assembly_line_controller.v:124: $finish called at 160000 (1ps)

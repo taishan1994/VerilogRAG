@@ -1,0 +1,8 @@
+## Syntax Result:
+sqrt_32bit.v:6: error: 's' has already been declared in this scope.
+sqrt_32bit.v:3:      : It was declared here as a net.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Minute adjustment rollover failed. Got hour=00, minute=58, expected hour=00, minute=00
+Error: Hour adjustment rollover failed. Got hour=23, minute=58, expected hour=00, minute=00
+Error: 23:59 to 00:00 rollover failed. Got hour=22, minute=59, expected hour=00, minute=00
+Exist Function Error
+tb_digital_clock_controller.v:194: $finish called at 2395000 (1ps)

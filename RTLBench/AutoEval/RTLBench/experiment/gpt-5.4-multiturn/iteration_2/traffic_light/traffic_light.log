@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at time 40000: Expected RED, got R=0 Y=0 G=1
+Error at time 60000: Expected GREEN, got R=0 Y=1 G=0
+Error at time 80000: Expected YELLOW, got R=1 Y=0 G=0
+Error at time 100000: Expected RED, got R=0 Y=0 G=1
+Exist Function Error
+tb_traffic_light.v:87: $finish called at 120000 (1ps)

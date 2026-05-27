@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_smart_curtain_controller.v:97: $finish called at 50000 (1ps)

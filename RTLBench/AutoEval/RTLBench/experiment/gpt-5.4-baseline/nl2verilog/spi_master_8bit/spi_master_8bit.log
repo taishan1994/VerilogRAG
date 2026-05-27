@@ -1,0 +1,67 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+SCLK negedge at time                    0
+SCLK posedge at time                45000, MOSI=1
+SCLK negedge at time                55000
+SCLK posedge at time                65000, MOSI=0
+SCLK negedge at time                75000
+SCLK posedge at time                85000, MOSI=1
+SCLK negedge at time                95000
+SCLK posedge at time               105000, MOSI=0
+SCLK negedge at time               115000
+SCLK posedge at time               125000, MOSI=1
+SCLK negedge at time               135000
+SCLK posedge at time               145000, MOSI=0
+SCLK negedge at time               155000
+SCLK posedge at time               165000, MOSI=1
+SCLK negedge at time               175000
+SCLK posedge at time               185000, MOSI=0
+SCLK negedge at time               195000
+SCLK posedge at time               215000, MOSI=1
+SCLK negedge at time               225000
+Error [Test 1]: CS should be high after transmission. Got 0, expected 1
+SCLK posedge at time               235000, MOSI=0
+SCLK negedge at time               245000
+SCLK posedge at time               255000, MOSI=1
+SCLK negedge at time               265000
+SCLK posedge at time               275000, MOSI=0
+SCLK negedge at time               285000
+SCLK posedge at time               295000, MOSI=1
+SCLK negedge at time               305000
+SCLK posedge at time               315000, MOSI=0
+SCLK negedge at time               325000
+SCLK posedge at time               335000, MOSI=1
+SCLK negedge at time               345000
+SCLK posedge at time               355000, MOSI=0
+SCLK negedge at time               365000
+SCLK posedge at time               385000, MOSI=1
+SCLK negedge at time               395000
+SCLK posedge at time               405000, MOSI=1
+SCLK negedge at time               415000
+SCLK posedge at time               425000, MOSI=1
+SCLK negedge at time               435000
+SCLK posedge at time               445000, MOSI=1
+Error [Test 2]: CS should be high after transmission. Got 0, expected 1
+SCLK negedge at time               455000
+SCLK posedge at time               465000, MOSI=0
+SCLK negedge at time               475000
+SCLK posedge at time               485000, MOSI=0
+SCLK negedge at time               495000
+Error [Test 3]: All outputs should be idle when SPI disabled. Got cs=0, sclk=0, mosi=0
+SCLK posedge at time               505000, MOSI=0
+SCLK negedge at time               515000
+SCLK posedge at time               525000, MOSI=0
+SCLK negedge at time               535000
+Exist Function Error
+SCLK posedge at time               575000, MOSI=1
+SCLK negedge at time               585000
+SCLK posedge at time               595000, MOSI=1
+SCLK negedge at time               605000
+SCLK posedge at time               615000, MOSI=0
+SCLK negedge at time               625000
+SCLK posedge at time               635000, MOSI=0
+SCLK negedge at time               645000
+SCLK posedge at time               655000, MOSI=1
+tb_spi_master_8bit.v:104: $finish called at 660000 (1ps)

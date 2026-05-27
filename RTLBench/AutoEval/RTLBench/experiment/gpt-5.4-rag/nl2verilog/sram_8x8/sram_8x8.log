@@ -1,0 +1,8 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Output not zero when re is low. Input 7, Output 12, Expected 00
+Error during simultaneous R/W: Input 3, Output 63, Expected aa
+Exist Function Error
+tb_sram_8x8.v:113: $finish called at 200000 (1ps)

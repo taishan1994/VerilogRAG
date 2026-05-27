@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_fan_controller.v:99: $finish called at 110000 (1ps)

@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+sim: Program not runnable, 1 errors.
+tb_vend_controller.v:112: Error: System task/function $countones() is not defined by any module.

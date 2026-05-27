@@ -1,0 +1,16 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+At time                    0: a=    0, b=    0, q=    0, r=    0
+At time                10000: a= 1000, b=   25, q=   40, r=    0
+At time                20000: a= 1001, b=   25, q=   40, r=    1
+At time                30000: a=65535, b= 1234, q=   53, r=  133
+At time                40000: a=32767, b=    1, q=32767, r=    0
+At time                50000: a=  500, b=    0, q=    0, r=  500
+Test failed:   500 /     0
+  Got: q=    0, r=  500
+  Expected: q=65535, r=65535
+At time                60000: a=    5, b=   10, q=    0, r=    5
+Test FAILED - Some cases had errors!
+tb_restoring_divider_16bit.v:76: $finish called at 170000 (1ps)

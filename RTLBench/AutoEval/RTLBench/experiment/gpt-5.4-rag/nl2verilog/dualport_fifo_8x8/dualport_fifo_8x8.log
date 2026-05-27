@@ -1,0 +1,15 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Read data mismatch. Expected=14, Got=13
+Error: Read data mismatch. Expected=15, Got=13
+Error: Read data mismatch. Expected=16, Got=13
+Error: Read data mismatch. Expected=17, Got=13
+Error: Read data mismatch after write when full. Expected=24, Got=23
+Error: Read data mismatch after write when full. Expected=25, Got=23
+Error: Read data mismatch after write when full. Expected=26, Got=23
+Error: Read data mismatch after write when full. Expected=27, Got=23
+Error: FIFO should not be full after simultaneous read/write. empty=0, full=1
+Exist Function Error
+tb_dualport_fifo_8x8.v:170: $finish called at 895000 (1ps)

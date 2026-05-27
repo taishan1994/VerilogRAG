@@ -1,0 +1,18 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error in Subtraction: a=55, b=22, op=001
+  Expected: y=33, z=0, n=0, c=0, v=0
+  Got:      y=33, z=0, n=0, c=1, v=0
+Error in Shift left: a=01, b=02, op=101
+  Expected: y=04, z=0, n=0, c=0, v=0
+  Got:      y=fe, z=0, n=1, c=0, v=0
+Error in Shift right: a=80, b=01, op=110
+  Expected: y=40, z=0, n=0, c=0, v=0
+  Got:      y=00, z=1, n=0, c=1, v=0
+Error in Compare: a=50, b=30, op=111
+  Expected: y=00, z=0, n=0, c=0, v=0
+  Got:      y=28, z=0, n=0, c=0, v=0
+Exist Function Error
+tb_risc_alu_8bit.v:195: $finish called at 180000 (1ps)

@@ -1,0 +1,50 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time =                    0, clk = 0, rst = 1, en = 0, q = 0000
+Time =                 5000, clk = 1, rst = 1, en = 0, q = 0000
+Time =                10000, clk = 0, rst = 1, en = 0, q = 0000
+Time =                15000, clk = 1, rst = 1, en = 0, q = 0000
+Time =                20000, clk = 0, rst = 0, en = 1, q = 0000
+Time =                25000, clk = 1, rst = 0, en = 1, q = 0000
+Time =                30000, clk = 0, rst = 0, en = 1, q = 0000
+Time =                35000, clk = 1, rst = 0, en = 1, q = 0001
+Time =                40000, clk = 0, rst = 0, en = 1, q = 0001
+Time =                45000, clk = 1, rst = 0, en = 1, q = 0010
+Time =                50000, clk = 0, rst = 0, en = 1, q = 0010
+Time =                55000, clk = 1, rst = 0, en = 1, q = 0011
+Time =                60000, clk = 0, rst = 0, en = 1, q = 0011
+Time =                65000, clk = 1, rst = 0, en = 1, q = 0100
+Time =                70000, clk = 0, rst = 0, en = 1, q = 0100
+Time =                75000, clk = 1, rst = 0, en = 1, q = 0101
+Time =                80000, clk = 0, rst = 0, en = 1, q = 0101
+Time =                85000, clk = 1, rst = 0, en = 1, q = 0110
+Time =                90000, clk = 0, rst = 0, en = 1, q = 0110
+Time =                95000, clk = 1, rst = 0, en = 1, q = 0111
+Time =               100000, clk = 0, rst = 0, en = 1, q = 0111
+Time =               105000, clk = 1, rst = 0, en = 1, q = 1000
+Time =               110000, clk = 0, rst = 0, en = 1, q = 1000
+Time =               115000, clk = 1, rst = 0, en = 1, q = 1001
+Time =               120000, clk = 0, rst = 0, en = 1, q = 1001
+Time =               125000, clk = 1, rst = 0, en = 1, q = 0000
+Time =               130000, clk = 0, rst = 1, en = 1, q = 0000
+Time =               135000, clk = 1, rst = 1, en = 1, q = 0000
+Time =               140000, clk = 0, rst = 0, en = 1, q = 0000
+Time =               145000, clk = 1, rst = 0, en = 1, q = 0000
+Time =               150000, clk = 0, rst = 0, en = 1, q = 0000
+Time =               155000, clk = 1, rst = 0, en = 1, q = 0001
+Time =               160000, clk = 0, rst = 0, en = 1, q = 0001
+Time =               165000, clk = 1, rst = 0, en = 1, q = 0010
+Time =               170000, clk = 0, rst = 0, en = 1, q = 0010
+Time =               175000, clk = 1, rst = 0, en = 1, q = 0011
+Time =               180000, clk = 0, rst = 0, en = 1, q = 0011
+Time =               185000, clk = 1, rst = 0, en = 1, q = 0100
+Error: Pre-enable test failed at time               190000. Input: rst=0, en=1 | Output: 0100 | Expected: 4'b0101
+Time =               190000, clk = 0, rst = 0, en = 0, q = 0100
+Time =               195000, clk = 1, rst = 0, en = 0, q = 0101
+Time =               200000, clk = 0, rst = 0, en = 0, q = 0101
+Time =               205000, clk = 1, rst = 0, en = 0, q = 0101
+Exist Function Error
+tb_bcd_counter_4bit.v:90: $finish called at 210000 (1ps)
+Time =               210000, clk = 0, rst = 0, en = 0, q = 0101

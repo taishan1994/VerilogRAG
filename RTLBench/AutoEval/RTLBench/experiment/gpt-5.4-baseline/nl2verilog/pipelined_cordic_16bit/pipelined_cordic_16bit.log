@@ -1,0 +1,30 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+At time 0: z=0000, sin=0000, cos=0000
+At time 185000: z=0000, sin=0002, cos=7fff
+Error at test case 0:
+  Input angle: 0000
+  Expected sin: 0000, got: 0002
+  Expected cos: 7fff, got: 7fff
+At time 200000: z=3243, sin=0002, cos=7fff
+At time 365000: z=3243, sin=78c6, cos=2a5e
+Error at test case 1:
+  Input angle: 3243
+  Expected sin: 5a82, got: 78c6
+  Expected cos: 5a82, got: 2a5e
+At time 370000: z=6487, sin=78c6, cos=2a5e
+At time 535000: z=6487, sin=4fe9, cos=9bfc
+Error at test case 2:
+  Input angle: 6487
+  Expected sin: 7fff, got: 4fe9
+  Expected cos: 0000, got: 9bfc
+At time 540000: z=8000, sin=4fe9, cos=9bfc
+At time 705000: z=8000, sin=0002, cos=8000
+Error at test case 3:
+  Input angle: 8000
+  Expected sin: 0000, got: 0002
+  Expected cos: 8000, got: 8000
+Exist Function Error
+tb_pipelined_cordic_16bit.v:89: $finish called at 710000 (1ps)

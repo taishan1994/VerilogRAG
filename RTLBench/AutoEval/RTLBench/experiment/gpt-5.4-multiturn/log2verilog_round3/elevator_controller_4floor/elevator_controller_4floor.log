@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test case 2 failed
+Expected: next_floor=2'b11 (floor 4), door=1
+Got: next_floor=10, door=1
+Exist Function Error
+tb_elevator_controller_4floor.v:106: $finish called at 860000 (1ps)

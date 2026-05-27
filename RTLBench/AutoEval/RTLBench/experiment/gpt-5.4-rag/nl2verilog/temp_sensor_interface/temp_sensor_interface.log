@@ -1,0 +1,8 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 - Input: 8'b10101010, Output: 01010101, Expected: 8'b10101010
+Error: Test case 2 - Input: 8'b11001100, Output: 00110011, Expected: 8'b11001100
+Exist Function Error
+tb_temp_sensor_interface.v:115: $finish called at 275000 (1ps)

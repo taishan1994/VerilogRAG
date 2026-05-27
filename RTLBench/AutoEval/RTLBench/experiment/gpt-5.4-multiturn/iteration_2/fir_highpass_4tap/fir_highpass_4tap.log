@@ -1,0 +1,15 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: input=0, output=25, expected=-12
+Error: input=0, output=0, expected=-25
+Error: input=0, output=0, expected=25
+Error: input=0, output=0, expected=12
+Error: input=50, output=-12, expected=0
+Error: input=-64, output=-3, expected=48
+Error: input=-64, output=0, expected=-48
+Error: input=64, output=0, expected=-16
+Error: input=-64, output=0, expected=48
+Exist Function Error
+tb_fir_highpass_4tap.v:91: $finish called at 330000 (1ps)

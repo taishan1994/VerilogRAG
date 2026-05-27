@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 4 failed - Input: sensor=1, Output: open=1, close=0, Expected: open=0, close=1
+Exist Function Error
+tb_auto_door_controller.v:122: $finish called at 5190000 (1ps)

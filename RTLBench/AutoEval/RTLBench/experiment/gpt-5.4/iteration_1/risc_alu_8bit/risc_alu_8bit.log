@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error in Shift left: a=01, b=02, op=101
+  Expected: y=04, z=0, n=0, c=0, v=0
+  Got:      y=02, z=0, n=0, c=0, v=0
+Exist Function Error
+tb_risc_alu_8bit.v:195: $finish called at 180000 (1ps)

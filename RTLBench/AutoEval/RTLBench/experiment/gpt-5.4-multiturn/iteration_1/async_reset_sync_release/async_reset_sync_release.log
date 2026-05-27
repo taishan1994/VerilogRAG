@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: sync_rst should be 0, got 1 (Time=46000, async_rst=0)
+Error: sync_rst should be 0, got 1 (Time=96000, async_rst=0)
+Error: sync_rst should be 0, got 1 (Time=156000, async_rst=0)
+Error: sync_rst should be 0, got 1 (Time=306000, async_rst=0)
+Exist Function Error
+tb_async_reset_sync_release.v:96: $finish called at 306000 (1ps)

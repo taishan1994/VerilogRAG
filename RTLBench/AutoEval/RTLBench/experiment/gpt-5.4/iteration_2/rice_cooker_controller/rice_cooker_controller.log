@@ -1,0 +1,17 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 - IDLE state failed
+Input: mode=00, start=0
+Expected: heater=0, keep_warm=0, done=0
+Got: heater=1, keep_warm=0, done=0
+Error: Test case 4 - WARMING mode failed
+Input: mode=01, start=0
+Expected: heater=0, keep_warm=1, done=0
+Got: heater=1, keep_warm=0, done=0
+Error: Final state check failed
+Expected: heater=0, keep_warm=0, done=0
+Got: heater=0, keep_warm=1, done=0
+Exist Function Error
+tb_rice_cooker_controller.v:135: $finish called at 170000 (1ps)

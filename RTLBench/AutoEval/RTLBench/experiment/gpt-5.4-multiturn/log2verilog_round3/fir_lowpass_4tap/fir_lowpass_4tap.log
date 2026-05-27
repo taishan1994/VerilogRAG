@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error case 6: Input=00010000, Output=00000100, Expected=00001010
+Exist Function Error
+tb_fir_lowpass_4tap.v:103: $finish called at 140000 (1ps)

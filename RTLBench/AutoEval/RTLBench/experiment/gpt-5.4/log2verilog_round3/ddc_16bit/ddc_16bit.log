@@ -1,0 +1,3731 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+VCD info: dumpfile ddc_16bit_tb.vcd opened for output.
+Error in Test Case 1 (DC Input):
+Input: 4000
+Output: i=0000, q=0000
+Expected: i=1000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 1050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 1060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 1070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 1080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 1090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 1100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 1110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 1120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 1130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 1150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 1160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 1170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 1180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 1190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 1200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 1210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 1220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 1230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 1240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 1250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 1260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 1270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 1280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 1290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 1300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 1310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 1320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 1330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 1340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 1350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 1360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 1370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 1380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 1390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 1400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 1410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 1420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 1430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 1440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 1450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 1460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 1470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 1480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 1490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 1500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 1510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 1520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 1530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 1540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 1550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 1560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 1570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 1580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 1590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 1600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 1610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 1620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 1630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 1640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 1650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 1660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 1670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 1680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 1690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 1700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 1710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 1720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 1730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 1740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 1750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 1760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 1770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 1780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 1790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 1800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 1810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 1820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 1830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 1840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 1850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 1860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 1870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 1880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 1890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 1900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 1920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 1930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 1940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 1950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 1960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 1970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 1980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 1990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 2000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 2010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 2020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 2030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 2040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 2050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 2060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 2070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 2080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 2090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 2100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 2110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 2120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 2130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 2150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 2160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 2170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 2180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 2190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 2200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 2210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 2220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 2230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 2240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 2250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 2260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 2270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 2280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 2290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 2300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 2310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 2320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 2330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 2340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 2350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 2360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 2370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 2380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 2390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 2400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 2410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 2420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 2430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 2440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 2450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 2460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 2470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 2480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 2490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 2500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 2510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 2520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 2530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 2540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 2550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 2560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 2570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 2580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 2590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 2600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 2610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 2620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 2630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 2640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 2650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 2660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 2670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 2680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 2690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 2700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 2710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 2720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 2730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 2740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 2750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 2760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 2770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 2780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 2790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 2800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 2810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 2820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 2830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 2840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 2850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 2860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 2870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 2880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 2890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 2900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 2920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 2930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 2940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 2950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 2960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 2970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 2980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 2990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 3000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 3010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 3020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 3030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 3040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 3050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 3060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 3070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 3080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 3090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 3100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 3110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 3120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 3130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 3150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 3160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 3170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 3180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 3190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 3200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 3210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 3220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 3230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 3240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 3250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 3260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 3270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 3280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 3290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 3300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 3310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 3320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 3330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 3340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 3350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 3360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 3370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 3380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 3390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 3400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 3410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 3420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 3430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 3440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 3450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 3460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 3470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 3480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 3490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 3500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 3510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 3520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 3530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 3540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 3550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 3560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 3570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 3580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 3590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 3600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 3610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 3620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 3630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 3640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 3650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 3660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 3670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 3680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 3690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 3700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 3710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 3720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 3730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 3740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 3750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 3760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 3770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 3780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 3790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 3800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 3810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 3820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 3830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 3840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 3850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 3860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 3870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 3880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 3890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 3900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 3920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 3930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 3940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 3950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 3960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 3970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 3980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 3990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 4000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 4010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 4020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 4030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 4040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 4050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 4060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 4070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 4080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 4090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 4100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 4110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 4120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 4130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 4150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 4160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 4170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 4180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 4190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 4200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 4210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 4220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 4230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 4240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 4250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 4260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 4270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 4280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 4290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 4300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 4310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 4320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 4330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 4340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 4350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 4360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 4370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 4380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 4390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 4400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 4410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 4420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 4430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 4440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 4450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 4460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 4470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 4480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 4490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 4500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 4510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 4520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 4530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 4540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 4550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 4560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 4570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 4580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 4590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 4600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 4610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 4620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 4630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 4640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 4650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 4660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 4670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 4680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 4690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 4700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 4710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 4720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 4730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 4740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 4750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 4760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 4770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 4780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 4790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 4800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 4810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 4820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 4830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 4840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 4850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 4860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 4870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 4880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 4890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 4900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 4920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 4930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 4940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 4950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 4960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 4970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 4980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 4990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 5000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 5010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 5020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 5030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 5040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 5050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 5060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 5070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 5080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 5090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 5100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 5110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 5120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 5130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 5150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 5160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 5170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 5180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 5190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 5200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 5210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 5220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 5230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 5240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 5250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 5260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 5270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 5280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 5290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 5300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 5310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 5320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 5330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 5340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 5350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 5360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 5370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 5380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 5390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 5400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 5410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 5420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 5430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 5440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 5450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 5460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 5470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 5480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 5490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 5500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 5510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 5520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 5530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 5540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 5550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 5560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 5570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 5580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 5590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 5600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 5610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 5620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 5630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 5640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 5650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 5660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 5670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 5680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 5690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 5700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 5710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 5720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 5730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 5740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 5750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 5760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 5770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 5780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 5790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 5800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 5810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 5820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 5830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 5840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 5850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 5860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 5870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 5880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 5890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 5900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 5920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 5930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 5940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 5950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 5960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 5970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 5980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 5990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 6000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 6010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 6020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 6030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 6040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 6050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 6060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 6070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 6080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 6090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 6100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 6110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 6120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 6130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 6150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 6160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 6170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 6180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 6190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 6200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 6210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 6220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 6230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 6240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 6250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 6260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 6270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 6280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 6290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 6300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 6310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 6320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 6330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 6340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 6350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 6360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 6370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 6380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 6390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 6400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 6410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 6420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 6430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 6440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 6450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 6460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 6470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 6480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 6490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 6500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 6510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 6520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 6530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 6540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 6550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 6560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 6570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 6580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 6590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 6600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 6610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 6620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 6630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 6640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 6650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 6660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 6670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 6680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 6690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 6700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 6710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 6720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 6730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 6740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 6750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 6760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 6770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 6780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 6790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 6800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 6810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 6820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 6830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 6840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 6850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 6860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 6870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 6880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 6890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 6900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 6920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 6930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 6940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 6950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 6960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 6970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 6980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 6990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 7000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 7010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 7020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 7030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 7040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 7050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 7060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 7070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 7080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 7090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 7100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 7110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 7120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 7130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 7150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 7160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 7170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 7180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 7190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 7200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 7210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 7220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 7230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 7240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 7250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 7260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 7270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 7280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 7290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 7300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 7310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 7320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 7330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 7340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 7350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 7360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 7370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 7380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 7390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 7400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 7410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 7420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 7430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 7440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 7450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 7460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 7470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 7480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 7490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 7500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 7510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 7520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 7530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 7540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 7550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 7560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 7570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 7580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 7590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 7600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 7610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 7620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 7630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 7640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 7650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 7660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 7670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 7680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 7690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 7700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 7710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 7720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 7730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 7740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 7750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 7760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 7770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 7780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 7790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 7800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 7810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 7820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 7830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 7840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 7850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 7860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 7870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 7880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 7890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 7900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 7920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 7930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 7940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 7950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 7960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 7970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 7980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 7990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 8000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 8010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 8020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 8030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 8040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 8050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 8060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 8070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 8080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 8090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 8100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 8110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 8120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 8130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 8150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 8160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 8170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 8180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 8190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 8200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 8210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 8220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 8230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 8240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 8250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 8260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 8270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 8280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 8290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 8300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 8310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 8320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 8330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 8340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 8350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 8360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 8370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 8380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 8390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 8400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 8410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 8420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 8430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 8440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 8450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 8460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 8470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 8480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 8490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 8500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 8510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 8520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 8530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 8540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 8550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 8560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 8570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 8580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 8590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 8600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 8610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 8620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 8630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 8640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 8650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 8660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 8670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 8680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 8690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 8700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 8710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 8720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 8730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 8740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 8750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 8760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 8770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 8780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 8790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 8800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 8810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 8820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 8830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 8840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 8850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 8860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 8870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 8880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 8890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 8900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 8920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 8930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 8940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 8950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 8960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 8970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 8980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 8990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 9000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 9010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 9020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 9030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 9040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 9050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 9060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 9070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 9080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 9090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 9100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 9110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 9120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 9130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 9150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 9160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 9170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 9180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 9190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 9200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 9210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 9220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 9230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 9240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 9250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 9260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 9270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 9280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 9290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 9300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 9310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 9320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 9330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 9340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 9350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 9360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 9370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 9380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 9390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 9400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 9410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 9420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 9430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 9440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 9450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 9460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 9470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 9480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 9490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 9500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 9510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 9520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 9530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 9540000:
+Input: 0000
+Output: i=1fef, q=fbfd
+Expected: i=3fdf, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 9550000:
+Input: 7fbe
+Output: i=3fdf, q=e010
+Expected: i=3f7e, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 9560000:
+Input: eff6
+Output: i=23f2, q=0402
+Expected: i=3edd, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 9570000:
+Input: 8246
+Output: i=3f5e, q=e494
+Expected: i=3dfd, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 9580000:
+Input: 1fd4
+Output: i=2763, q=0bf7
+Expected: i=3cde, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 9590000:
+Input: 79bb
+Output: i=3ddd, q=e986
+Expected: i=3b81, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 9600000:
+Input: d0e2
+Output: i=2a36, q=13bc
+Expected: i=39e8, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 9610000:
+Input: 8c30
+Output: i=3b62, q=eed3
+Expected: i=3815, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 9620000:
+Input: 3da9
+Output: i=2c5e, q=1b31
+Expected: i=3609, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 9630000:
+Input: 6c12
+Output: i=37f8, q=f465
+Expected: i=33c6, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 9640000:
+Input: b4c5
+Output: i=2dd3, q=2239
+Expected: i=3150, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 9650000:
+Input: 9d61
+Output: i=33ac, q=fa27
+Expected: i=2ea7, q=2bcf
+Error in Test Case 2 (Sinusoidal Input) at time 9660000:
+Input: 579e
+Output: i=2e8f, q=28b6
+Expected: i=2bcf, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 9670000:
+Input: 579e
+Output: i=2e8f, q=0000
+Expected: i=28cb, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 9680000:
+Input: 9d61
+Output: i=2e8f, q=2e8f
+Expected: i=259e, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 9690000:
+Input: b4c5
+Output: i=28b6, q=05d9
+Expected: i=224a, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 9700000:
+Input: 6c12
+Output: i=2dd3, q=33ac
+Expected: i=1ed5, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 9710000:
+Input: 3da9
+Output: i=2239, q=0b9a
+Expected: i=1b3f, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 9720000:
+Input: 8c30
+Output: i=2c5e, q=37f8
+Expected: i=178f, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 9730000:
+Input: d0e2
+Output: i=1b31, q=112c
+Expected: i=13c6, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 9740000:
+Input: 79bb
+Output: i=2a36, q=3b62
+Expected: i=0fea, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 9750000:
+Input: 1fd4
+Output: i=13bc, q=1679
+Expected: i=0bfe, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 9760000:
+Input: 8246
+Output: i=2763, q=3ddd
+Expected: i=0805, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 9770000:
+Input: eff6
+Output: i=0bf7, q=1b6c
+Expected: i=0404, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 9780000:
+Input: 7fbe
+Output: i=23f2, q=3f5e
+Expected: i=0000, q=4000
+Error in Test Case 2 (Sinusoidal Input) at time 9790000:
+Input: 0000
+Output: i=0402, q=1fef
+Expected: i=fbfc, q=3fdf
+Error in Test Case 2 (Sinusoidal Input) at time 9800000:
+Input: 8042
+Output: i=1fef, q=3fdf
+Expected: i=f7fb, q=3f7e
+Error in Test Case 2 (Sinusoidal Input) at time 9810000:
+Input: 100a
+Output: i=fbfd, q=23f2
+Expected: i=f402, q=3edd
+Error in Test Case 2 (Sinusoidal Input) at time 9820000:
+Input: 7dba
+Output: i=1b6c, q=3f5e
+Expected: i=f016, q=3dfd
+Error in Test Case 2 (Sinusoidal Input) at time 9830000:
+Input: e02c
+Output: i=f408, q=2763
+Expected: i=ec3a, q=3cde
+Error in Test Case 2 (Sinusoidal Input) at time 9840000:
+Input: 8645
+Output: i=1679, q=3ddd
+Expected: i=e871, q=3b81
+Error in Test Case 2 (Sinusoidal Input) at time 9850000:
+Input: 2f1e
+Output: i=ec43, q=2a36
+Expected: i=e4c1, q=39e8
+Error in Test Case 2 (Sinusoidal Input) at time 9860000:
+Input: 73d0
+Output: i=112c, q=3b62
+Expected: i=e12b, q=3815
+Error in Test Case 2 (Sinusoidal Input) at time 9870000:
+Input: c257
+Output: i=e4ce, q=2c5e
+Expected: i=ddb6, q=3609
+Error in Test Case 2 (Sinusoidal Input) at time 9880000:
+Input: 93ee
+Output: i=0b9a, q=37f8
+Expected: i=da62, q=33c6
+Error in Test Case 2 (Sinusoidal Input) at time 9890000:
+Input: 4b3b
+Output: i=ddc7, q=2dd3
+Expected: i=d735, q=3150
+Error in Test Case 2 (Sinusoidal Input) at time 9900000:
+Input: 629f
+Output: i=05d9, q=33ac
+Expected: i=d431, q=2ea7
+Error in Test Case 2 (Sinusoidal Input) at time 9920000:
+Input: a862
+Output: i=0000, q=2e8f
+Expected: i=ceb0, q=28cb
+Error in Test Case 2 (Sinusoidal Input) at time 9930000:
+Input: 629f
+Output: i=d170, q=2e8f
+Expected: i=cc3a, q=259e
+Error in Test Case 2 (Sinusoidal Input) at time 9940000:
+Input: 4b3b
+Output: i=fa27, q=28b6
+Expected: i=c9f7, q=224a
+Error in Test Case 2 (Sinusoidal Input) at time 9950000:
+Input: 93ee
+Output: i=cc53, q=2dd3
+Expected: i=c7eb, q=1ed5
+Error in Test Case 2 (Sinusoidal Input) at time 9960000:
+Input: c257
+Output: i=f465, q=2239
+Expected: i=c618, q=1b3f
+Error in Test Case 2 (Sinusoidal Input) at time 9970000:
+Input: 73d0
+Output: i=c807, q=2c5e
+Expected: i=c47f, q=178f
+Error in Test Case 2 (Sinusoidal Input) at time 9980000:
+Input: 2f1e
+Output: i=eed3, q=1b31
+Expected: i=c322, q=13c6
+Error in Test Case 2 (Sinusoidal Input) at time 9990000:
+Input: 8645
+Output: i=c49d, q=2a36
+Expected: i=c203, q=0fea
+Error in Test Case 2 (Sinusoidal Input) at time 10000000:
+Input: e02c
+Output: i=e986, q=13bc
+Expected: i=c123, q=0bfe
+Error in Test Case 2 (Sinusoidal Input) at time 10010000:
+Input: 7dba
+Output: i=c222, q=2763
+Expected: i=c082, q=0805
+Error in Test Case 2 (Sinusoidal Input) at time 10020000:
+Input: 100a
+Output: i=e494, q=0bf7
+Expected: i=c021, q=0404
+Error in Test Case 2 (Sinusoidal Input) at time 10030000:
+Input: 8042
+Output: i=c0a2, q=23f2
+Expected: i=c000, q=0000
+Error in Test Case 2 (Sinusoidal Input) at time 10040000:
+Input: 0000
+Output: i=e010, q=0402
+Expected: i=c021, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 10050000:
+Input: 7fbe
+Output: i=c021, q=1fef
+Expected: i=c082, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 10060000:
+Input: eff6
+Output: i=dc0e, q=fbfd
+Expected: i=c123, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 10070000:
+Input: 8246
+Output: i=c0a2, q=1b6c
+Expected: i=c203, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 10080000:
+Input: 1fd4
+Output: i=d89c, q=f408
+Expected: i=c322, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 10090000:
+Input: 79bb
+Output: i=c222, q=1679
+Expected: i=c47f, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 10100000:
+Input: d0e2
+Output: i=d5c9, q=ec43
+Expected: i=c618, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 10110000:
+Input: 8c30
+Output: i=c49d, q=112c
+Expected: i=c7eb, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 10120000:
+Input: 3da9
+Output: i=d3a1, q=e4ce
+Expected: i=c9f7, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 10130000:
+Input: 6c12
+Output: i=c807, q=0b9a
+Expected: i=cc3a, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 10150000:
+Input: 9d61
+Output: i=cc53, q=05d9
+Expected: i=d159, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 10160000:
+Input: 579e
+Output: i=d170, q=d749
+Expected: i=d431, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 10170000:
+Input: 579e
+Output: i=d170, q=0000
+Expected: i=d735, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 10180000:
+Input: 9d61
+Output: i=d170, q=d170
+Expected: i=da62, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 10190000:
+Input: b4c5
+Output: i=d749, q=fa27
+Expected: i=ddb6, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 10200000:
+Input: 6c12
+Output: i=d22c, q=cc53
+Expected: i=e12b, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 10210000:
+Input: 3da9
+Output: i=ddc7, q=f465
+Expected: i=e4c1, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 10220000:
+Input: 8c30
+Output: i=d3a1, q=c807
+Expected: i=e871, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 10230000:
+Input: d0e2
+Output: i=e4ce, q=eed3
+Expected: i=ec3a, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 10240000:
+Input: 79bb
+Output: i=d5c9, q=c49d
+Expected: i=f016, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 10250000:
+Input: 1fd4
+Output: i=ec43, q=e986
+Expected: i=f402, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 10260000:
+Input: 8246
+Output: i=d89c, q=c222
+Expected: i=f7fb, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 10270000:
+Input: eff6
+Output: i=f408, q=e494
+Expected: i=fbfc, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 10280000:
+Input: 7fbe
+Output: i=dc0e, q=c0a2
+Expected: i=0000, q=c000
+Error in Test Case 2 (Sinusoidal Input) at time 10290000:
+Input: 0000
+Output: i=fbfd, q=e010
+Expected: i=0404, q=c021
+Error in Test Case 2 (Sinusoidal Input) at time 10300000:
+Input: 8042
+Output: i=e010, q=c021
+Expected: i=0805, q=c082
+Error in Test Case 2 (Sinusoidal Input) at time 10310000:
+Input: 100a
+Output: i=0402, q=dc0e
+Expected: i=0bfe, q=c123
+Error in Test Case 2 (Sinusoidal Input) at time 10320000:
+Input: 7dba
+Output: i=e494, q=c0a2
+Expected: i=0fea, q=c203
+Error in Test Case 2 (Sinusoidal Input) at time 10330000:
+Input: e02c
+Output: i=0bf7, q=d89c
+Expected: i=13c6, q=c322
+Error in Test Case 2 (Sinusoidal Input) at time 10340000:
+Input: 8645
+Output: i=e986, q=c222
+Expected: i=178f, q=c47f
+Error in Test Case 2 (Sinusoidal Input) at time 10350000:
+Input: 2f1e
+Output: i=13bc, q=d5c9
+Expected: i=1b3f, q=c618
+Error in Test Case 2 (Sinusoidal Input) at time 10360000:
+Input: 73d0
+Output: i=eed3, q=c49d
+Expected: i=1ed5, q=c7eb
+Error in Test Case 2 (Sinusoidal Input) at time 10370000:
+Input: c257
+Output: i=1b31, q=d3a1
+Expected: i=224a, q=c9f7
+Error in Test Case 2 (Sinusoidal Input) at time 10380000:
+Input: 93ee
+Output: i=f465, q=c807
+Expected: i=259e, q=cc3a
+Error in Test Case 2 (Sinusoidal Input) at time 10390000:
+Input: 4b3b
+Output: i=2239, q=d22c
+Expected: i=28cb, q=ceb0
+Error in Test Case 2 (Sinusoidal Input) at time 10400000:
+Input: 629f
+Output: i=fa27, q=cc53
+Expected: i=2bcf, q=d159
+Error in Test Case 2 (Sinusoidal Input) at time 10410000:
+Input: a862
+Output: i=28b6, q=d170
+Expected: i=2ea7, q=d431
+Error in Test Case 2 (Sinusoidal Input) at time 10420000:
+Input: a862
+Output: i=0000, q=d170
+Expected: i=3150, q=d735
+Error in Test Case 2 (Sinusoidal Input) at time 10430000:
+Input: 629f
+Output: i=2e8f, q=d170
+Expected: i=33c6, q=da62
+Error in Test Case 2 (Sinusoidal Input) at time 10440000:
+Input: 4b3b
+Output: i=05d9, q=d749
+Expected: i=3609, q=ddb6
+Error in Test Case 2 (Sinusoidal Input) at time 10450000:
+Input: 93ee
+Output: i=33ac, q=d22c
+Expected: i=3815, q=e12b
+Error in Test Case 2 (Sinusoidal Input) at time 10460000:
+Input: c257
+Output: i=0b9a, q=ddc7
+Expected: i=39e8, q=e4c1
+Error in Test Case 2 (Sinusoidal Input) at time 10470000:
+Input: 73d0
+Output: i=37f8, q=d3a1
+Expected: i=3b81, q=e871
+Error in Test Case 2 (Sinusoidal Input) at time 10480000:
+Input: 2f1e
+Output: i=112c, q=e4ce
+Expected: i=3cde, q=ec3a
+Error in Test Case 2 (Sinusoidal Input) at time 10490000:
+Input: 8645
+Output: i=3b62, q=d5c9
+Expected: i=3dfd, q=f016
+Error in Test Case 2 (Sinusoidal Input) at time 10500000:
+Input: e02c
+Output: i=1679, q=ec43
+Expected: i=3edd, q=f402
+Error in Test Case 2 (Sinusoidal Input) at time 10510000:
+Input: 7dba
+Output: i=3ddd, q=d89c
+Expected: i=3f7e, q=f7fb
+Error in Test Case 2 (Sinusoidal Input) at time 10520000:
+Input: 100a
+Output: i=1b6c, q=f408
+Expected: i=3fdf, q=fbfc
+Error in Test Case 2 (Sinusoidal Input) at time 10530000:
+Input: 8042
+Output: i=3f5e, q=dc0e
+Expected: i=4000, q=0000
+Exist Function Error
+tb_ddc_16bit.v:135: $finish called at 11633000 (1ps)

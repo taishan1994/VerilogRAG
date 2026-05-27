@@ -1,0 +1,15 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: d = 0 (binary 0000), seg = 0000001, expected = 1000000
+Error: d = 1 (binary 0001), seg = 1001111, expected = 1111001
+Error: d = 2 (binary 0010), seg = 0010010, expected = 0100100
+Error: d = 3 (binary 0011), seg = 0000110, expected = 0110000
+Error: d = 4 (binary 0100), seg = 1001100, expected = 0011001
+Error: d = 5 (binary 0101), seg = 0100100, expected = 0010010
+Error: d = 6 (binary 0110), seg = 0100000, expected = 0000010
+Error: d = 7 (binary 0111), seg = 0001111, expected = 1111000
+Error: d = 9 (binary 1001), seg = 0000100, expected = 0010000
+Exist Function Error
+tb_bcd_to_7seg.v:71: $finish called at 170000 (1ps)

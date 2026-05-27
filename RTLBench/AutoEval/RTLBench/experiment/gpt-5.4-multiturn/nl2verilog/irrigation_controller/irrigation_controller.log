@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error Case 1: Input - moisture=1, manual=0 | Output - irrigate=1 | Expected - irrigate=0
+Exist Function Error
+tb_irrigation_controller.v:101: $finish called at 310000 (1ps)

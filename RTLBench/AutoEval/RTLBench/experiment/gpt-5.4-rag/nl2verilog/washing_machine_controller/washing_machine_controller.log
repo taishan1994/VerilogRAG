@@ -1,0 +1,8 @@
+## Syntax Result:
+tb_washing_machine_controller.v:147: error: Unable to bind wire/reg/memory `uut.current_state' in `tb_washing_machine_controller'
+1 error(s) during elaboration.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

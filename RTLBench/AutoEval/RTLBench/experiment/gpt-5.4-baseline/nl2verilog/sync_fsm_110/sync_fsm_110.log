@@ -1,0 +1,9 @@
+## Syntax Result:
+tb_sync_fsm_110.v:70: error: Unable to bind wire/reg/memory `uut.current_state' in `tb_sync_fsm_110'
+tb_sync_fsm_110.v:70: error: Unable to elaborate condition expression.
+2 error(s) during elaboration.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

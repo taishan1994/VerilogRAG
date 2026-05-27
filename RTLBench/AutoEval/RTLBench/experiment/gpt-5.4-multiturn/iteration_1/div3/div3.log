@@ -1,0 +1,8 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at 36000 (cycle 1): Expected clk_out = 0, got 1
+Error at 236000: Output period incorrect, expected 30ns
+Exist Function Error
+tb_div3.v:94: $finish called at 256000 (1ps)

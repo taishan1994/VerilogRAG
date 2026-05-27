@@ -1,0 +1,36 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+SCLK negedge at time                    0
+SCLK posedge at time                45000, MOSI=1
+SCLK negedge at time                55000
+SCLK posedge at time                65000, MOSI=0
+SCLK negedge at time                75000
+SCLK posedge at time                85000, MOSI=1
+SCLK negedge at time                95000
+SCLK posedge at time               105000, MOSI=0
+SCLK negedge at time               115000
+SCLK posedge at time               125000, MOSI=1
+SCLK negedge at time               135000
+SCLK posedge at time               145000, MOSI=0
+SCLK negedge at time               155000
+SCLK posedge at time               165000, MOSI=1
+SCLK negedge at time               175000
+SCLK posedge at time               185000, MOSI=0
+SCLK negedge at time               195000
+SCLK posedge at time               515000, MOSI=1
+SCLK negedge at time               525000
+SCLK posedge at time               535000, MOSI=1
+SCLK negedge at time               540000
+No Function Error
+SCLK posedge at time               575000, MOSI=1
+SCLK negedge at time               585000
+SCLK posedge at time               595000, MOSI=1
+SCLK negedge at time               605000
+SCLK posedge at time               615000, MOSI=0
+SCLK negedge at time               625000
+SCLK posedge at time               635000, MOSI=0
+SCLK negedge at time               645000
+SCLK posedge at time               655000, MOSI=1
+tb_spi_master_8bit.v:104: $finish called at 660000 (1ps)

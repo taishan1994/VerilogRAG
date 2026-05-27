@@ -1,0 +1,8 @@
+## Syntax Result:
+tb_spi_master_32bit.v:112: error: Unable to bind wire/reg/memory `uut.bit_counter' in `tb_spi_master_32bit'
+1 error(s) during elaboration.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

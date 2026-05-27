@@ -1,0 +1,71 @@
+### Chat Model ###
+
+# set API key
+chat_api_key=sk-fxJwvWKZepzDmHolkmF7fwamu2Gcw6KiaE6mate4G11TK
+
+# set base url
+chat_api_base=http://192.168.16.2:8317/v1
+
+# set model provider
+chat_model_provider=openai
+
+# set model name
+chat_model_name=gpt-5.4
+
+# set temperature
+chat_temperature=0
+
+# set max tokens
+chat_max_tokens=10000
+
+
+### Judge Model ###
+
+# set API key
+judge_api_key=sk-8SvkAvKReoFZ8dVmRFylhgkjpb6r1rw5q6I7RcMLb2c9I
+
+# set base url
+judge_api_base=http://192.168.16.2:8317/v1
+
+# set model provider
+judge_model_provider=openai
+
+# set model name
+judge_model_name=gpt-5.4
+
+# set temperature
+judge_temperature=0
+
+# set max tokens
+judge_max_tokens=10000
+
+
+### RAG Settings ###
+
+# enable RAG (true/false)
+rag_enabled=true
+
+# RAG index directory
+rag_index_dir=/nfs/FM/gongoubo/new_project/RTL_Agent/RTLRAG/index
+
+# max examples to retrieve
+rag_max_examples=5
+
+# max tokens per example
+rag_max_example_tokens=3000
+
+# max total context tokens
+rag_max_total_tokens=10000
+
+
+### Iteration Settings ###
+
+# max iterations for optimization (0 = no iteration, 1 = one round of optimization, etc.)
+max_iterations=3
+
+# stop iteration if syntax passes (true/false)
+stop_on_syntax_pass=true
+
+# stop iteration if function passes (true/false)
+stop_on_function_pass=true
+

@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Case 2 - Input=11111111, Output=1, Expected=0
+Error: Case 3 - Input=00000001, Output=0, Expected=1
+Error: Case 4 - Input=10101010, Output=1, Expected=0
+Error: Case 5 - Input=11001100, Output=1, Expected=0
+Error: Case 7 - Input=00000000, Output=1, Expected=0
+tb_parity_checker_8bit.v:92: $finish called at 170000 (1ps)

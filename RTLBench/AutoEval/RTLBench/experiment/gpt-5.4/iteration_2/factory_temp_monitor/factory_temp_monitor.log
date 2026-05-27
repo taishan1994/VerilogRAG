@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_factory_temp_monitor.v:97: $finish called at 70000 (1ps)

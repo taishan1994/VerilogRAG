@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time 1000000: Error: Simulation timeout
+tb_binary_counter_8bit.v:149: $finish called at 1000000 (1ps)

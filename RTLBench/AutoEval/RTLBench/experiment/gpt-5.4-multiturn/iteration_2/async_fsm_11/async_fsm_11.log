@@ -1,0 +1,34 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time =                    0, in = 0, out = 0
+Time =                10000, in = 1, out = 0
+Time =                11000, in = 1, out = 1
+Time =                40000, in = 0, out = 0
+Time =                70000, in = 1, out = 0
+Time =                71000, in = 1, out = 1
+Time =               100000, in = 0, out = 0
+Time =               130000, in = 1, out = 0
+Time =               131000, in = 1, out = 1
+Error at time               135000: in = 1, out = 1 (expected 0)
+Time =               160000, in = 0, out = 0
+Time =               175000, in = 1, out = 0
+Time =               176000, in = 1, out = 1
+Error at time               180000: in = 1, out = 1 (expected 0)
+Error at time               195000: in = 1, out = 1 (expected 0)
+Time =               205000, in = 0, out = 0
+Error at time               210000: in = 0, out = 0 (expected 1)
+Time =               220000, in = 1, out = 0
+Time =               221000, in = 1, out = 1
+Error at time               225000: in = 1, out = 1 (expected 0)
+Error at time               240000: in = 1, out = 1 (expected 0)
+Time =               250000, in = 0, out = 0
+Time =               265000, in = 1, out = 0
+Time =               266000, in = 1, out = 1
+Time =               302000, in = 0, out = 0
+Time =               304000, in = 1, out = 0
+Time =               305000, in = 1, out = 1
+Error: Rapid switching test failed - out = 1 (expected 0)
+Exist Function Error
+tb_async_fsm_11.v:85: $finish called at 309000 (1ps)

@@ -1,0 +1,12 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test case 1 failed: Input=101010101010, Output d=10100100 (expected 10101010), err=1 (expected 0)
+Test case 2 failed: Input=001010101010, Output d=00100100 (expected 10101010), err=1 (expected 1)
+Test case 3 failed: Input=101010101110, Output d=10100101 (expected 10101010), err=1 (expected 1)
+Test case 4 failed: Input=101010101011, Output d=10100100 (expected 10101011), err=1 (expected 1)
+Test case 5 failed: Input=001010101110, Output d=00100101 (expected 10101010), err=1 (expected 1)
+Test case 7 failed: Input=111111111111, Output d=01111111 (expected 11111111), err=1 (expected 0)
+Exist Function Error
+tb_hamming_decoder_12bit.v:111: $finish called at 70000 (1ps)

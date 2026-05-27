@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test case 1 failed: Input 01000000 + j00000000, Got 00000000 + j00000000, Expected 01000000 + j00000000
+Test case 2 failed: Input 00000000 + j01000000, Got 00000000 + j00000000, Expected 00000000 + j11000000
+Test case 3 failed: Input 00101101 + j00101101, Got 11111111 + j00010000, Expected 00000000 + j10101101
+Test case 4 failed: Input 11000000 + j11000000, Got 00000101 + j00001101, Expected 11000000 + j00000000
+Exist Function Error
+tb_pipeline_fft_8pt.v:101: $finish called at 440000 (1ps)

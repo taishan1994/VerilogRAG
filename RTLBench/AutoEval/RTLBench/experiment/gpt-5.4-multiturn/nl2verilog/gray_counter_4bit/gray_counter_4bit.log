@@ -1,0 +1,10 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 17 failed
+Input: en=0, rst=0
+Output: 0000
+Expected: 1000
+Exist Function Error
+tb_gray_counter_4bit.v:109: $finish called at 185000 (1ps)

@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_risc_alu_8bit.v:195: $finish called at 180000 (1ps)

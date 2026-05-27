@@ -1,0 +1,12 @@
+## Syntax Result:
+digital_clock_controller.v:68: error: Concatenation operand "((hour_bin)/('sd10))&(4'd15)" has indefinite width.
+digital_clock_controller.v:68: error: Concatenation operand "((hour_bin)%('sd10))&(4'd15)" has indefinite width.
+digital_clock_controller.v:69: error: Concatenation operand "((minute_bin)/('sd10))&(4'd15)" has indefinite width.
+digital_clock_controller.v:69: error: Concatenation operand "((minute_bin)%('sd10))&(4'd15)" has indefinite width.
+digital_clock_controller.v:67: warning: @* found no sensitivities so it will never trigger.
+4 error(s) during elaboration.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

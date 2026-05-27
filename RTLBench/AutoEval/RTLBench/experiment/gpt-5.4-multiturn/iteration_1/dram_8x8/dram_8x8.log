@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_dram_8x8.v:166: $finish called at 340000 (1ps)

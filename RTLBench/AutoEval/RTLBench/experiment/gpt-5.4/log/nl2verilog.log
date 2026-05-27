@@ -1,0 +1,698 @@
+[2026-04-03 09:12:00] RAG enabled: True
+[2026-04-03 09:12:01] Loaded RAG index with 40755 vectors
+[2026-04-03 09:12:01] Total of 160 modules
+[2026-04-03 09:12:01] [Resume] Completed modules: 0
+[2026-04-03 09:12:01] [Resume] Remaining modules: 160
+[2026-04-03 09:12:01] 2026-04-03 09:12:01 Processing Module 1/160: fft_8pt_8bit
+[2026-04-03 09:12:01] 2026-04-03 09:12:01 Generating Verilog code for description 1
+[2026-04-03 09:12:01] Performing RAG retrieval...
+[2026-04-03 09:12:04] Skipping example 4: too long (3083 tokens)
+[2026-04-03 09:12:04] Skipping example 5: too long (3083 tokens)
+[2026-04-03 09:13:06] 2026-04-03 09:13:06 Verilog code has been saved to ../nl2verilog/fft_8pt_8bit/fft_8pt_8bit.v
+[2026-04-03 09:13:06] 2026-04-03 09:13:06 Processing Module 2/160: aes_encrypt_128
+[2026-04-03 09:13:06] 2026-04-03 09:13:06 Generating Verilog code for description 2
+[2026-04-03 09:13:06] Performing RAG retrieval...
+[2026-04-03 09:15:18] 2026-04-03 09:15:18 Verilog code has been saved to ../nl2verilog/aes_encrypt_128/aes_encrypt_128.v
+[2026-04-03 09:15:18] 2026-04-03 09:15:18 Processing Module 3/160: sort_asc_4
+[2026-04-03 09:15:18] 2026-04-03 09:15:18 Generating Verilog code for description 3
+[2026-04-03 09:15:18] Performing RAG retrieval...
+[2026-04-03 09:15:33] 2026-04-03 09:15:33 Verilog code has been saved to ../nl2verilog/sort_asc_4/sort_asc_4.v
+[2026-04-03 09:15:33] 2026-04-03 09:15:33 Processing Module 4/160: spi_master_32bit
+[2026-04-03 09:15:33] 2026-04-03 09:15:33 Generating Verilog code for description 4
+[2026-04-03 09:15:33] Performing RAG retrieval...
+[2026-04-03 09:16:09] 2026-04-03 09:16:09 Verilog code has been saved to ../nl2verilog/spi_master_32bit/spi_master_32bit.v
+[2026-04-03 09:16:09] 2026-04-03 09:16:09 Processing Module 5/160: ddc_32bit
+[2026-04-03 09:16:09] 2026-04-03 09:16:09 Generating Verilog code for description 5
+[2026-04-03 09:16:09] Performing RAG retrieval...
+[2026-04-03 09:16:10] Skipping example 3: too long (3265 tokens)
+[2026-04-03 09:16:10] Skipping example 5: too long (4850 tokens)
+[2026-04-03 09:16:59] 2026-04-03 09:16:59 Verilog code has been saved to ../nl2verilog/ddc_32bit/ddc_32bit.v
+[2026-04-03 09:16:59] 2026-04-03 09:16:59 Processing Module 6/160: async_fifo_8x8
+[2026-04-03 09:16:59] 2026-04-03 09:16:59 Generating Verilog code for description 6
+[2026-04-03 09:16:59] Performing RAG retrieval...
+[2026-04-03 09:17:26] 2026-04-03 09:17:26 Verilog code has been saved to ../nl2verilog/async_fifo_8x8/async_fifo_8x8.v
+[2026-04-03 09:17:26] 2026-04-03 09:17:26 Processing Module 7/160: uart_tx_32bit
+[2026-04-03 09:17:26] 2026-04-03 09:17:26 Generating Verilog code for description 7
+[2026-04-03 09:17:26] Performing RAG retrieval...
+[2026-04-03 09:17:40] 2026-04-03 09:17:40 Verilog code has been saved to ../nl2verilog/uart_tx_32bit/uart_tx_32bit.v
+[2026-04-03 09:17:40] 2026-04-03 09:17:40 Processing Module 8/160: spi_master_16bit
+[2026-04-03 09:17:40] 2026-04-03 09:17:40 Generating Verilog code for description 8
+[2026-04-03 09:17:40] Performing RAG retrieval...
+[2026-04-03 09:18:04] 2026-04-03 09:18:04 Verilog code has been saved to ../nl2verilog/spi_master_16bit/spi_master_16bit.v
+[2026-04-03 09:18:04] 2026-04-03 09:18:04 Processing Module 9/160: encoder_4to2
+[2026-04-03 09:18:04] 2026-04-03 09:18:04 Generating Verilog code for description 9
+[2026-04-03 09:18:04] Performing RAG retrieval...
+[2026-04-03 09:18:12] 2026-04-03 09:18:12 Verilog code has been saved to ../nl2verilog/encoder_4to2/encoder_4to2.v
+[2026-04-03 09:18:12] 2026-04-03 09:18:12 Processing Module 10/160: or_clock_gating
+[2026-04-03 09:18:12] 2026-04-03 09:18:12 Generating Verilog code for description 10
+[2026-04-03 09:18:12] Performing RAG retrieval...
+[2026-04-03 09:18:16] 2026-04-03 09:18:16 Verilog code has been saved to ../nl2verilog/or_clock_gating/or_clock_gating.v
+[2026-04-03 09:18:16] 2026-04-03 09:18:16 Processing Module 11/160: half_adder
+[2026-04-03 09:18:16] 2026-04-03 09:18:16 Generating Verilog code for description 11
+[2026-04-03 09:18:16] Performing RAG retrieval...
+[2026-04-03 09:18:18] 2026-04-03 09:18:18 Verilog code has been saved to ../nl2verilog/half_adder/half_adder.v
+[2026-04-03 09:18:18] 2026-04-03 09:18:18 Processing Module 12/160: i2c_master_8bit
+[2026-04-03 09:18:18] 2026-04-03 09:18:18 Generating Verilog code for description 12
+[2026-04-03 09:18:18] Performing RAG retrieval...
+[2026-04-03 09:18:19] Skipping example 1: too long (6198 tokens)
+[2026-04-03 09:18:35] 2026-04-03 09:18:35 Verilog code has been saved to ../nl2verilog/i2c_master_8bit/i2c_master_8bit.v
+[2026-04-03 09:18:35] 2026-04-03 09:18:35 Processing Module 13/160: ring_counter_16bit
+[2026-04-03 09:18:35] 2026-04-03 09:18:35 Generating Verilog code for description 13
+[2026-04-03 09:18:35] Performing RAG retrieval...
+[2026-04-03 09:18:40] 2026-04-03 09:18:40 Verilog code has been saved to ../nl2verilog/ring_counter_16bit/ring_counter_16bit.v
+[2026-04-03 09:18:40] 2026-04-03 09:18:40 Processing Module 14/160: fan_controller
+[2026-04-03 09:18:41] 2026-04-03 09:18:41 Generating Verilog code for description 14
+[2026-04-03 09:18:41] Performing RAG retrieval...
+[2026-04-03 09:18:50] 2026-04-03 09:18:50 Verilog code has been saved to ../nl2verilog/fan_controller/fan_controller.v
+[2026-04-03 09:18:50] 2026-04-03 09:18:50 Processing Module 15/160: lcm_8bit
+[2026-04-03 09:18:50] 2026-04-03 09:18:50 Generating Verilog code for description 15
+[2026-04-03 09:18:50] Performing RAG retrieval...
+[2026-04-03 09:19:08] 2026-04-03 09:19:08 Verilog code has been saved to ../nl2verilog/lcm_8bit/lcm_8bit.v
+[2026-04-03 09:19:08] 2026-04-03 09:19:08 Processing Module 16/160: siso_shift_reg_4bit
+[2026-04-03 09:19:08] 2026-04-03 09:19:08 Generating Verilog code for description 16
+[2026-04-03 09:19:08] Performing RAG retrieval...
+[2026-04-03 09:19:14] 2026-04-03 09:19:14 Verilog code has been saved to ../nl2verilog/siso_shift_reg_4bit/siso_shift_reg_4bit.v
+[2026-04-03 09:19:14] 2026-04-03 09:19:14 Processing Module 17/160: async_reset_sync_release
+[2026-04-03 09:19:14] 2026-04-03 09:19:14 Generating Verilog code for description 17
+[2026-04-03 09:19:14] Performing RAG retrieval...
+[2026-04-03 09:19:21] 2026-04-03 09:19:21 Verilog code has been saved to ../nl2verilog/async_reset_sync_release/async_reset_sync_release.v
+[2026-04-03 09:19:21] 2026-04-03 09:19:21 Processing Module 18/160: sync_fsm_110
+[2026-04-03 09:19:21] 2026-04-03 09:19:21 Generating Verilog code for description 18
+[2026-04-03 09:19:21] Performing RAG retrieval...
+[2026-04-03 09:19:34] 2026-04-03 09:19:34 Verilog code has been saved to ../nl2verilog/sync_fsm_110/sync_fsm_110.v
+[2026-04-03 09:19:34] 2026-04-03 09:19:34 Processing Module 19/160: multicycle_multiplier_16bit
+[2026-04-03 09:19:34] 2026-04-03 09:19:34 Generating Verilog code for description 19
+[2026-04-03 09:19:34] Performing RAG retrieval...
+[2026-04-03 09:19:51] 2026-04-03 09:19:51 Verilog code has been saved to ../nl2verilog/multicycle_multiplier_16bit/multicycle_multiplier_16bit.v
+[2026-04-03 09:19:51] 2026-04-03 09:19:51 Processing Module 20/160: fp_adder_32bit
+[2026-04-03 09:19:51] 2026-04-03 09:19:51 Generating Verilog code for description 20
+[2026-04-03 09:19:51] Performing RAG retrieval...
+[2026-04-03 09:20:44] 2026-04-03 09:20:44 Verilog code has been saved to ../nl2verilog/fp_adder_32bit/fp_adder_32bit.v
+[2026-04-03 09:20:44] 2026-04-03 09:20:44 Processing Module 21/160: pipeline_fft_8pt
+[2026-04-03 09:20:44] 2026-04-03 09:20:44 Generating Verilog code for description 21
+[2026-04-03 09:20:44] Performing RAG retrieval...
+[2026-04-03 09:20:45] Skipping example 4: too long (3314 tokens)
+[2026-04-03 09:20:45] Skipping example 5: too long (3083 tokens)
+[2026-04-03 09:22:42] 2026-04-03 09:22:42 Verilog code has been saved to ../nl2verilog/pipeline_fft_8pt/pipeline_fft_8pt.v
+[2026-04-03 09:22:42] 2026-04-03 09:22:42 Processing Module 22/160: cnn_accelerator
+[2026-04-03 09:22:42] 2026-04-03 09:22:42 Generating Verilog code for description 22
+[2026-04-03 09:22:42] Performing RAG retrieval...
+[2026-04-03 09:22:43] Skipping example 4: too long (3698 tokens)
+[2026-04-03 09:22:43] Skipping example 5: too long (3730 tokens)
+[2026-04-03 09:23:08] 2026-04-03 09:23:08 Verilog code has been saved to ../nl2verilog/cnn_accelerator/cnn_accelerator.v
+[2026-04-03 09:23:08] 2026-04-03 09:23:08 Processing Module 23/160: signed_divider_8bit
+[2026-04-03 09:23:08] 2026-04-03 09:23:08 Generating Verilog code for description 23
+[2026-04-03 09:23:08] Performing RAG retrieval...
+[2026-04-03 09:23:16] Skipping example 3: too long (3542575 tokens)
+[2026-04-03 09:23:37] 2026-04-03 09:23:37 Verilog code has been saved to ../nl2verilog/signed_divider_8bit/signed_divider_8bit.v
+[2026-04-03 09:23:37] 2026-04-03 09:23:37 Processing Module 24/160: or_gate_32bit
+[2026-04-03 09:23:37] 2026-04-03 09:23:37 Generating Verilog code for description 24
+[2026-04-03 09:23:37] Performing RAG retrieval...
+[2026-04-03 09:23:41] 2026-04-03 09:23:41 Verilog code has been saved to ../nl2verilog/or_gate_32bit/or_gate_32bit.v
+[2026-04-03 09:23:41] 2026-04-03 09:23:41 Processing Module 25/160: tmr_voter_8bit
+[2026-04-03 09:23:41] 2026-04-03 09:23:41 Generating Verilog code for description 25
+[2026-04-03 09:23:41] Performing RAG retrieval...
+[2026-04-03 09:23:47] 2026-04-03 09:23:47 Verilog code has been saved to ../nl2verilog/tmr_voter_8bit/tmr_voter_8bit.v
+[2026-04-03 09:23:47] 2026-04-03 09:23:47 Processing Module 26/160: multicycle_divider_16bit
+[2026-04-03 09:23:47] 2026-04-03 09:23:47 Generating Verilog code for description 26
+[2026-04-03 09:23:47] Performing RAG retrieval...
+[2026-04-03 09:24:15] 2026-04-03 09:24:15 Verilog code has been saved to ../nl2verilog/multicycle_divider_16bit/multicycle_divider_16bit.v
+[2026-04-03 09:24:15] 2026-04-03 09:24:15 Processing Module 27/160: sram_8x8
+[2026-04-03 09:24:15] 2026-04-03 09:24:15 Generating Verilog code for description 27
+[2026-04-03 09:24:15] Performing RAG retrieval...
+[2026-04-03 09:24:22] 2026-04-03 09:24:22 Verilog code has been saved to ../nl2verilog/sram_8x8/sram_8x8.v
+[2026-04-03 09:24:22] 2026-04-03 09:24:22 Processing Module 28/160: uart_tx_16bit
+[2026-04-03 09:24:22] 2026-04-03 09:24:22 Generating Verilog code for description 28
+[2026-04-03 09:24:22] Performing RAG retrieval...
+[2026-04-03 09:24:36] 2026-04-03 09:24:36 Verilog code has been saved to ../nl2verilog/uart_tx_16bit/uart_tx_16bit.v
+[2026-04-03 09:24:36] 2026-04-03 09:24:36 Processing Module 29/160: wallace_multiplier_32bit
+[2026-04-03 09:24:36] 2026-04-03 09:24:36 Generating Verilog code for description 29
+[2026-04-03 09:24:36] Performing RAG retrieval...
+[2026-04-03 09:24:37] Skipping example 1: too long (62543 tokens)
+[2026-04-03 09:24:37] Skipping example 2: too long (62543 tokens)
+[2026-04-03 09:24:37] Skipping example 3: too long (62543 tokens)
+[2026-04-03 09:26:09] 2026-04-03 09:26:09 Verilog code has been saved to ../nl2verilog/wallace_multiplier_32bit/wallace_multiplier_32bit.v
+[2026-04-03 09:26:09] 2026-04-03 09:26:09 Processing Module 30/160: full_subtractor
+[2026-04-03 09:26:09] 2026-04-03 09:26:09 Generating Verilog code for description 30
+[2026-04-03 09:26:09] Performing RAG retrieval...
+[2026-04-03 09:26:12] 2026-04-03 09:26:12 Verilog code has been saved to ../nl2verilog/full_subtractor/full_subtractor.v
+[2026-04-03 09:26:12] 2026-04-03 09:26:12 Processing Module 31/160: rom_8x8
+[2026-04-03 09:26:12] 2026-04-03 09:26:12 Generating Verilog code for description 31
+[2026-04-03 09:26:12] Performing RAG retrieval...
+[2026-04-03 09:26:13] Skipping example 1: too long (8180 tokens)
+[2026-04-03 09:26:13] Skipping example 2: too long (8180 tokens)
+[2026-04-03 09:26:13] Skipping example 3: too long (8180 tokens)
+[2026-04-03 09:26:17] 2026-04-03 09:26:17 Verilog code has been saved to ../nl2verilog/rom_8x8/rom_8x8.v
+[2026-04-03 09:26:17] 2026-04-03 09:26:17 Processing Module 32/160: crc8
+[2026-04-03 09:26:17] 2026-04-03 09:26:17 Generating Verilog code for description 32
+[2026-04-03 09:26:17] Performing RAG retrieval...
+[2026-04-03 09:26:26] 2026-04-03 09:26:26 Verilog code has been saved to ../nl2verilog/crc8/crc8.v
+[2026-04-03 09:26:26] 2026-04-03 09:26:26 Processing Module 33/160: heart_rate_monitor
+[2026-04-03 09:26:27] 2026-04-03 09:26:27 Generating Verilog code for description 33
+[2026-04-03 09:26:27] Performing RAG retrieval...
+[2026-04-03 09:26:40] 2026-04-03 09:26:40 Verilog code has been saved to ../nl2verilog/heart_rate_monitor/heart_rate_monitor.v
+[2026-04-03 09:26:40] 2026-04-03 09:26:40 Processing Module 34/160: jk_ff
+[2026-04-03 09:26:40] 2026-04-03 09:26:40 Generating Verilog code for description 34
+[2026-04-03 09:26:40] Performing RAG retrieval...
+[2026-04-03 09:26:45] 2026-04-03 09:26:45 Verilog code has been saved to ../nl2verilog/jk_ff/jk_ff.v
+[2026-04-03 09:26:45] 2026-04-03 09:26:45 Processing Module 35/160: auto_door_controller
+[2026-04-03 09:26:45] 2026-04-03 09:26:45 Generating Verilog code for description 35
+[2026-04-03 09:26:45] Performing RAG retrieval...
+[2026-04-03 09:27:01] 2026-04-03 09:27:01 Verilog code has been saved to ../nl2verilog/auto_door_controller/auto_door_controller.v
+[2026-04-03 09:27:01] 2026-04-03 09:27:01 Processing Module 36/160: and_clock_gating
+[2026-04-03 09:27:01] 2026-04-03 09:27:01 Generating Verilog code for description 36
+[2026-04-03 09:27:01] Performing RAG retrieval...
+[2026-04-03 09:27:04] 2026-04-03 09:27:04 Verilog code has been saved to ../nl2verilog/and_clock_gating/and_clock_gating.v
+[2026-04-03 09:27:04] 2026-04-03 09:27:04 Processing Module 37/160: data_minus
+[2026-04-03 09:27:04] 2026-04-03 09:27:04 Generating Verilog code for description 37
+[2026-04-03 09:27:04] Performing RAG retrieval...
+[2026-04-03 09:27:10] 2026-04-03 09:27:10 Verilog code has been saved to ../nl2verilog/data_minus/data_minus.v
+[2026-04-03 09:27:10] 2026-04-03 09:27:10 Processing Module 38/160: bin_to_bcd_8bit
+[2026-04-03 09:27:10] 2026-04-03 09:27:10 Generating Verilog code for description 38
+[2026-04-03 09:27:10] Performing RAG retrieval...
+[2026-04-03 09:27:17] 2026-04-03 09:27:17 Verilog code has been saved to ../nl2verilog/bin_to_bcd_8bit/bin_to_bcd_8bit.v
+[2026-04-03 09:27:17] 2026-04-03 09:27:17 Processing Module 39/160: moore_fsm_101
+[2026-04-03 09:27:17] 2026-04-03 09:27:17 Generating Verilog code for description 39
+[2026-04-03 09:27:17] Performing RAG retrieval...
+[2026-04-03 09:27:27] 2026-04-03 09:27:27 Verilog code has been saved to ../nl2verilog/moore_fsm_101/moore_fsm_101.v
+[2026-04-03 09:27:27] 2026-04-03 09:27:27 Processing Module 40/160: simple_taxi_meter
+[2026-04-03 09:27:27] 2026-04-03 09:27:27 Generating Verilog code for description 40
+[2026-04-03 09:27:27] Performing RAG retrieval...
+[2026-04-03 09:27:43] 2026-04-03 09:27:43 Verilog code has been saved to ../nl2verilog/simple_taxi_meter/simple_taxi_meter.v
+[2026-04-03 09:27:43] 2026-04-03 09:27:43 Processing Module 41/160: pipelined_cordic_16bit
+[2026-04-03 09:27:43] 2026-04-03 09:27:43 Generating Verilog code for description 41
+[2026-04-03 09:27:43] Performing RAG retrieval...
+[2026-04-03 09:27:43] Skipping example 1: too long (3335 tokens)
+[2026-04-03 09:27:43] Skipping example 2: too long (3335 tokens)
+[2026-04-03 09:27:43] Skipping example 3: too long (3335 tokens)
+[2026-04-03 09:27:43] Skipping example 5: too long (6503 tokens)
+[2026-04-03 09:29:13] 2026-04-03 09:29:13 Verilog code has been saved to ../nl2verilog/pipelined_cordic_16bit/pipelined_cordic_16bit.v
+[2026-04-03 09:29:13] 2026-04-03 09:29:13 Processing Module 42/160: booth_multiplier_16bit
+[2026-04-03 09:29:13] 2026-04-03 09:29:13 Generating Verilog code for description 42
+[2026-04-03 09:29:13] Performing RAG retrieval...
+[2026-04-03 09:29:38] 2026-04-03 09:29:38 Verilog code has been saved to ../nl2verilog/booth_multiplier_16bit/booth_multiplier_16bit.v
+[2026-04-03 09:29:38] 2026-04-03 09:29:38 Processing Module 43/160: bch_encoder_15_11
+[2026-04-03 09:29:38] 2026-04-03 09:29:38 Generating Verilog code for description 43
+[2026-04-03 09:29:38] Performing RAG retrieval...
+[2026-04-03 09:29:38] Skipping example 1: too long (30370 tokens)
+[2026-04-03 09:30:05] 2026-04-03 09:30:05 Verilog code has been saved to ../nl2verilog/bch_encoder_15_11/bch_encoder_15_11.v
+[2026-04-03 09:30:05] 2026-04-03 09:30:05 Processing Module 44/160: cordic_16bit
+[2026-04-03 09:30:05] 2026-04-03 09:30:05 Generating Verilog code for description 44
+[2026-04-03 09:30:05] Performing RAG retrieval...
+[2026-04-03 09:30:05] Skipping example 2: too long (3335 tokens)
+[2026-04-03 09:30:05] Skipping example 3: too long (3335 tokens)
+[2026-04-03 09:30:05] Skipping example 4: too long (3335 tokens)
+[2026-04-03 09:30:05] Skipping example 5: too long (6503 tokens)
+[2026-04-03 09:31:28] 2026-04-03 09:31:28 Verilog code has been saved to ../nl2verilog/cordic_16bit/cordic_16bit.v
+[2026-04-03 09:31:28] 2026-04-03 09:31:28 Processing Module 45/160: reset_1bit
+[2026-04-03 09:31:28] 2026-04-03 09:31:28 Generating Verilog code for description 45
+[2026-04-03 09:31:28] Performing RAG retrieval...
+[2026-04-03 09:31:33] 2026-04-03 09:31:33 Verilog code has been saved to ../nl2verilog/reset_1bit/reset_1bit.v
+[2026-04-03 09:31:33] 2026-04-03 09:31:33 Processing Module 46/160: fir_lowpass_4tap
+[2026-04-03 09:31:33] 2026-04-03 09:31:33 Generating Verilog code for description 46
+[2026-04-03 09:31:33] Performing RAG retrieval...
+[2026-04-03 09:31:48] 2026-04-03 09:31:48 Verilog code has been saved to ../nl2verilog/fir_lowpass_4tap/fir_lowpass_4tap.v
+[2026-04-03 09:31:48] 2026-04-03 09:31:48 Processing Module 47/160: factory_temp_monitor
+[2026-04-03 09:31:48] 2026-04-03 09:31:48 Generating Verilog code for description 47
+[2026-04-03 09:31:48] Performing RAG retrieval...
+[2026-04-03 09:31:52] 2026-04-03 09:31:52 Verilog code has been saved to ../nl2verilog/factory_temp_monitor/factory_temp_monitor.v
+[2026-04-03 09:31:52] 2026-04-03 09:31:52 Processing Module 48/160: lfsr_16bit
+[2026-04-03 09:31:52] 2026-04-03 09:31:52 Generating Verilog code for description 48
+[2026-04-03 09:31:52] Performing RAG retrieval...
+[2026-04-03 09:31:58] 2026-04-03 09:31:58 Verilog code has been saved to ../nl2verilog/lfsr_16bit/lfsr_16bit.v
+[2026-04-03 09:31:58] 2026-04-03 09:31:58 Processing Module 49/160: sqrt_32bit
+[2026-04-03 09:31:58] 2026-04-03 09:31:58 Generating Verilog code for description 49
+[2026-04-03 09:31:58] Performing RAG retrieval...
+[2026-04-03 09:31:59] Skipping example 1: too long (3800 tokens)
+[2026-04-03 09:32:13] 2026-04-03 09:32:13 Verilog code has been saved to ../nl2verilog/sqrt_32bit/sqrt_32bit.v
+[2026-04-03 09:32:13] 2026-04-03 09:32:13 Processing Module 50/160: assembly_line_controller
+[2026-04-03 09:32:13] 2026-04-03 09:32:13 Generating Verilog code for description 50
+[2026-04-03 09:32:13] Performing RAG retrieval...
+[2026-04-03 09:32:29] 2026-04-03 09:32:29 Verilog code has been saved to ../nl2verilog/assembly_line_controller/assembly_line_controller.v
+[2026-04-03 09:32:29] 2026-04-03 09:32:29 Processing Module 51/160: smart_curtain_controller
+[2026-04-03 09:32:29] 2026-04-03 09:32:29 Generating Verilog code for description 51
+[2026-04-03 09:32:29] Performing RAG retrieval...
+[2026-04-03 09:32:37] 2026-04-03 09:32:37 Verilog code has been saved to ../nl2verilog/smart_curtain_controller/smart_curtain_controller.v
+[2026-04-03 09:32:37] 2026-04-03 09:32:37 Processing Module 52/160: bin_to_gray_4bit
+[2026-04-03 09:32:37] 2026-04-03 09:32:37 Generating Verilog code for description 52
+[2026-04-03 09:32:37] Performing RAG retrieval...
+[2026-04-03 09:32:41] 2026-04-03 09:32:41 Verilog code has been saved to ../nl2verilog/bin_to_gray_4bit/bin_to_gray_4bit.v
+[2026-04-03 09:32:41] 2026-04-03 09:32:41 Processing Module 53/160: pipo_shift_reg_4bit
+[2026-04-03 09:32:41] 2026-04-03 09:32:41 Generating Verilog code for description 53
+[2026-04-03 09:32:41] Performing RAG retrieval...
+[2026-04-03 09:32:47] 2026-04-03 09:32:47 Verilog code has been saved to ../nl2verilog/pipo_shift_reg_4bit/pipo_shift_reg_4bit.v
+[2026-04-03 09:32:47] 2026-04-03 09:32:47 Processing Module 54/160: unsigned_divider_8bit
+[2026-04-03 09:32:47] 2026-04-03 09:32:47 Generating Verilog code for description 54
+[2026-04-03 09:32:47] Performing RAG retrieval...
+[2026-04-03 09:32:56] 2026-04-03 09:32:56 Verilog code has been saved to ../nl2verilog/unsigned_divider_8bit/unsigned_divider_8bit.v
+[2026-04-03 09:32:56] 2026-04-03 09:32:56 Processing Module 55/160: bcd_to_7seg
+[2026-04-03 09:32:56] 2026-04-03 09:32:56 Generating Verilog code for description 55
+[2026-04-03 09:32:56] Performing RAG retrieval...
+[2026-04-03 09:33:04] 2026-04-03 09:33:04 Verilog code has been saved to ../nl2verilog/bcd_to_7seg/bcd_to_7seg.v
+[2026-04-03 09:33:04] 2026-04-03 09:33:04 Processing Module 56/160: d_ff_en
+[2026-04-03 09:33:04] 2026-04-03 09:33:04 Generating Verilog code for description 56
+[2026-04-03 09:33:04] Performing RAG retrieval...
+[2026-04-03 09:33:08] 2026-04-03 09:33:08 Verilog code has been saved to ../nl2verilog/d_ff_en/d_ff_en.v
+[2026-04-03 09:33:08] 2026-04-03 09:33:08 Processing Module 57/160: not_gate
+[2026-04-03 09:33:08] 2026-04-03 09:33:08 Generating Verilog code for description 57
+[2026-04-03 09:33:08] Performing RAG retrieval...
+[2026-04-03 09:33:10] 2026-04-03 09:33:10 Verilog code has been saved to ../nl2verilog/not_gate/not_gate.v
+[2026-04-03 09:33:10] 2026-04-03 09:33:10 Processing Module 58/160: bit_comparator
+[2026-04-03 09:33:10] 2026-04-03 09:33:10 Generating Verilog code for description 58
+[2026-04-03 09:33:10] Performing RAG retrieval...
+[2026-04-03 09:33:14] 2026-04-03 09:33:14 Verilog code has been saved to ../nl2verilog/bit_comparator/bit_comparator.v
+[2026-04-03 09:33:14] 2026-04-03 09:33:14 Processing Module 59/160: fp_adder_16bit
+[2026-04-03 09:33:14] 2026-04-03 09:33:14 Generating Verilog code for description 59
+[2026-04-03 09:33:14] Performing RAG retrieval...
+[2026-04-03 09:33:15] Skipping example 2: too long (3327 tokens)
+[2026-04-03 09:34:32] 2026-04-03 09:34:32 Verilog code has been saved to ../nl2verilog/fp_adder_16bit/fp_adder_16bit.v
+[2026-04-03 09:34:32] 2026-04-03 09:34:32 Processing Module 60/160: mag_comparator_8bit
+[2026-04-03 09:34:32] 2026-04-03 09:34:32 Generating Verilog code for description 60
+[2026-04-03 09:34:32] Performing RAG retrieval...
+[2026-04-03 09:34:37] 2026-04-03 09:34:37 Verilog code has been saved to ../nl2verilog/mag_comparator_8bit/mag_comparator_8bit.v
+[2026-04-03 09:34:37] 2026-04-03 09:34:37 Processing Module 61/160: pipelined_adder_16bit_4stage
+[2026-04-03 09:34:37] 2026-04-03 09:34:37 Generating Verilog code for description 61
+[2026-04-03 09:34:37] Performing RAG retrieval...
+[2026-04-03 09:36:01] 2026-04-03 09:36:01 Verilog code has been saved to ../nl2verilog/pipelined_adder_16bit_4stage/pipelined_adder_16bit_4stage.v
+[2026-04-03 09:36:01] 2026-04-03 09:36:01 Processing Module 62/160: nor_gate
+[2026-04-03 09:36:01] 2026-04-03 09:36:01 Generating Verilog code for description 62
+[2026-04-03 09:36:01] Performing RAG retrieval...
+[2026-04-03 09:36:04] 2026-04-03 09:36:04 Verilog code has been saved to ../nl2verilog/nor_gate/nor_gate.v
+[2026-04-03 09:36:04] 2026-04-03 09:36:04 Processing Module 63/160: and_gate_32bit
+[2026-04-03 09:36:04] 2026-04-03 09:36:04 Generating Verilog code for description 63
+[2026-04-03 09:36:04] Performing RAG retrieval...
+[2026-04-03 09:36:06] 2026-04-03 09:36:06 Verilog code has been saved to ../nl2verilog/and_gate_32bit/and_gate_32bit.v
+[2026-04-03 09:36:06] 2026-04-03 09:36:06 Processing Module 64/160: temp_sensor_interface
+[2026-04-03 09:36:06] 2026-04-03 09:36:06 Generating Verilog code for description 64
+[2026-04-03 09:36:06] Performing RAG retrieval...
+[2026-04-03 09:36:14] 2026-04-03 09:36:14 Verilog code has been saved to ../nl2verilog/temp_sensor_interface/temp_sensor_interface.v
+[2026-04-03 09:36:14] 2026-04-03 09:36:14 Processing Module 65/160: ddc_8bit
+[2026-04-03 09:36:14] 2026-04-03 09:36:14 Generating Verilog code for description 65
+[2026-04-03 09:36:14] Performing RAG retrieval...
+[2026-04-03 09:36:15] Skipping example 2: too long (3083 tokens)
+[2026-04-03 09:36:15] Skipping example 3: too long (3083 tokens)
+[2026-04-03 09:36:15] Skipping example 4: too long (3083 tokens)
+[2026-04-03 09:36:28] 2026-04-03 09:36:28 Verilog code has been saved to ../nl2verilog/ddc_8bit/ddc_8bit.v
+[2026-04-03 09:36:28] 2026-04-03 09:36:28 Processing Module 66/160: mux_2to1_32bit
+[2026-04-03 09:36:28] 2026-04-03 09:36:28 Generating Verilog code for description 66
+[2026-04-03 09:36:28] Performing RAG retrieval...
+[2026-04-03 09:36:32] 2026-04-03 09:36:32 Verilog code has been saved to ../nl2verilog/mux_2to1_32bit/mux_2to1_32bit.v
+[2026-04-03 09:36:32] 2026-04-03 09:36:32 Processing Module 67/160: reset_8bit
+[2026-04-03 09:36:32] 2026-04-03 09:36:32 Generating Verilog code for description 67
+[2026-04-03 09:36:32] Performing RAG retrieval...
+[2026-04-03 09:36:40] 2026-04-03 09:36:40 Verilog code has been saved to ../nl2verilog/reset_8bit/reset_8bit.v
+[2026-04-03 09:36:40] 2026-04-03 09:36:40 Processing Module 68/160: i2c_slave_8bit
+[2026-04-03 09:36:40] 2026-04-03 09:36:40 Generating Verilog code for description 68
+[2026-04-03 09:36:40] Performing RAG retrieval...
+[2026-04-03 09:36:40] Skipping example 5: too long (6198 tokens)
+[2026-04-03 09:36:59] 2026-04-03 09:36:59 Verilog code has been saved to ../nl2verilog/i2c_slave_8bit/i2c_slave_8bit.v
+[2026-04-03 09:36:59] 2026-04-03 09:36:59 Processing Module 69/160: fft_8pt_16bit
+[2026-04-03 09:36:59] 2026-04-03 09:36:59 Generating Verilog code for description 69
+[2026-04-03 09:36:59] Performing RAG retrieval...
+[2026-04-03 09:37:58] 2026-04-03 09:37:58 Verilog code has been saved to ../nl2verilog/fft_8pt_16bit/fft_8pt_16bit.v
+[2026-04-03 09:37:58] 2026-04-03 09:37:58 Processing Module 70/160: mealy_fsm_101
+[2026-04-03 09:37:58] 2026-04-03 09:37:58 Generating Verilog code for description 70
+[2026-04-03 09:37:58] Performing RAG retrieval...
+[2026-04-03 09:38:08] 2026-04-03 09:38:08 Verilog code has been saved to ../nl2verilog/mealy_fsm_101/mealy_fsm_101.v
+[2026-04-03 09:38:08] 2026-04-03 09:38:08 Processing Module 71/160: iot_node_controller
+[2026-04-03 09:38:08] 2026-04-03 09:38:08 Generating Verilog code for description 71
+[2026-04-03 09:38:08] Performing RAG retrieval...
+[2026-04-03 09:38:27] 2026-04-03 09:38:27 Verilog code has been saved to ../nl2verilog/iot_node_controller/iot_node_controller.v
+[2026-04-03 09:38:27] 2026-04-03 09:38:27 Processing Module 72/160: single_pulse_generator
+[2026-04-03 09:38:27] 2026-04-03 09:38:27 Generating Verilog code for description 72
+[2026-04-03 09:38:27] Performing RAG retrieval...
+[2026-04-03 09:38:36] 2026-04-03 09:38:36 Verilog code has been saved to ../nl2verilog/single_pulse_generator/single_pulse_generator.v
+[2026-04-03 09:38:36] 2026-04-03 09:38:36 Processing Module 73/160: or_gate
+[2026-04-03 09:38:36] 2026-04-03 09:38:36 Generating Verilog code for description 73
+[2026-04-03 09:38:36] Performing RAG retrieval...
+[2026-04-03 09:38:39] 2026-04-03 09:38:39 Verilog code has been saved to ../nl2verilog/or_gate/or_gate.v
+[2026-04-03 09:38:39] 2026-04-03 09:38:39 Processing Module 74/160: dec_to_bcd
+[2026-04-03 09:38:39] 2026-04-03 09:38:39 Generating Verilog code for description 74
+[2026-04-03 09:38:39] Performing RAG retrieval...
+[2026-04-03 09:38:49] 2026-04-03 09:38:49 Verilog code has been saved to ../nl2verilog/dec_to_bcd/dec_to_bcd.v
+[2026-04-03 09:38:49] 2026-04-03 09:38:49 Processing Module 75/160: smart_door_lock
+[2026-04-03 09:38:49] 2026-04-03 09:38:49 Generating Verilog code for description 75
+[2026-04-03 09:38:49] Performing RAG retrieval...
+[2026-04-03 09:38:58] 2026-04-03 09:38:58 Verilog code has been saved to ../nl2verilog/smart_door_lock/smart_door_lock.v
+[2026-04-03 09:38:58] 2026-04-03 09:38:58 Processing Module 76/160: div2
+[2026-04-03 09:38:58] 2026-04-03 09:38:58 Generating Verilog code for description 76
+[2026-04-03 09:38:58] Performing RAG retrieval...
+[2026-04-03 09:39:02] 2026-04-03 09:39:02 Verilog code has been saved to ../nl2verilog/div2/div2.v
+[2026-04-03 09:39:02] 2026-04-03 09:39:02 Processing Module 77/160: elevator_controller_4floor
+[2026-04-03 09:39:02] 2026-04-03 09:39:02 Generating Verilog code for description 77
+[2026-04-03 09:39:02] Performing RAG retrieval...
+[2026-04-03 09:39:32] 2026-04-03 09:39:32 Verilog code has been saved to ../nl2verilog/elevator_controller_4floor/elevator_controller_4floor.v
+[2026-04-03 09:39:32] 2026-04-03 09:39:32 Processing Module 78/160: dram_8x8
+[2026-04-03 09:39:32] 2026-04-03 09:39:32 Generating Verilog code for description 78
+[2026-04-03 09:39:32] Performing RAG retrieval...
+[2026-04-03 09:39:42] 2026-04-03 09:39:42 Verilog code has been saved to ../nl2verilog/dram_8x8/dram_8x8.v
+[2026-04-03 09:39:42] 2026-04-03 09:39:42 Processing Module 79/160: t_ff
+[2026-04-03 09:39:42] 2026-04-03 09:39:42 Generating Verilog code for description 79
+[2026-04-03 09:39:42] Performing RAG retrieval...
+[2026-04-03 09:39:45] 2026-04-03 09:39:45 Verilog code has been saved to ../nl2verilog/t_ff/t_ff.v
+[2026-04-03 09:39:45] 2026-04-03 09:39:45 Processing Module 80/160: parking_lot_manager
+[2026-04-03 09:39:45] 2026-04-03 09:39:45 Generating Verilog code for description 80
+[2026-04-03 09:39:45] Performing RAG retrieval...
+[2026-04-03 09:39:59] 2026-04-03 09:39:59 Verilog code has been saved to ../nl2verilog/parking_lot_manager/parking_lot_manager.v
+[2026-04-03 09:39:59] 2026-04-03 09:39:59 Processing Module 81/160: async_fsm_11
+[2026-04-03 09:39:59] 2026-04-03 09:39:59 Generating Verilog code for description 81
+[2026-04-03 09:39:59] Performing RAG retrieval...
+[2026-04-03 09:40:48] 2026-04-03 09:40:48 Verilog code has been saved to ../nl2verilog/async_fsm_11/async_fsm_11.v
+[2026-04-03 09:40:48] 2026-04-03 09:40:48 Processing Module 82/160: div3
+[2026-04-03 09:40:48] 2026-04-03 09:40:48 Generating Verilog code for description 82
+[2026-04-03 09:40:48] Performing RAG retrieval...
+[2026-04-03 09:40:58] 2026-04-03 09:40:58 Verilog code has been saved to ../nl2verilog/div3/div3.v
+[2026-04-03 09:40:58] 2026-04-03 09:40:58 Processing Module 83/160: div1_5
+[2026-04-03 09:40:58] 2026-04-03 09:40:58 Generating Verilog code for description 83
+[2026-04-03 09:40:58] Performing RAG retrieval...
+[2026-04-03 09:41:38] 2026-04-03 09:41:38 Verilog code has been saved to ../nl2verilog/div1_5/div1_5.v
+[2026-04-03 09:41:38] 2026-04-03 09:41:38 Processing Module 84/160: mux_4to1_32bit
+[2026-04-03 09:41:38] 2026-04-03 09:41:38 Generating Verilog code for description 84
+[2026-04-03 09:41:38] Performing RAG retrieval...
+[2026-04-03 09:41:42] 2026-04-03 09:41:42 Verilog code has been saved to ../nl2verilog/mux_4to1_32bit/mux_4to1_32bit.v
+[2026-04-03 09:41:42] 2026-04-03 09:41:42 Processing Module 85/160: gray_counter_4bit
+[2026-04-03 09:41:42] 2026-04-03 09:41:42 Generating Verilog code for description 85
+[2026-04-03 09:41:42] Performing RAG retrieval...
+[2026-04-03 09:41:49] 2026-04-03 09:41:49 Verilog code has been saved to ../nl2verilog/gray_counter_4bit/gray_counter_4bit.v
+[2026-04-03 09:41:49] 2026-04-03 09:41:49 Processing Module 86/160: cdc_data_transfer_8bit
+[2026-04-03 09:41:49] 2026-04-03 09:41:49 Generating Verilog code for description 86
+[2026-04-03 09:41:49] Performing RAG retrieval...
+[2026-04-03 09:42:11] 2026-04-03 09:42:11 Verilog code has been saved to ../nl2verilog/cdc_data_transfer_8bit/cdc_data_transfer_8bit.v
+[2026-04-03 09:42:11] 2026-04-03 09:42:11 Processing Module 87/160: johnson_counter_4bit
+[2026-04-03 09:42:11] 2026-04-03 09:42:11 Generating Verilog code for description 87
+[2026-04-03 09:42:11] Performing RAG retrieval...
+[2026-04-03 09:42:18] 2026-04-03 09:42:18 Verilog code has been saved to ../nl2verilog/johnson_counter_4bit/johnson_counter_4bit.v
+[2026-04-03 09:42:18] 2026-04-03 09:42:18 Processing Module 88/160: decoder_3to8
+[2026-04-03 09:42:18] 2026-04-03 09:42:18 Generating Verilog code for description 88
+[2026-04-03 09:42:18] Performing RAG retrieval...
+[2026-04-03 09:42:24] 2026-04-03 09:42:24 Verilog code has been saved to ../nl2verilog/decoder_3to8/decoder_3to8.v
+[2026-04-03 09:42:24] 2026-04-03 09:42:24 Processing Module 89/160: water_pump_controller
+[2026-04-03 09:42:24] 2026-04-03 09:42:24 Generating Verilog code for description 89
+[2026-04-03 09:42:24] Performing RAG retrieval...
+[2026-04-03 09:42:30] 2026-04-03 09:42:30 Verilog code has been saved to ../nl2verilog/water_pump_controller/water_pump_controller.v
+[2026-04-03 09:42:30] 2026-04-03 09:42:30 Processing Module 90/160: comb_multiplier_4bit
+[2026-04-03 09:42:30] 2026-04-03 09:42:30 Generating Verilog code for description 90
+[2026-04-03 09:42:30] Performing RAG retrieval...
+[2026-04-03 09:42:33] 2026-04-03 09:42:33 Verilog code has been saved to ../nl2verilog/comb_multiplier_4bit/comb_multiplier_4bit.v
+[2026-04-03 09:42:33] 2026-04-03 09:42:33 Processing Module 91/160: endian_conver
+[2026-04-03 09:42:33] 2026-04-03 09:42:33 Generating Verilog code for description 91
+[2026-04-03 09:42:33] Performing RAG retrieval...
+[2026-04-03 09:42:42] 2026-04-03 09:42:42 Verilog code has been saved to ../nl2verilog/endian_conver/endian_conver.v
+[2026-04-03 09:42:42] 2026-04-03 09:42:42 Processing Module 92/160: gray_to_bin_8bit
+[2026-04-03 09:42:42] 2026-04-03 09:42:42 Generating Verilog code for description 92
+[2026-04-03 09:42:42] Performing RAG retrieval...
+[2026-04-03 09:42:47] 2026-04-03 09:42:47 Verilog code has been saved to ../nl2verilog/gray_to_bin_8bit/gray_to_bin_8bit.v
+[2026-04-03 09:42:47] 2026-04-03 09:42:47 Processing Module 93/160: full_adder
+[2026-04-03 09:42:47] 2026-04-03 09:42:47 Generating Verilog code for description 93
+[2026-04-03 09:42:47] Performing RAG retrieval...
+[2026-04-03 09:42:49] 2026-04-03 09:42:49 Verilog code has been saved to ../nl2verilog/full_adder/full_adder.v
+[2026-04-03 09:42:49] 2026-04-03 09:42:49 Processing Module 94/160: hamming_encoder_12bit
+[2026-04-03 09:42:49] 2026-04-03 09:42:49 Generating Verilog code for description 94
+[2026-04-03 09:42:49] Performing RAG retrieval...
+[2026-04-03 09:43:05] 2026-04-03 09:43:05 Verilog code has been saved to ../nl2verilog/hamming_encoder_12bit/hamming_encoder_12bit.v
+[2026-04-03 09:43:05] 2026-04-03 09:43:05 Processing Module 95/160: mux_2to1
+[2026-04-03 09:43:05] 2026-04-03 09:43:05 Generating Verilog code for description 95
+[2026-04-03 09:43:05] Performing RAG retrieval...
+[2026-04-03 09:43:08] 2026-04-03 09:43:08 Verilog code has been saved to ../nl2verilog/mux_2to1/mux_2to1.v
+[2026-04-03 09:43:08] 2026-04-03 09:43:08 Processing Module 96/160: mux_4to1
+[2026-04-03 09:43:08] 2026-04-03 09:43:08 Generating Verilog code for description 96
+[2026-04-03 09:43:08] Performing RAG retrieval...
+[2026-04-03 09:43:13] 2026-04-03 09:43:13 Verilog code has been saved to ../nl2verilog/mux_4to1/mux_4to1.v
+[2026-04-03 09:43:13] 2026-04-03 09:43:13 Processing Module 97/160: sha256
+[2026-04-03 09:43:13] 2026-04-03 09:43:13 Generating Verilog code for description 97
+[2026-04-03 09:43:13] Performing RAG retrieval...
+[2026-04-03 09:43:13] Skipping example 1: too long (26297 tokens)
+[2026-04-03 09:43:13] Skipping example 2: too long (25929 tokens)
+[2026-04-03 09:43:13] Skipping example 4: too long (3529 tokens)
+[2026-04-03 09:43:13] Skipping example 5: too long (5002 tokens)
+[2026-04-03 09:44:15] 2026-04-03 09:44:15 Verilog code has been saved to ../nl2verilog/sha256/sha256.v
+[2026-04-03 09:44:15] 2026-04-03 09:44:15 Processing Module 98/160: rice_cooker_controller
+[2026-04-03 09:44:15] 2026-04-03 09:44:15 Generating Verilog code for description 98
+[2026-04-03 09:44:15] Performing RAG retrieval...
+[2026-04-03 09:44:40] 2026-04-03 09:44:40 Verilog code has been saved to ../nl2verilog/rice_cooker_controller/rice_cooker_controller.v
+[2026-04-03 09:44:40] 2026-04-03 09:44:40 Processing Module 99/160: ring_fifo_8x8
+[2026-04-03 09:44:40] 2026-04-03 09:44:40 Generating Verilog code for description 99
+[2026-04-03 09:44:40] Performing RAG retrieval...
+[2026-04-03 09:44:54] 2026-04-03 09:44:54 Verilog code has been saved to ../nl2verilog/ring_fifo_8x8/ring_fifo_8x8.v
+[2026-04-03 09:44:54] 2026-04-03 09:44:54 Processing Module 100/160: bcd_counter_4bit
+[2026-04-03 09:44:54] 2026-04-03 09:44:54 Generating Verilog code for description 100
+[2026-04-03 09:44:54] Performing RAG retrieval...
+[2026-04-03 09:44:58] 2026-04-03 09:44:58 Verilog code has been saved to ../nl2verilog/bcd_counter_4bit/bcd_counter_4bit.v
+[2026-04-03 09:44:58] 2026-04-03 09:44:58 Processing Module 101/160: clock_gating
+[2026-04-03 09:44:58] 2026-04-03 09:44:58 Generating Verilog code for description 101
+[2026-04-03 09:44:58] Performing RAG retrieval...
+[2026-04-03 09:45:05] 2026-04-03 09:45:05 Verilog code has been saved to ../nl2verilog/clock_gating/clock_gating.v
+[2026-04-03 09:45:05] 2026-04-03 09:45:05 Processing Module 102/160: edge_detect
+[2026-04-03 09:45:05] 2026-04-03 09:45:05 Generating Verilog code for description 102
+[2026-04-03 09:45:05] Performing RAG retrieval...
+[2026-04-03 09:45:11] 2026-04-03 09:45:11 Verilog code has been saved to ../nl2verilog/edge_detect/edge_detect.v
+[2026-04-03 09:45:11] 2026-04-03 09:45:11 Processing Module 103/160: ddc_16bit
+[2026-04-03 09:45:11] 2026-04-03 09:45:11 Generating Verilog code for description 103
+[2026-04-03 09:45:11] Performing RAG retrieval...
+[2026-04-03 09:45:12] Skipping example 3: too long (8419 tokens)
+[2026-04-03 09:45:12] Skipping example 4: too long (8419 tokens)
+[2026-04-03 09:45:12] Skipping example 5: too long (8419 tokens)
+[2026-04-03 09:45:42] 2026-04-03 09:45:42 Verilog code has been saved to ../nl2verilog/ddc_16bit/ddc_16bit.v
+[2026-04-03 09:45:42] 2026-04-03 09:45:42 Processing Module 104/160: cordic_8bit
+[2026-04-03 09:45:42] 2026-04-03 09:45:42 Generating Verilog code for description 104
+[2026-04-03 09:45:42] Performing RAG retrieval...
+[2026-04-03 09:45:42] Skipping example 2: too long (3335 tokens)
+[2026-04-03 09:45:43] Skipping example 3: too long (3335 tokens)
+[2026-04-03 09:45:43] Skipping example 4: too long (3335 tokens)
+[2026-04-03 09:45:43] Skipping example 5: too long (6503 tokens)
+[2026-04-03 09:46:42] 2026-04-03 09:46:42 Verilog code has been saved to ../nl2verilog/cordic_8bit/cordic_8bit.v
+[2026-04-03 09:46:42] 2026-04-03 09:46:42 Processing Module 105/160: demux_1to4_en
+[2026-04-03 09:46:42] 2026-04-03 09:46:42 Generating Verilog code for description 105
+[2026-04-03 09:46:42] Performing RAG retrieval...
+[2026-04-03 09:46:48] 2026-04-03 09:46:48 Verilog code has been saved to ../nl2verilog/demux_1to4_en/demux_1to4_en.v
+[2026-04-03 09:46:48] 2026-04-03 09:46:48 Processing Module 106/160: dualport_fifo_8x8
+[2026-04-03 09:46:48] 2026-04-03 09:46:48 Generating Verilog code for description 106
+[2026-04-03 09:46:48] Performing RAG retrieval...
+[2026-04-03 09:47:00] 2026-04-03 09:47:00 Verilog code has been saved to ../nl2verilog/dualport_fifo_8x8/dualport_fifo_8x8.v
+[2026-04-03 09:47:00] 2026-04-03 09:47:00 Processing Module 107/160: handshake
+[2026-04-03 09:47:00] 2026-04-03 09:47:00 Generating Verilog code for description 107
+[2026-04-03 09:47:00] Performing RAG retrieval...
+[2026-04-03 09:47:11] 2026-04-03 09:47:11 Verilog code has been saved to ../nl2verilog/handshake/handshake.v
+[2026-04-03 09:47:11] 2026-04-03 09:47:11 Processing Module 108/160: restoring_divider_16bit
+[2026-04-03 09:47:11] 2026-04-03 09:47:11 Generating Verilog code for description 108
+[2026-04-03 09:47:11] Performing RAG retrieval...
+[2026-04-03 09:47:21] 2026-04-03 09:47:21 Verilog code has been saved to ../nl2verilog/restoring_divider_16bit/restoring_divider_16bit.v
+[2026-04-03 09:47:21] 2026-04-03 09:47:21 Processing Module 109/160: parity_checker_8bit
+[2026-04-03 09:47:21] 2026-04-03 09:47:21 Generating Verilog code for description 109
+[2026-04-03 09:47:21] Performing RAG retrieval...
+[2026-04-03 09:47:26] 2026-04-03 09:47:26 Verilog code has been saved to ../nl2verilog/parity_checker_8bit/parity_checker_8bit.v
+[2026-04-03 09:47:26] 2026-04-03 09:47:26 Processing Module 110/160: piso_shift_reg_4bit
+[2026-04-03 09:47:26] 2026-04-03 09:47:26 Generating Verilog code for description 110
+[2026-04-03 09:47:26] Performing RAG retrieval...
+[2026-04-03 09:47:35] 2026-04-03 09:47:35 Verilog code has been saved to ../nl2verilog/piso_shift_reg_4bit/piso_shift_reg_4bit.v
+[2026-04-03 09:47:35] 2026-04-03 09:47:35 Processing Module 111/160: crc16
+[2026-04-03 09:47:35] 2026-04-03 09:47:35 Generating Verilog code for description 111
+[2026-04-03 09:47:35] Performing RAG retrieval...
+[2026-04-03 09:47:53] 2026-04-03 09:47:53 Verilog code has been saved to ../nl2verilog/crc16/crc16.v
+[2026-04-03 09:47:53] 2026-04-03 09:47:53 Processing Module 112/160: two_stage_synchronizer
+[2026-04-03 09:47:53] 2026-04-03 09:47:53 Generating Verilog code for description 112
+[2026-04-03 09:47:53] Performing RAG retrieval...
+[2026-04-03 09:47:58] 2026-04-03 09:47:58 Verilog code has been saved to ../nl2verilog/two_stage_synchronizer/two_stage_synchronizer.v
+[2026-04-03 09:47:58] 2026-04-03 09:47:58 Processing Module 113/160: fp_adder_64bit
+[2026-04-03 09:47:58] 2026-04-03 09:47:58 Generating Verilog code for description 113
+[2026-04-03 09:47:58] Performing RAG retrieval...
+[2026-04-03 09:47:58] Skipping example 1: too long (3327 tokens)
+[2026-04-03 09:49:41] 2026-04-03 09:49:41 Verilog code has been saved to ../nl2verilog/fp_adder_64bit/fp_adder_64bit.v
+[2026-04-03 09:49:41] 2026-04-03 09:49:41 Processing Module 114/160: risc_alu_8bit
+[2026-04-03 09:49:41] 2026-04-03 09:49:41 Generating Verilog code for description 114
+[2026-04-03 09:49:41] Performing RAG retrieval...
+[2026-04-03 09:49:42] Skipping example 2: too long (24044 tokens)
+[2026-04-03 09:49:42] Skipping example 3: too long (24044 tokens)
+[2026-04-03 09:49:42] Skipping example 4: too long (24044 tokens)
+[2026-04-03 09:49:59] 2026-04-03 09:49:59 Verilog code has been saved to ../nl2verilog/risc_alu_8bit/risc_alu_8bit.v
+[2026-04-03 09:49:59] 2026-04-03 09:49:59 Processing Module 115/160: up_down_counter_4bit
+[2026-04-03 09:49:59] 2026-04-03 09:49:59 Generating Verilog code for description 115
+[2026-04-03 09:49:59] Performing RAG retrieval...
+[2026-04-03 09:50:03] 2026-04-03 09:50:03 Verilog code has been saved to ../nl2verilog/up_down_counter_4bit/up_down_counter_4bit.v
+[2026-04-03 09:50:03] 2026-04-03 09:50:03 Processing Module 116/160: pedometer_controller
+[2026-04-03 09:50:03] 2026-04-03 09:50:03 Generating Verilog code for description 116
+[2026-04-03 09:50:03] Performing RAG retrieval...
+[2026-04-03 09:50:13] 2026-04-03 09:50:13 Verilog code has been saved to ../nl2verilog/pedometer_controller/pedometer_controller.v
+[2026-04-03 09:50:13] 2026-04-03 09:50:13 Processing Module 117/160: xor_gate
+[2026-04-03 09:50:13] 2026-04-03 09:50:13 Generating Verilog code for description 117
+[2026-04-03 09:50:13] Performing RAG retrieval...
+[2026-04-03 09:50:16] 2026-04-03 09:50:16 Verilog code has been saved to ../nl2verilog/xor_gate/xor_gate.v
+[2026-04-03 09:50:16] 2026-04-03 09:50:16 Processing Module 118/160: d_ff
+[2026-04-03 09:50:16] 2026-04-03 09:50:16 Generating Verilog code for description 118
+[2026-04-03 09:50:16] Performing RAG retrieval...
+[2026-04-03 09:50:19] 2026-04-03 09:50:19 Verilog code has been saved to ../nl2verilog/d_ff/d_ff.v
+[2026-04-03 09:50:19] 2026-04-03 09:50:19 Processing Module 119/160: cla_adder_16bit
+[2026-04-03 09:50:19] 2026-04-03 09:50:19 Generating Verilog code for description 119
+[2026-04-03 09:50:19] Performing RAG retrieval...
+[2026-04-03 09:50:42] 2026-04-03 09:50:42 Verilog code has been saved to ../nl2verilog/cla_adder_16bit/cla_adder_16bit.v
+[2026-04-03 09:50:42] 2026-04-03 09:50:42 Processing Module 120/160: sr_ff
+[2026-04-03 09:50:42] 2026-04-03 09:50:42 Generating Verilog code for description 120
+[2026-04-03 09:50:42] Performing RAG retrieval...
+[2026-04-03 09:50:47] 2026-04-03 09:50:47 Verilog code has been saved to ../nl2verilog/sr_ff/sr_ff.v
+[2026-04-03 09:50:47] 2026-04-03 09:50:47 Processing Module 121/160: uart_tx_8bit
+[2026-04-03 09:50:47] 2026-04-03 09:50:47 Generating Verilog code for description 121
+[2026-04-03 09:50:47] Performing RAG retrieval...
+[2026-04-03 09:51:01] 2026-04-03 09:51:01 Verilog code has been saved to ../nl2verilog/uart_tx_8bit/uart_tx_8bit.v
+[2026-04-03 09:51:01] 2026-04-03 09:51:01 Processing Module 122/160: round_robin_arbiter_4
+[2026-04-03 09:51:01] 2026-04-03 09:51:01 Generating Verilog code for description 122
+[2026-04-03 09:51:01] Performing RAG retrieval...
+[2026-04-03 09:51:19] 2026-04-03 09:51:19 Verilog code has been saved to ../nl2verilog/round_robin_arbiter_4/round_robin_arbiter_4.v
+[2026-04-03 09:51:19] 2026-04-03 09:51:19 Processing Module 123/160: demux_1to16
+[2026-04-03 09:51:19] 2026-04-03 09:51:19 Generating Verilog code for description 123
+[2026-04-03 09:51:19] Performing RAG retrieval...
+[2026-04-03 09:51:24] 2026-04-03 09:51:24 Verilog code has been saved to ../nl2verilog/demux_1to16/demux_1to16.v
+[2026-04-03 09:51:24] 2026-04-03 09:51:24 Processing Module 124/160: smoke_detector_controller
+[2026-04-03 09:51:24] 2026-04-03 09:51:24 Generating Verilog code for description 124
+[2026-04-03 09:51:24] Performing RAG retrieval...
+[2026-04-03 09:51:36] 2026-04-03 09:51:36 Verilog code has been saved to ../nl2verilog/smoke_detector_controller/smoke_detector_controller.v
+[2026-04-03 09:51:36] 2026-04-03 09:51:36 Processing Module 125/160: half_subtractor
+[2026-04-03 09:51:36] 2026-04-03 09:51:36 Generating Verilog code for description 125
+[2026-04-03 09:51:36] Performing RAG retrieval...
+[2026-04-03 09:51:39] 2026-04-03 09:51:39 Verilog code has been saved to ../nl2verilog/half_subtractor/half_subtractor.v
+[2026-04-03 09:51:39] 2026-04-03 09:51:39 Processing Module 126/160: sort_desc_4
+[2026-04-03 09:51:39] 2026-04-03 09:51:39 Generating Verilog code for description 126
+[2026-04-03 09:51:39] Performing RAG retrieval...
+[2026-04-03 09:51:49] 2026-04-03 09:51:49 Verilog code has been saved to ../nl2verilog/sort_desc_4/sort_desc_4.v
+[2026-04-03 09:51:49] 2026-04-03 09:51:49 Processing Module 127/160: and_gate_4input
+[2026-04-03 09:51:49] 2026-04-03 09:51:49 Generating Verilog code for description 127
+[2026-04-03 09:51:49] Performing RAG retrieval...
+[2026-04-03 09:51:52] 2026-04-03 09:51:52 Verilog code has been saved to ../nl2verilog/and_gate_4input/and_gate_4input.v
+[2026-04-03 09:51:52] 2026-04-03 09:51:52 Processing Module 128/160: fp_multiplier_32bit
+[2026-04-03 09:51:52] 2026-04-03 09:51:52 Generating Verilog code for description 128
+[2026-04-03 09:51:52] Performing RAG retrieval...
+[2026-04-03 09:53:17] 2026-04-03 09:53:17 Verilog code has been saved to ../nl2verilog/fp_multiplier_32bit/fp_multiplier_32bit.v
+[2026-04-03 09:53:17] 2026-04-03 09:53:17 Processing Module 129/160: hamming_decoder_12bit
+[2026-04-03 09:53:17] 2026-04-03 09:53:17 Generating Verilog code for description 129
+[2026-04-03 09:53:17] Performing RAG retrieval...
+[2026-04-03 09:53:40] 2026-04-03 09:53:40 Verilog code has been saved to ../nl2verilog/hamming_decoder_12bit/hamming_decoder_12bit.v
+[2026-04-03 09:53:40] 2026-04-03 09:53:40 Processing Module 130/160: array_multiplier_4bit
+[2026-04-03 09:53:40] 2026-04-03 09:53:40 Generating Verilog code for description 130
+[2026-04-03 09:53:40] Performing RAG retrieval...
+[2026-04-03 09:53:48] 2026-04-03 09:53:48 Verilog code has been saved to ../nl2verilog/array_multiplier_4bit/array_multiplier_4bit.v
+[2026-04-03 09:53:48] 2026-04-03 09:53:48 Processing Module 131/160: xnor_gate
+[2026-04-03 09:53:48] 2026-04-03 09:53:48 Generating Verilog code for description 131
+[2026-04-03 09:53:48] Performing RAG retrieval...
+[2026-04-03 09:53:51] 2026-04-03 09:53:51 Verilog code has been saved to ../nl2verilog/xnor_gate/xnor_gate.v
+[2026-04-03 09:53:51] 2026-04-03 09:53:51 Processing Module 132/160: vend_controller
+[2026-04-03 09:53:51] 2026-04-03 09:53:51 Generating Verilog code for description 132
+[2026-04-03 09:53:51] Performing RAG retrieval...
+[2026-04-03 09:54:26] 2026-04-03 09:54:26 Verilog code has been saved to ../nl2verilog/vend_controller/vend_controller.v
+[2026-04-03 09:54:26] 2026-04-03 09:54:26 Processing Module 133/160: phone_billing
+[2026-04-03 09:54:26] 2026-04-03 09:54:26 Generating Verilog code for description 133
+[2026-04-03 09:54:26] Performing RAG retrieval...
+[2026-04-03 09:54:54] 2026-04-03 09:54:54 Verilog code has been saved to ../nl2verilog/phone_billing/phone_billing.v
+[2026-04-03 09:54:54] 2026-04-03 09:54:54 Processing Module 134/160: mcd_8bit
+[2026-04-03 09:54:54] 2026-04-03 09:54:54 Generating Verilog code for description 134
+[2026-04-03 09:54:54] Performing RAG retrieval...
+[2026-04-03 09:55:15] 2026-04-03 09:55:15 Verilog code has been saved to ../nl2verilog/mcd_8bit/mcd_8bit.v
+[2026-04-03 09:55:15] 2026-04-03 09:55:15 Processing Module 135/160: gpio_8bit
+[2026-04-03 09:55:15] 2026-04-03 09:55:15 Generating Verilog code for description 135
+[2026-04-03 09:55:15] Performing RAG retrieval...
+[2026-04-03 09:55:26] 2026-04-03 09:55:26 Verilog code has been saved to ../nl2verilog/gpio_8bit/gpio_8bit.v
+[2026-04-03 09:55:26] 2026-04-03 09:55:26 Processing Module 136/160: eq_comparator_8bit
+[2026-04-03 09:55:26] 2026-04-03 09:55:26 Generating Verilog code for description 136
+[2026-04-03 09:55:26] Performing RAG retrieval...
+[2026-04-03 09:55:29] 2026-04-03 09:55:29 Verilog code has been saved to ../nl2verilog/eq_comparator_8bit/eq_comparator_8bit.v
+[2026-04-03 09:55:29] 2026-04-03 09:55:29 Processing Module 137/160: decoder_2to4_en
+[2026-04-03 09:55:29] 2026-04-03 09:55:29 Generating Verilog code for description 137
+[2026-04-03 09:55:29] Performing RAG retrieval...
+[2026-04-03 09:55:33] 2026-04-03 09:55:33 Verilog code has been saved to ../nl2verilog/decoder_2to4_en/decoder_2to4_en.v
+[2026-04-03 09:55:33] 2026-04-03 09:55:33 Processing Module 138/160: demux_1to8
+[2026-04-03 09:55:33] 2026-04-03 09:55:33 Generating Verilog code for description 138
+[2026-04-03 09:55:33] Performing RAG retrieval...
+[2026-04-03 09:55:39] 2026-04-03 09:55:39 Verilog code has been saved to ../nl2verilog/demux_1to8/demux_1to8.v
+[2026-04-03 09:55:39] 2026-04-03 09:55:39 Processing Module 139/160: watchdog_16bit
+[2026-04-03 09:55:39] 2026-04-03 09:55:39 Generating Verilog code for description 139
+[2026-04-03 09:55:39] Performing RAG retrieval...
+[2026-04-03 09:55:48] 2026-04-03 09:55:48 Verilog code has been saved to ../nl2verilog/watchdog_16bit/watchdog_16bit.v
+[2026-04-03 09:55:48] 2026-04-03 09:55:48 Processing Module 140/160: smart_light_controller
+[2026-04-03 09:55:48] 2026-04-03 09:55:48 Generating Verilog code for description 140
+[2026-04-03 09:55:48] Performing RAG retrieval...
+[2026-04-03 09:55:49] Skipping example 4: too long (4338 tokens)
+[2026-04-03 09:56:02] 2026-04-03 09:56:02 Verilog code has been saved to ../nl2verilog/smart_light_controller/smart_light_controller.v
+[2026-04-03 09:56:02] 2026-04-03 09:56:02 Processing Module 141/160: decoder_4to16
+[2026-04-03 09:56:02] 2026-04-03 09:56:02 Generating Verilog code for description 141
+[2026-04-03 09:56:02] Performing RAG retrieval...
+[2026-04-03 09:56:10] 2026-04-03 09:56:10 Verilog code has been saved to ../nl2verilog/decoder_4to16/decoder_4to16.v
+[2026-04-03 09:56:10] 2026-04-03 09:56:10 Processing Module 142/160: rs_encoder_15_11
+[2026-04-03 09:56:10] 2026-04-03 09:56:10 Generating Verilog code for description 142
+[2026-04-03 09:56:10] Performing RAG retrieval...
+[2026-04-03 09:56:11] Skipping example 1: too long (9434 tokens)
+[2026-04-03 09:56:11] Skipping example 2: too long (9434 tokens)
+[2026-04-03 09:56:11] Skipping example 3: too long (9434 tokens)
+[2026-04-03 09:56:11] Skipping example 5: too long (20406 tokens)
+[2026-04-03 09:56:38] 2026-04-03 09:56:38 Verilog code has been saved to ../nl2verilog/rs_encoder_15_11/rs_encoder_15_11.v
+[2026-04-03 09:56:38] 2026-04-03 09:56:38 Processing Module 143/160: pipeline_reg_3stage_8bit
+[2026-04-03 09:56:38] 2026-04-03 09:56:38 Generating Verilog code for description 143
+[2026-04-03 09:56:38] Performing RAG retrieval...
+[2026-04-03 09:56:44] 2026-04-03 09:56:44 Verilog code has been saved to ../nl2verilog/pipeline_reg_3stage_8bit/pipeline_reg_3stage_8bit.v
+[2026-04-03 09:56:44] 2026-04-03 09:56:44 Processing Module 144/160: fixed_priority_arbiter_4
+[2026-04-03 09:56:44] 2026-04-03 09:56:44 Generating Verilog code for description 144
+[2026-04-03 09:56:44] Performing RAG retrieval...
+[2026-04-03 09:56:50] 2026-04-03 09:56:50 Verilog code has been saved to ../nl2verilog/fixed_priority_arbiter_4/fixed_priority_arbiter_4.v
+[2026-04-03 09:56:50] 2026-04-03 09:56:50 Processing Module 145/160: gpio_1bit
+[2026-04-03 09:56:50] 2026-04-03 09:56:50 Generating Verilog code for description 145
+[2026-04-03 09:56:50] Performing RAG retrieval...
+[2026-04-03 09:56:58] 2026-04-03 09:56:58 Verilog code has been saved to ../nl2verilog/gpio_1bit/gpio_1bit.v
+[2026-04-03 09:56:58] 2026-04-03 09:56:58 Processing Module 146/160: subway_ticket_controller
+[2026-04-03 09:56:58] 2026-04-03 09:56:58 Generating Verilog code for description 146
+[2026-04-03 09:56:58] Performing RAG retrieval...
+[2026-04-03 09:57:35] 2026-04-03 09:57:35 Verilog code has been saved to ../nl2verilog/subway_ticket_controller/subway_ticket_controller.v
+[2026-04-03 09:57:35] 2026-04-03 09:57:35 Processing Module 147/160: sync_fifo_8x8
+[2026-04-03 09:57:35] 2026-04-03 09:57:35 Generating Verilog code for description 147
+[2026-04-03 09:57:35] Performing RAG retrieval...
+[2026-04-03 09:57:47] 2026-04-03 09:57:47 Verilog code has been saved to ../nl2verilog/sync_fifo_8x8/sync_fifo_8x8.v
+[2026-04-03 09:57:47] 2026-04-03 09:57:47 Processing Module 148/160: sequence_generator
+[2026-04-03 09:57:47] 2026-04-03 09:57:47 Generating Verilog code for description 148
+[2026-04-03 09:57:47] Performing RAG retrieval...
+[2026-04-03 09:58:01] 2026-04-03 09:58:01 Verilog code has been saved to ../nl2verilog/sequence_generator/sequence_generator.v
+[2026-04-03 09:58:01] 2026-04-03 09:58:01 Processing Module 149/160: traffic_light
+[2026-04-03 09:58:01] 2026-04-03 09:58:01 Generating Verilog code for description 149
+[2026-04-03 09:58:01] Performing RAG retrieval...
+[2026-04-03 09:58:11] 2026-04-03 09:58:11 Verilog code has been saved to ../nl2verilog/traffic_light/traffic_light.v
+[2026-04-03 09:58:11] 2026-04-03 09:58:11 Processing Module 150/160: irrigation_controller
+[2026-04-03 09:58:11] 2026-04-03 09:58:11 Generating Verilog code for description 150
+[2026-04-03 09:58:11] Performing RAG retrieval...
+[2026-04-03 09:58:32] Skipping example 1: too long (8164134 tokens)
+[2026-04-03 09:58:34] Skipping example 3: too long (975953 tokens)
+[2026-04-03 09:58:49] 2026-04-03 09:58:49 Verilog code has been saved to ../nl2verilog/irrigation_controller/irrigation_controller.v
+[2026-04-03 09:58:49] 2026-04-03 09:58:49 Processing Module 151/160: demux_1to4
+[2026-04-03 09:58:49] 2026-04-03 09:58:49 Generating Verilog code for description 151
+[2026-04-03 09:58:49] Performing RAG retrieval...
+[2026-04-03 09:58:53] 2026-04-03 09:58:53 Verilog code has been saved to ../nl2verilog/demux_1to4/demux_1to4.v
+[2026-04-03 09:58:53] 2026-04-03 09:58:53 Processing Module 152/160: gray_code_synchronizer_4bit
+[2026-04-03 09:58:53] 2026-04-03 09:58:53 Generating Verilog code for description 152
+[2026-04-03 09:58:53] Performing RAG retrieval...
+[2026-04-03 09:59:03] 2026-04-03 09:59:03 Verilog code has been saved to ../nl2verilog/gray_code_synchronizer_4bit/gray_code_synchronizer_4bit.v
+[2026-04-03 09:59:03] 2026-04-03 09:59:03 Processing Module 153/160: binary_counter_8bit
+[2026-04-03 09:59:03] 2026-04-03 09:59:03 Generating Verilog code for description 153
+[2026-04-03 09:59:03] Performing RAG retrieval...
+[2026-04-03 09:59:09] 2026-04-03 09:59:09 Verilog code has been saved to ../nl2verilog/binary_counter_8bit/binary_counter_8bit.v
+[2026-04-03 09:59:09] 2026-04-03 09:59:09 Processing Module 154/160: spi_master_8bit
+[2026-04-03 09:59:09] 2026-04-03 09:59:09 Generating Verilog code for description 154
+[2026-04-03 09:59:09] Performing RAG retrieval...
+[2026-04-03 09:59:29] 2026-04-03 09:59:29 Verilog code has been saved to ../nl2verilog/spi_master_8bit/spi_master_8bit.v
+[2026-04-03 09:59:29] 2026-04-03 09:59:29 Processing Module 155/160: digital_clock_controller
+[2026-04-03 09:59:29] 2026-04-03 09:59:29 Generating Verilog code for description 155
+[2026-04-03 09:59:29] Performing RAG retrieval...
+[2026-04-03 09:59:51] 2026-04-03 09:59:51 Verilog code has been saved to ../nl2verilog/digital_clock_controller/digital_clock_controller.v
+[2026-04-03 09:59:51] 2026-04-03 09:59:51 Processing Module 156/160: fir_highpass_4tap
+[2026-04-03 09:59:51] 2026-04-03 09:59:51 Generating Verilog code for description 156
+[2026-04-03 09:59:51] Performing RAG retrieval...
+[2026-04-03 10:00:16] 2026-04-03 10:00:16 Verilog code has been saved to ../nl2verilog/fir_highpass_4tap/fir_highpass_4tap.v
+[2026-04-03 10:00:16] 2026-04-03 10:00:16 Processing Module 157/160: encoder_8to3
+[2026-04-03 10:00:16] 2026-04-03 10:00:16 Generating Verilog code for description 157
+[2026-04-03 10:00:16] Performing RAG retrieval...
+[2026-04-03 10:00:23] 2026-04-03 10:00:23 Verilog code has been saved to ../nl2verilog/encoder_8to3/encoder_8to3.v
+[2026-04-03 10:00:23] 2026-04-03 10:00:23 Processing Module 158/160: security_alarm
+[2026-04-03 10:00:23] 2026-04-03 10:00:23 Generating Verilog code for description 158
+[2026-04-03 10:00:23] Performing RAG retrieval...
+[2026-04-03 10:00:32] 2026-04-03 10:00:32 Verilog code has been saved to ../nl2verilog/security_alarm/security_alarm.v
+[2026-04-03 10:00:32] 2026-04-03 10:00:32 Processing Module 159/160: washing_machine_controller
+[2026-04-03 10:00:32] 2026-04-03 10:00:32 Generating Verilog code for description 159
+[2026-04-03 10:00:32] Performing RAG retrieval...
+[2026-04-03 10:00:59] 2026-04-03 10:00:59 Verilog code has been saved to ../nl2verilog/washing_machine_controller/washing_machine_controller.v
+[2026-04-03 10:00:59] 2026-04-03 10:00:59 Processing Module 160/160: decoder_2to4
+[2026-04-03 10:00:59] 2026-04-03 10:00:59 Generating Verilog code for description 160
+[2026-04-03 10:00:59] Performing RAG retrieval...
+[2026-04-03 10:01:03] 2026-04-03 10:01:03 Verilog code has been saved to ../nl2verilog/decoder_2to4/decoder_2to4.v

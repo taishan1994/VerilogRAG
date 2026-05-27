@@ -1,0 +1,27 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Test case 1 failed: Input = 8'h55
+  Expected: 12'b110010101101
+  Got:      12'b010100101111
+Test case 2 failed: Input = 8'haa
+  Expected: 12'b101101010110
+  Got:      12'b101001011000
+Test case 3 failed: Input = 8'hff
+  Expected: 12'b111111111111
+  Got:      12'b111101110111
+Test case 4 failed: Input = 8'h01
+  Expected: 12'b000100000001
+  Got:      12'b000000000111
+Test case 5 failed: Input = 8'h80
+  Expected: 12'b011100000000
+  Got:      12'b100010001000
+Test case 6 failed: Input = 8'h33
+  Expected: 12'b100110011011
+  Got:      12'b001100011101
+Test case 7 failed: Input = 8'hcc
+  Expected: 12'b011001100110
+  Got:      12'b110001101010
+Exist Function Error
+tb_hamming_encoder_12bit.v:64: $finish called at 80000 (1ps)

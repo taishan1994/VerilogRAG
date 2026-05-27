@@ -1,0 +1,24 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Glitch detected on gclk at time                45000
+Error: Test case 2 failed at time                55000 - gclk=0, clk=1, expected gclk=1
+Error: Glitch detected on gclk at time                55000
+Error: Test case 2 failed at time                60000 - gclk=1, clk=0, expected gclk=0
+Error: Test case 2 failed at time                65000 - gclk=0, clk=1, expected gclk=1
+Error: Glitch detected on gclk at time                65000
+Error: Test case 2 failed at time                70000 - gclk=1, clk=0, expected gclk=0
+Error: Test case 2 failed at time                75000 - gclk=0, clk=1, expected gclk=1
+Error: Glitch detected on gclk at time                75000
+Error: Test case 2 failed at time                80000 - gclk=1, clk=0, expected gclk=0
+Error: Test case 2 failed at time                85000 - gclk=0, clk=1, expected gclk=1
+Error: Glitch detected on gclk at time                85000
+Error: Test case 2 failed at time                90000 - gclk=1, clk=0, expected gclk=0
+Error: Test case 3 failed at time               100000 - gclk=1, expected=0 (enable change during high clock)
+Error: Test case 3 follow-up failed at time               105000 - gclk=0, clk=1, expected gclk=clk
+Error: Glitch detected on gclk at time               105000
+Error: Test case 4 failed at time               115000 - gclk=0, clk=1, expected gclk=clk
+Error: Glitch detected on gclk at time               115000
+Simulation timeout
+tb_clock_gating.v:166: $finish called at 1000000 (1ps)

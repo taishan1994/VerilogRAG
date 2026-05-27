@@ -1,0 +1,66 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 2 failed
+Input: en=1, rst=0
+Output: 0000
+Expected: 0001
+Error: Test case 3 failed
+Input: en=1, rst=0
+Output: 0001
+Expected: 0011
+Error: Test case 4 failed
+Input: en=1, rst=0
+Output: 0011
+Expected: 0010
+Error: Test case 5 failed
+Input: en=1, rst=0
+Output: 0010
+Expected: 0110
+Error: Test case 6 failed
+Input: en=1, rst=0
+Output: 0110
+Expected: 0111
+Error: Test case 7 failed
+Input: en=1, rst=0
+Output: 0111
+Expected: 0101
+Error: Test case 8 failed
+Input: en=1, rst=0
+Output: 0101
+Expected: 0100
+Error: Test case 9 failed
+Input: en=1, rst=0
+Output: 0100
+Expected: 1100
+Error: Test case 10 failed
+Input: en=1, rst=0
+Output: 1100
+Expected: 1101
+Error: Test case 11 failed
+Input: en=1, rst=0
+Output: 1101
+Expected: 1111
+Error: Test case 12 failed
+Input: en=1, rst=0
+Output: 1111
+Expected: 1110
+Error: Test case 13 failed
+Input: en=1, rst=0
+Output: 1110
+Expected: 1010
+Error: Test case 14 failed
+Input: en=1, rst=0
+Output: 1010
+Expected: 1011
+Error: Test case 15 failed
+Input: en=1, rst=0
+Output: 1011
+Expected: 1001
+Error: Test case 16 failed
+Input: en=1, rst=0
+Output: 1001
+Expected: 1000
+Exist Function Error
+tb_gray_counter_4bit.v:109: $finish called at 185000 (1ps)

@@ -1,0 +1,11 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 failed. Input: a=   100, b=   200, Output:     44, Expected:    300
+Error: Test case 2 failed. Input: a=  -150, b=   100, Output:   4046, Expected:    -50
+Error: Test case 3 failed. Input: a= 32767, b=     1, Output:   2048, Expected: -32768
+Error: Test case 4 failed. Input: a=-32768, b=    -1, Output:   2047, Expected:  32767
+Error: Test case 5 failed. Input: a= 12345, b= -6789, Output:    436, Expected:   5556
+Exist Function Error
+tb_pipelined_adder_16bit_4stage.v:96: $finish called at 260000 (1ps)

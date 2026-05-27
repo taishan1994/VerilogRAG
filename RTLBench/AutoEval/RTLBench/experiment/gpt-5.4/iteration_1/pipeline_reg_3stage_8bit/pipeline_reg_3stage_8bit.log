@@ -1,0 +1,9 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 1 failed - Input: 8'hAA, Output: 00, Expected: 8'hAA
+Error: Test case 2 failed - Last Input: 8'h0F, Output: 00, Expected: 8'h0F
+Error: Test case 3 failed - After Reset, Output: 11, Expected: 8'h00
+Exist Function Error
+tb_pipeline_reg_3stage_8bit.v:85: $finish called at 170000 (1ps)

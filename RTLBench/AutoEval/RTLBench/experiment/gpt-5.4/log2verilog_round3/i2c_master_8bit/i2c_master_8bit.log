@@ -1,0 +1,9 @@
+## Syntax Result:
+tb_i2c_master_8bit.v:111: error: Enable of unknown task ``break''.
+tb_i2c_master_8bit.v:131: error: Enable of unknown task ``break''.
+2 error(s) during elaboration.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

@@ -1,0 +1,12 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time                    0: Output changed to 0000
+Time                63000: Output changed to 0001
+Time               105000: Output changed to 0011
+Time               161000: Output changed to 0010
+Time               217000: Output changed to 0110
+Time               225000: Output changed to 0000
+No Function Error
+tb_gray_code_synchronizer_4bit.v:98: $finish called at 245000 (1ps)

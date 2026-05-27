@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+sim: Program not runnable, 1 errors.
+tb_decoder_2to4_en.v:25: Error: $urandom() is a system function, it cannot be called as a task.

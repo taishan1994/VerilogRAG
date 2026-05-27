@@ -1,0 +1,111 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test case 2 failed. Input: a=100, b= 50, Expected: 50, Got:   0
+Error: Test case 3 failed. Input: a= 30, b= 75, Expected: 45, Got:   0
+Error: Test case 5 failed. Input: a=255, b=  0, Expected: 255, Got:   0
+Error: Test case 6 failed. Input: a= 36, b=129, Expected:  93, Got:   0
+Error: Test case 6 failed. Input: a=  9, b= 99, Expected:  90, Got:   0
+Error: Test case 6 failed. Input: a= 13, b=141, Expected: 128, Got:   0
+Error: Test case 6 failed. Input: a=101, b= 18, Expected:  83, Got:   0
+Error: Test case 6 failed. Input: a=  1, b= 13, Expected:  12, Got:   0
+Error: Test case 6 failed. Input: a=118, b= 61, Expected:  57, Got:   0
+Error: Test case 6 failed. Input: a=237, b=140, Expected:  97, Got:   0
+Error: Test case 6 failed. Input: a=249, b=198, Expected:  51, Got:   0
+Error: Test case 6 failed. Input: a=197, b=170, Expected:  27, Got:   0
+Error: Test case 6 failed. Input: a=229, b=119, Expected: 110, Got:   0
+Error: Test case 6 failed. Input: a= 18, b=143, Expected: 125, Got:   0
+Error: Test case 6 failed. Input: a=242, b=206, Expected:  36, Got:   0
+Error: Test case 6 failed. Input: a=232, b=197, Expected:  35, Got:   0
+Error: Test case 6 failed. Input: a= 92, b=189, Expected:  97, Got:   0
+Error: Test case 6 failed. Input: a= 45, b=101, Expected:  56, Got:   0
+Error: Test case 6 failed. Input: a= 99, b= 10, Expected:  89, Got:   0
+Error: Test case 6 failed. Input: a=128, b= 32, Expected:  96, Got:   0
+Error: Test case 6 failed. Input: a=170, b=157, Expected:  13, Got:   0
+Error: Test case 6 failed. Input: a=150, b= 19, Expected: 131, Got:   0
+Error: Test case 6 failed. Input: a= 13, b= 83, Expected:  70, Got:   0
+Error: Test case 6 failed. Input: a=107, b=213, Expected: 106, Got:   0
+Error: Test case 6 failed. Input: a=  2, b=174, Expected: 172, Got:   0
+Error: Test case 6 failed. Input: a= 29, b=207, Expected: 178, Got:   0
+Error: Test case 6 failed. Input: a= 35, b= 10, Expected:  25, Got:   0
+Error: Test case 6 failed. Input: a=202, b= 60, Expected: 142, Got:   0
+Error: Test case 6 failed. Input: a=242, b=138, Expected: 104, Got:   0
+Error: Test case 6 failed. Input: a= 65, b=216, Expected: 151, Got:   0
+Error: Test case 6 failed. Input: a=120, b=137, Expected:  17, Got:   0
+Error: Test case 6 failed. Input: a=235, b=182, Expected:  53, Got:   0
+Error: Test case 6 failed. Input: a=198, b=174, Expected:  24, Got:   0
+Error: Test case 6 failed. Input: a=188, b= 42, Expected: 146, Got:   0
+Error: Test case 6 failed. Input: a= 11, b=113, Expected: 102, Got:   0
+Error: Test case 6 failed. Input: a=133, b= 79, Expected:  54, Got:   0
+Error: Test case 6 failed. Input: a= 59, b= 58, Expected:   1, Got:   0
+Error: Test case 6 failed. Input: a=126, b= 21, Expected: 105, Got:   0
+Error: Test case 6 failed. Input: a=241, b=217, Expected:  24, Got:   0
+Error: Test case 6 failed. Input: a= 98, b= 76, Expected:  22, Got:   0
+Error: Test case 6 failed. Input: a=159, b=143, Expected:  16, Got:   0
+Error: Test case 6 failed. Input: a=248, b=183, Expected:  65, Got:   0
+Error: Test case 6 failed. Input: a=159, b= 92, Expected:  67, Got:   0
+Error: Test case 6 failed. Input: a= 91, b=137, Expected:  46, Got:   0
+Error: Test case 6 failed. Input: a= 73, b=208, Expected: 135, Got:   0
+Error: Test case 6 failed. Input: a=215, b= 81, Expected: 134, Got:   0
+Error: Test case 6 failed. Input: a=150, b= 12, Expected: 138, Got:   0
+Error: Test case 6 failed. Input: a=194, b=200, Expected:   6, Got:   0
+Error: Test case 6 failed. Input: a=119, b= 61, Expected:  58, Got:   0
+Error: Test case 6 failed. Input: a= 18, b=126, Expected: 108, Got:   0
+Error: Test case 6 failed. Input: a=109, b= 57, Expected:  52, Got:   0
+Error: Test case 6 failed. Input: a= 31, b=211, Expected: 180, Got:   0
+Error: Test case 6 failed. Input: a=133, b=120, Expected:  13, Got:   0
+Error: Test case 6 failed. Input: a= 91, b= 73, Expected:  18, Got:   0
+Error: Test case 6 failed. Input: a= 63, b= 42, Expected:  21, Got:   0
+Error: Test case 6 failed. Input: a= 88, b=134, Expected:  46, Got:   0
+Error: Test case 6 failed. Input: a=142, b=156, Expected:  14, Got:   0
+Error: Test case 6 failed. Input: a=250, b= 38, Expected: 212, Got:   0
+Error: Test case 6 failed. Input: a=115, b=163, Expected:  48, Got:   0
+Error: Test case 6 failed. Input: a= 47, b=179, Expected: 132, Got:   0
+Error: Test case 6 failed. Input: a= 95, b= 68, Expected:  27, Got:   0
+Error: Test case 6 failed. Input: a=247, b=203, Expected:  44, Got:   0
+Error: Test case 6 failed. Input: a=230, b= 90, Expected: 140, Got:   0
+Error: Test case 6 failed. Input: a= 41, b=237, Expected: 196, Got:   0
+Error: Test case 6 failed. Input: a=218, b=101, Expected: 117, Got:   0
+Error: Test case 6 failed. Input: a=181, b=223, Expected:  42, Got:   0
+Error: Test case 6 failed. Input: a=121, b= 68, Expected:  53, Got:   0
+Error: Test case 6 failed. Input: a=208, b= 42, Expected: 166, Got:   0
+Error: Test case 6 failed. Input: a=171, b= 14, Expected: 157, Got:   0
+Error: Test case 6 failed. Input: a=220, b=154, Expected:  66, Got:   0
+Error: Test case 6 failed. Input: a=253, b=195, Expected:  58, Got:   0
+Error: Test case 6 failed. Input: a= 86, b= 78, Expected:   8, Got:   0
+Error: Test case 6 failed. Input: a=103, b= 10, Expected:  93, Got:   0
+Error: Test case 6 failed. Input: a=182, b= 56, Expected: 126, Got:   0
+Error: Test case 6 failed. Input: a=121, b=184, Expected:  63, Got:   0
+Error: Test case 6 failed. Input: a=148, b=147, Expected:   1, Got:   0
+Error: Test case 6 failed. Input: a=  4, b= 89, Expected:  85, Got:   0
+Error: Test case 6 failed. Input: a=219, b= 77, Expected: 142, Got:   0
+Error: Test case 6 failed. Input: a=217, b=109, Expected: 108, Got:   0
+Error: Test case 6 failed. Input: a=118, b=202, Expected:  84, Got:   0
+Error: Test case 6 failed. Input: a=182, b=149, Expected:  33, Got:   0
+Error: Test case 6 failed. Input: a= 70, b=  4, Expected:  66, Got:   0
+Error: Test case 6 failed. Input: a=247, b=105, Expected: 142, Got:   0
+Error: Test case 6 failed. Input: a=180, b=136, Expected:  44, Got:   0
+Error: Test case 6 failed. Input: a= 40, b= 45, Expected:   5, Got:   0
+Error: Test case 6 failed. Input: a=199, b= 46, Expected: 153, Got:   0
+Error: Test case 6 failed. Input: a=  8, b= 28, Expected:  20, Got:   0
+Error: Test case 6 failed. Input: a=253, b= 41, Expected: 212, Got:   0
+Error: Test case 6 failed. Input: a= 28, b=134, Expected: 106, Got:   0
+Error: Test case 6 failed. Input: a=218, b= 61, Expected: 157, Got:   0
+Error: Test case 6 failed. Input: a=102, b=112, Expected:  10, Got:   0
+Error: Test case 6 failed. Input: a=115, b=186, Expected:  71, Got:   0
+Error: Test case 6 failed. Input: a= 94, b=250, Expected: 156, Got:   0
+Error: Test case 6 failed. Input: a=213, b= 26, Expected: 187, Got:   0
+Error: Test case 6 failed. Input: a=185, b= 55, Expected: 130, Got:   0
+Error: Test case 6 failed. Input: a=150, b=192, Expected:  42, Got:   0
+Error: Test case 6 failed. Input: a= 38, b=182, Expected: 144, Got:   0
+Error: Test case 6 failed. Input: a=125, b=220, Expected:  95, Got:   0
+Error: Test case 6 failed. Input: a=134, b=120, Expected:  14, Got:   0
+Error: Test case 6 failed. Input: a=126, b=219, Expected:  93, Got:   0
+Error: Test case 6 failed. Input: a=207, b=121, Expected:  86, Got:   0
+Error: Test case 6 failed. Input: a=250, b= 97, Expected: 153, Got:   0
+Error: Test case 6 failed. Input: a= 23, b=161, Expected: 138, Got:   0
+Error: Test case 7 failed. Input: a=150, b=100, Expected: 50, Got:   0
+Error: Test case 8 failed. Input: a=  0, b= 70, Expected: 50, Got:   0
+Exist Function Error
+tb_data_minus.v:175: $finish called at 1145000 (1ps)

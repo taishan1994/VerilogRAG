@@ -1,0 +1,66 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time = 0: wr=0 rd=0 din=00 dout=00 empty=1 full=0
+Time = 105000: wr=1 rd=0 din=24 dout=00 empty=0 full=0
+Time = 115000: wr=1 rd=0 din=81 dout=00 empty=0 full=0
+Time = 125000: wr=1 rd=0 din=09 dout=00 empty=0 full=0
+Time = 135000: wr=1 rd=0 din=63 dout=00 empty=0 full=0
+Time = 145000: wr=1 rd=0 din=0d dout=00 empty=0 full=0
+Time = 155000: wr=1 rd=0 din=8d dout=00 empty=0 full=0
+Time = 165000: wr=1 rd=0 din=65 dout=00 empty=0 full=0
+Time = 175000: wr=1 rd=0 din=12 dout=00 empty=0 full=1
+Time = 185000: wr=0 rd=0 din=12 dout=00 empty=0 full=1
+Time = 189000: wr=0 rd=1 din=12 dout=24 empty=0 full=0
+Time = 203000: wr=0 rd=1 din=12 dout=81 empty=0 full=0
+Time = 217000: wr=0 rd=1 din=12 dout=09 empty=0 full=0
+Time = 231000: wr=0 rd=1 din=12 dout=63 empty=0 full=0
+Time = 245000: wr=0 rd=1 din=12 dout=0d empty=0 full=0
+Time = 259000: wr=0 rd=1 din=12 dout=8d empty=0 full=0
+Time = 273000: wr=0 rd=1 din=12 dout=65 empty=0 full=0
+Time = 287000: wr=0 rd=1 din=12 dout=12 empty=1 full=0
+Time = 301000: wr=0 rd=0 din=12 dout=00 empty=1 full=0
+Time = 405000: wr=1 rd=0 din=00 dout=00 empty=0 full=0
+Time = 413000: wr=1 rd=1 din=00 dout=00 empty=1 full=0
+Error: Test 3 - Unexpected empty during simultaneous R/W
+Input: rd=1
+Output: empty=1
+Expected: empty should be 0
+Time = 415000: wr=1 rd=1 din=01 dout=00 empty=0 full=0
+Time = 425000: wr=1 rd=1 din=02 dout=00 empty=0 full=0
+Time = 427000: wr=1 rd=1 din=02 dout=01 empty=0 full=0
+Time = 435000: wr=1 rd=1 din=03 dout=01 empty=0 full=0
+Time = 441000: wr=1 rd=1 din=03 dout=02 empty=0 full=0
+Time = 445000: wr=1 rd=1 din=04 dout=02 empty=0 full=0
+Time = 455000: wr=1 rd=1 din=05 dout=03 empty=0 full=0
+Time = 465000: wr=1 rd=1 din=06 dout=03 empty=0 full=0
+Time = 469000: wr=1 rd=1 din=06 dout=04 empty=0 full=0
+Time = 475000: wr=1 rd=1 din=07 dout=04 empty=0 full=0
+Time = 483000: wr=1 rd=1 din=07 dout=05 empty=0 full=0
+Time = 485000: wr=1 rd=1 din=08 dout=05 empty=0 full=0
+Time = 495000: wr=1 rd=1 din=09 dout=05 empty=0 full=0
+Time = 497000: wr=1 rd=1 din=09 dout=06 empty=0 full=0
+Time = 505000: wr=1 rd=1 din=0a dout=06 empty=0 full=0
+Time = 511000: wr=1 rd=1 din=0a dout=07 empty=0 full=0
+Time = 515000: wr=1 rd=1 din=0b dout=07 empty=0 full=0
+Time = 525000: wr=1 rd=1 din=0c dout=08 empty=0 full=0
+Time = 535000: wr=1 rd=1 din=0d dout=08 empty=0 full=0
+Time = 539000: wr=1 rd=1 din=0d dout=09 empty=0 full=0
+Time = 545000: wr=1 rd=1 din=0e dout=09 empty=0 full=0
+Time = 553000: wr=1 rd=1 din=0e dout=0a empty=0 full=0
+Time = 555000: wr=1 rd=1 din=0f dout=0a empty=0 full=0
+Time = 565000: wr=0 rd=1 din=0f dout=0a empty=0 full=0
+Time = 567000: wr=0 rd=1 din=0f dout=0b empty=0 full=0
+Time = 581000: wr=0 rd=1 din=0f dout=0c empty=0 full=0
+Time = 595000: wr=0 rd=1 din=0f dout=0d empty=0 full=0
+Time = 609000: wr=0 rd=1 din=0f dout=0e empty=0 full=0
+Time = 623000: wr=0 rd=1 din=0f dout=0f empty=1 full=0
+Error: Test 3 - Unexpected empty during simultaneous R/W
+Input: rd=1
+Output: empty=1
+Expected: empty should be 0
+Time = 637000: wr=0 rd=0 din=0f dout=0f empty=1 full=0
+Time = 645000: wr=0 rd=0 din=0f dout=00 empty=1 full=0
+Exist Function Error
+tb_async_fifo_8x8.v:164: $finish called at 646000 (1ps)

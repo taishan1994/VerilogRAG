@@ -1,0 +1,13 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error case 1: Input=00, Output=0000, Expected=16'hC0C1
+Error case 2: Input=ff, Output=0202, Expected=16'h0100
+Error case 3: Input sequence 01->02, Output=0a00, Expected=16'h0280
+Error case 4: Input=aa (disabled), Output=0a00, Expected=16'h0280 (no change when disabled)
+Error case 5: After reset, Output=0000, Expected=16'hFFFF (reset value)
+Error case 6: Input sequence FF->FF->FF, Output=8c01, Expected=16'h4100
+Error case 7: Input=55 with reset, Output=01fe, Expected=16'hC0C1
+Exist Function Error
+tb_crc16.v:117: $finish called at 130000 (1ps)

@@ -1,0 +1,26 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Test 1
+Input: dir=00, io_drive=aa
+Output: dout=XX
+Expected: dout=8'hAA
+Error: Test 2
+Input: dir=ff, din=55, io_drive=zz
+Output: io=zz
+Expected: io=8'h55
+Error: Test 3
+Input: dir=0f, din=f0, io_drive=0f
+Output: dout[7:4]=x, io[3:0]=f
+Expected: dout[7:4]=4'h0, io[3:0]=4'h0
+Error: Test 4
+Input: dir=f0, din=0f, io_drive=f0
+Output: dout[3:0]=x, io[7:4]=f
+Expected: dout[3:0]=4'hF, io[7:4]=4'hF
+Error: Test 5
+Input: rst=1
+Output: dout=00, io=f0
+Expected: dout=8'h00, io=8'hZZ
+Exist Function Error
+tb_gpio_8bit.v:124: $finish called at 110000 (1ps)

@@ -1,0 +1,8 @@
+## Syntax Result:
+fp_multiplier_32bit.v:185: syntax error
+fp_multiplier_32bit.v:187: error: Malformed statement
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

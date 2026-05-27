@@ -1,0 +1,8 @@
+## Syntax Result:
+heart_rate_monitor.v:51: syntax error
+heart_rate_monitor.v:51: error: Malformed statement
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

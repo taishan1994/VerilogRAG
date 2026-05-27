@@ -1,0 +1,30 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at test case 0:
+  Input angle: 00000000 (0 degrees)
+  Expected sin: 00000000 (0), got: 00000000 (0)
+  Expected cos: 01111111 (127), got: 01001101 (77)
+Error at test case 2:
+  Input angle: 01000000 (90 degrees)
+  Expected sin: 01111111 (127), got: 01001101 (77)
+  Expected cos: 00000000 (0), got: 00000000 (0)
+Error at test case 4:
+  Input angle: 10000000 (180 degrees)
+  Expected sin: 00000000 (0), got: 00000000 (0)
+  Expected cos: 10000001 (-127), got: 10110011 (-77)
+Error at test case 5:
+  Input angle: 11000000 (270 degrees)
+  Expected sin: 10000001 (-127), got: 10110011 (-77)
+  Expected cos: 00000000 (0), got: 00000000 (0)
+Error at test case 7:
+  Input angle: 00010000 (22 degrees)
+  Expected sin: 00100110 (38), got: 00110010 (50)
+  Expected cos: 01100110 (102), got: 01110100 (116)
+Error in async reset test:
+  Input angle: 00000000 (0 degrees)
+  Expected sin: 00000000 (0), got: 00000000 (0)
+  Expected cos: 01111111 (127), got: 01001101 (77)
+Exist Function Error
+tb_cordic_8bit.v:138: $finish called at 763000 (1ps)

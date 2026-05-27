@@ -1,0 +1,9 @@
+## Syntax Result:
+fp_adder_16bit.v:249: warning: Extra digits given for sized binary constant.
+fp_adder_16bit.v:249: warning: Numeric constant truncated to 11 bits.
+fp_adder_16bit.v:250: warning: Extra digits given for sized binary constant.
+Exist Syntax Error
+
+## Function Result:
+No Function Error
+tb_fp_adder_16bit.v:111: $finish called at 80000 (1ps)

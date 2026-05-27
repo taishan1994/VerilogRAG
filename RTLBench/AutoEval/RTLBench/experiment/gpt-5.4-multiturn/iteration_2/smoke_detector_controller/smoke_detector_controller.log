@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_smoke_detector_controller.v:104: $finish called at 175000 (1ps)

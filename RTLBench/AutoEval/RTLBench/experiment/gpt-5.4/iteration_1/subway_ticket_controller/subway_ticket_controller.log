@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error Case 3: Input(ticket=10, coin=10), Output(gate=1, change=0), Expected(gate=1, change=1)
+Exist Function Error
+tb_subway_ticket_controller.v:109: $finish called at 90000 (1ps)

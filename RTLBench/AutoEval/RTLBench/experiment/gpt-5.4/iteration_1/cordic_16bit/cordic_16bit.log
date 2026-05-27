@@ -1,0 +1,16 @@
+## Syntax Result:
+cordic_16bit.v:53: warning: Numeric constant truncated to 14 bits.
+cordic_16bit.v:55: warning: Numeric constant truncated to 14 bits.
+Exist Syntax Error
+
+## Function Result:
+Error: Test case 2 failed
+Input angle: 4000
+Output sin: 0000, Expected sin: 136e
+Output cos: ec92, Expected cos: 0000
+Error: Test case 5 failed
+Input angle: 3fff
+Output sin: 136e, Expected sin: 136e
+Output cos: 0000, Expected cos: 0002
+Exist Function Error
+tb_cordic_16bit.v:106: $finish called at 1295000 (1ps)

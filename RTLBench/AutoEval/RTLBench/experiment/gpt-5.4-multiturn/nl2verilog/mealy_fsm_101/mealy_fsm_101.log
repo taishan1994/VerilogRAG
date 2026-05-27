@@ -1,0 +1,8 @@
+## Syntax Result:
+mealy_fsm_101.v:13: syntax error
+I give up.
+Exist Syntax Error
+
+## Function Result:
+sim: Unable to open input file.
+Exist Function Error

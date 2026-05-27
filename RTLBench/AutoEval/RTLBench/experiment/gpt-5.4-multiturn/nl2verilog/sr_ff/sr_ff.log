@@ -1,0 +1,7 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: Case 4 - Input: s=1, r=1 | Output: 0 | Expected: x
+Exist Function Error
+tb_sr_ff.v:96: $finish called at 75000 (1ps)

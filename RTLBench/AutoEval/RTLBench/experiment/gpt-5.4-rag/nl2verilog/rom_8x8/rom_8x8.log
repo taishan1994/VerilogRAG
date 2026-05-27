@@ -1,0 +1,13 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at addr=001: got 11, expected 8'h01
+Error at addr=010: got 22, expected 8'h02
+Error at addr=011: got 33, expected 8'h03
+Error at addr=100: got 44, expected 8'h04
+Error at addr=101: got 55, expected 8'h05
+Error at addr=110: got 66, expected 8'h06
+Error at addr=111: got 77, expected 8'h07
+Exist Function Error
+tb_rom_8x8.v:84: $finish called at 90000 (1ps)

@@ -1,0 +1,17 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error: sync_rst should be 1 after async reset assertion (Time=11000)
+Error: sync_rst should be 1, got 0 (Time=26000, async_rst=0)
+Error: sync_rst should be 1, got 0 (Time=36000, async_rst=0)
+Error: sync_rst should be 1, got 0 (Time=76000, async_rst=0)
+Error: sync_rst should be 1, got 0 (Time=86000, async_rst=0)
+Error: sync_rst should be 1 after async reset near clock edge (Time=122000)
+Error: sync_rst should be 1, got 0 (Time=136000, async_rst=0)
+Error: sync_rst should be 1, got 0 (Time=146000, async_rst=0)
+Error: sync_rst should be 1 after random async reset assertion (Time=266000)
+Error: sync_rst should be 1, got 0 (Time=286000, async_rst=0)
+Error: sync_rst should be 1, got 0 (Time=296000, async_rst=0)
+Exist Function Error
+tb_async_reset_sync_release.v:96: $finish called at 306000 (1ps)

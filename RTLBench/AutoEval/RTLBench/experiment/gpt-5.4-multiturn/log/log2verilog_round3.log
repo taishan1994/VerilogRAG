@@ -1,0 +1,263 @@
+[2026-04-03 07:25:34] Total of 160 modules
+[2026-04-03 07:25:34] [Resume] Completed modules: 0
+[2026-04-03 07:25:34] [Resume] Remaining modules: 160
+[2026-04-03 07:25:34] 2026-04-03 07:25:34 Processing Module 1/160: fft_8pt_8bit
+[2026-04-03 07:25:34] 2026-04-03 07:25:34 Generating Verilog code for description 1
+[2026-04-03 07:26:58] 2026-04-03 07:26:58 Verilog code has been saved to ../log2verilog_round3/fft_8pt_8bit/fft_8pt_8bit.v
+[2026-04-03 07:26:58] 2026-04-03 07:26:58 Carrying forward already clean module aes_encrypt_128
+[2026-04-03 07:26:58] 2026-04-03 07:26:58 Processing Module 3/160: sort_asc_4
+[2026-04-03 07:26:58] 2026-04-03 07:26:58 Generating Verilog code for description 3
+[2026-04-03 07:28:16] 2026-04-03 07:28:16 Verilog code has been saved to ../log2verilog_round3/sort_asc_4/sort_asc_4.v
+[2026-04-03 07:28:16] 2026-04-03 07:28:16 Carrying forward already clean module spi_master_32bit
+[2026-04-03 07:28:16] 2026-04-03 07:28:16 Processing Module 5/160: ddc_32bit
+[2026-04-03 07:28:16] 2026-04-03 07:28:16 Generating Verilog code for description 5
+[2026-04-03 07:28:38] 2026-04-03 07:28:38 Verilog code has been saved to ../log2verilog_round3/ddc_32bit/ddc_32bit.v
+[2026-04-03 07:28:38] 2026-04-03 07:28:38 Processing Module 6/160: async_fifo_8x8
+[2026-04-03 07:28:38] 2026-04-03 07:28:38 Generating Verilog code for description 6
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Verilog code has been saved to ../log2verilog_round3/async_fifo_8x8/async_fifo_8x8.v
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Carrying forward already clean module uart_tx_32bit
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Carrying forward already clean module spi_master_16bit
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Carrying forward already clean module encoder_4to2
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Carrying forward already clean module or_clock_gating
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Carrying forward already clean module half_adder
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Processing Module 12/160: i2c_master_8bit
+[2026-04-03 07:29:52] 2026-04-03 07:29:52 Generating Verilog code for description 12
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Verilog code has been saved to ../log2verilog_round3/i2c_master_8bit/i2c_master_8bit.v
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Carrying forward already clean module ring_counter_16bit
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Carrying forward already clean module fan_controller
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Carrying forward already clean module lcm_8bit
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Processing Module 16/160: siso_shift_reg_4bit
+[2026-04-03 07:30:27] 2026-04-03 07:30:27 Generating Verilog code for description 16
+[2026-04-03 07:31:13] 2026-04-03 07:31:13 Verilog code has been saved to ../log2verilog_round3/siso_shift_reg_4bit/siso_shift_reg_4bit.v
+[2026-04-03 07:31:13] 2026-04-03 07:31:13 Processing Module 17/160: async_reset_sync_release
+[2026-04-03 07:31:13] 2026-04-03 07:31:13 Generating Verilog code for description 17
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Verilog code has been saved to ../log2verilog_round3/async_reset_sync_release/async_reset_sync_release.v
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Carrying forward already clean module sync_fsm_110
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Carrying forward already clean module multicycle_multiplier_16bit
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Carrying forward already clean module fp_adder_32bit
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Processing Module 21/160: pipeline_fft_8pt
+[2026-04-03 07:31:26] 2026-04-03 07:31:26 Generating Verilog code for description 21
+[2026-04-03 07:34:28] 2026-04-03 07:34:28 Verilog code has been saved to ../log2verilog_round3/pipeline_fft_8pt/pipeline_fft_8pt.v
+[2026-04-03 07:34:28] 2026-04-03 07:34:28 Processing Module 22/160: cnn_accelerator
+[2026-04-03 07:34:28] 2026-04-03 07:34:28 Generating Verilog code for description 22
+[2026-04-03 07:34:50] 2026-04-03 07:34:50 Verilog code has been saved to ../log2verilog_round3/cnn_accelerator/cnn_accelerator.v
+[2026-04-03 07:34:50] 2026-04-03 07:34:50 Carrying forward already clean module signed_divider_8bit
+[2026-04-03 07:34:50] 2026-04-03 07:34:50 Carrying forward already clean module or_gate_32bit
+[2026-04-03 07:34:51] 2026-04-03 07:34:51 Carrying forward already clean module tmr_voter_8bit
+[2026-04-03 07:34:51] 2026-04-03 07:34:51 Processing Module 26/160: multicycle_divider_16bit
+[2026-04-03 07:34:51] 2026-04-03 07:34:51 Generating Verilog code for description 26
+[2026-04-03 07:35:39] 2026-04-03 07:35:39 Verilog code has been saved to ../log2verilog_round3/multicycle_divider_16bit/multicycle_divider_16bit.v
+[2026-04-03 07:35:39] 2026-04-03 07:35:39 Carrying forward already clean module sram_8x8
+[2026-04-03 07:35:39] 2026-04-03 07:35:39 Processing Module 28/160: uart_tx_16bit
+[2026-04-03 07:35:39] 2026-04-03 07:35:39 Generating Verilog code for description 28
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Verilog code has been saved to ../log2verilog_round3/uart_tx_16bit/uart_tx_16bit.v
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Carrying forward already clean module wallace_multiplier_32bit
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Carrying forward already clean module full_subtractor
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Carrying forward already clean module rom_8x8
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Processing Module 32/160: crc8
+[2026-04-03 07:36:04] 2026-04-03 07:36:04 Generating Verilog code for description 32
+[2026-04-03 07:42:08] 2026-04-03 07:42:08 Verilog code has been saved to ../log2verilog_round3/crc8/crc8.v
+[2026-04-03 07:42:08] 2026-04-03 07:42:08 Processing Module 33/160: heart_rate_monitor
+[2026-04-03 07:42:08] 2026-04-03 07:42:08 Generating Verilog code for description 33
+[2026-04-03 07:43:35] 2026-04-03 07:43:35 Verilog code has been saved to ../log2verilog_round3/heart_rate_monitor/heart_rate_monitor.v
+[2026-04-03 07:43:35] 2026-04-03 07:43:35 Carrying forward already clean module jk_ff
+[2026-04-03 07:43:35] 2026-04-03 07:43:35 Processing Module 35/160: auto_door_controller
+[2026-04-03 07:43:35] 2026-04-03 07:43:35 Generating Verilog code for description 35
+[2026-04-03 07:43:52] 2026-04-03 07:43:52 Verilog code has been saved to ../log2verilog_round3/auto_door_controller/auto_door_controller.v
+[2026-04-03 07:43:52] 2026-04-03 07:43:52 Carrying forward already clean module and_clock_gating
+[2026-04-03 07:43:52] 2026-04-03 07:43:52 Processing Module 37/160: data_minus
+[2026-04-03 07:43:52] 2026-04-03 07:43:52 Generating Verilog code for description 37
+[2026-04-03 07:44:25] 2026-04-03 07:44:25 Verilog code has been saved to ../log2verilog_round3/data_minus/data_minus.v
+[2026-04-03 07:44:25] 2026-04-03 07:44:25 Carrying forward already clean module bin_to_bcd_8bit
+[2026-04-03 07:44:25] 2026-04-03 07:44:25 Processing Module 39/160: moore_fsm_101
+[2026-04-03 07:44:25] 2026-04-03 07:44:25 Generating Verilog code for description 39
+[2026-04-03 07:45:28] 2026-04-03 07:45:28 Verilog code has been saved to ../log2verilog_round3/moore_fsm_101/moore_fsm_101.v
+[2026-04-03 07:45:28] 2026-04-03 07:45:28 Carrying forward already clean module simple_taxi_meter
+[2026-04-03 07:45:28] 2026-04-03 07:45:28 Processing Module 41/160: pipelined_cordic_16bit
+[2026-04-03 07:45:28] 2026-04-03 07:45:28 Generating Verilog code for description 41
+[2026-04-03 07:47:13] 2026-04-03 07:47:13 Verilog code has been saved to ../log2verilog_round3/pipelined_cordic_16bit/pipelined_cordic_16bit.v
+[2026-04-03 07:47:13] 2026-04-03 07:47:13 Carrying forward already clean module booth_multiplier_16bit
+[2026-04-03 07:47:13] 2026-04-03 07:47:13 Carrying forward already clean module bch_encoder_15_11
+[2026-04-03 07:47:13] 2026-04-03 07:47:13 Processing Module 44/160: cordic_16bit
+[2026-04-03 07:47:13] 2026-04-03 07:47:13 Generating Verilog code for description 44
+[2026-04-03 07:49:33] 2026-04-03 07:49:33 Verilog code has been saved to ../log2verilog_round3/cordic_16bit/cordic_16bit.v
+[2026-04-03 07:49:33] 2026-04-03 07:49:33 Carrying forward already clean module reset_1bit
+[2026-04-03 07:49:34] 2026-04-03 07:49:34 Processing Module 46/160: fir_lowpass_4tap
+[2026-04-03 07:49:34] 2026-04-03 07:49:34 Generating Verilog code for description 46
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Verilog code has been saved to ../log2verilog_round3/fir_lowpass_4tap/fir_lowpass_4tap.v
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Carrying forward already clean module factory_temp_monitor
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Carrying forward already clean module lfsr_16bit
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Carrying forward already clean module sqrt_32bit
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Processing Module 50/160: assembly_line_controller
+[2026-04-03 07:51:42] 2026-04-03 07:51:42 Generating Verilog code for description 50
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Verilog code has been saved to ../log2verilog_round3/assembly_line_controller/assembly_line_controller.v
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module smart_curtain_controller
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module bin_to_gray_4bit
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module pipo_shift_reg_4bit
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module unsigned_divider_8bit
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module bcd_to_7seg
+[2026-04-03 07:51:51] 2026-04-03 07:51:51 Carrying forward already clean module d_ff_en
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module not_gate
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module bit_comparator
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module fp_adder_16bit
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module mag_comparator_8bit
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module pipelined_adder_16bit_4stage
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module nor_gate
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module and_gate_32bit
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Carrying forward already clean module temp_sensor_interface
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Processing Module 65/160: ddc_8bit
+[2026-04-03 07:51:52] 2026-04-03 07:51:52 Generating Verilog code for description 65
+[2026-04-03 07:53:01] 2026-04-03 07:53:01 Verilog code has been saved to ../log2verilog_round3/ddc_8bit/ddc_8bit.v
+[2026-04-03 07:53:01] 2026-04-03 07:53:01 Carrying forward already clean module mux_2to1_32bit
+[2026-04-03 07:53:01] 2026-04-03 07:53:01 Carrying forward already clean module reset_8bit
+[2026-04-03 07:53:01] 2026-04-03 07:53:01 Processing Module 68/160: i2c_slave_8bit
+[2026-04-03 07:53:01] 2026-04-03 07:53:01 Generating Verilog code for description 68
+[2026-04-03 07:53:40] 2026-04-03 07:53:40 Verilog code has been saved to ../log2verilog_round3/i2c_slave_8bit/i2c_slave_8bit.v
+[2026-04-03 07:53:40] 2026-04-03 07:53:40 Processing Module 69/160: fft_8pt_16bit
+[2026-04-03 07:53:40] 2026-04-03 07:53:40 Generating Verilog code for description 69
+[2026-04-03 07:56:30] 2026-04-03 07:56:30 Verilog code has been saved to ../log2verilog_round3/fft_8pt_16bit/fft_8pt_16bit.v
+[2026-04-03 07:56:30] 2026-04-03 07:56:30 Processing Module 70/160: mealy_fsm_101
+[2026-04-03 07:56:30] 2026-04-03 07:56:30 Generating Verilog code for description 70
+[2026-04-03 07:56:43] 2026-04-03 07:56:43 Verilog code has been saved to ../log2verilog_round3/mealy_fsm_101/mealy_fsm_101.v
+[2026-04-03 07:56:43] 2026-04-03 07:56:43 Processing Module 71/160: iot_node_controller
+[2026-04-03 07:56:43] 2026-04-03 07:56:43 Generating Verilog code for description 71
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Verilog code has been saved to ../log2verilog_round3/iot_node_controller/iot_node_controller.v
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Carrying forward already clean module single_pulse_generator
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Carrying forward already clean module or_gate
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Carrying forward already clean module dec_to_bcd
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Processing Module 75/160: smart_door_lock
+[2026-04-03 07:57:03] 2026-04-03 07:57:03 Generating Verilog code for description 75
+[2026-04-03 07:57:38] 2026-04-03 07:57:38 Verilog code has been saved to ../log2verilog_round3/smart_door_lock/smart_door_lock.v
+[2026-04-03 07:57:38] 2026-04-03 07:57:38 Carrying forward already clean module div2
+[2026-04-03 07:57:38] 2026-04-03 07:57:38 Processing Module 77/160: elevator_controller_4floor
+[2026-04-03 07:57:38] 2026-04-03 07:57:38 Generating Verilog code for description 77
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Verilog code has been saved to ../log2verilog_round3/elevator_controller_4floor/elevator_controller_4floor.v
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Carrying forward already clean module dram_8x8
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Carrying forward already clean module t_ff
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Carrying forward already clean module parking_lot_manager
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Processing Module 81/160: async_fsm_11
+[2026-04-03 07:58:21] 2026-04-03 07:58:21 Generating Verilog code for description 81
+[2026-04-03 08:01:13] 2026-04-03 08:01:13 Verilog code has been saved to ../log2verilog_round3/async_fsm_11/async_fsm_11.v
+[2026-04-03 08:01:13] 2026-04-03 08:01:13 Processing Module 82/160: div3
+[2026-04-03 08:01:13] 2026-04-03 08:01:13 Generating Verilog code for description 82
+[2026-04-03 08:01:43] 2026-04-03 08:01:43 Verilog code has been saved to ../log2verilog_round3/div3/div3.v
+[2026-04-03 08:01:43] 2026-04-03 08:01:43 Processing Module 83/160: div1_5
+[2026-04-03 08:01:43] 2026-04-03 08:01:43 Generating Verilog code for description 83
+[2026-04-03 08:02:10] 2026-04-03 08:02:10 Verilog code has been saved to ../log2verilog_round3/div1_5/div1_5.v
+[2026-04-03 08:02:10] 2026-04-03 08:02:10 Carrying forward already clean module mux_4to1_32bit
+[2026-04-03 08:02:10] 2026-04-03 08:02:10 Carrying forward already clean module gray_counter_4bit
+[2026-04-03 08:02:10] 2026-04-03 08:02:10 Processing Module 86/160: cdc_data_transfer_8bit
+[2026-04-03 08:02:10] 2026-04-03 08:02:10 Generating Verilog code for description 86
+[2026-04-03 08:02:46] 2026-04-03 08:02:46 Verilog code has been saved to ../log2verilog_round3/cdc_data_transfer_8bit/cdc_data_transfer_8bit.v
+[2026-04-03 08:02:46] 2026-04-03 08:02:46 Processing Module 87/160: johnson_counter_4bit
+[2026-04-03 08:02:46] 2026-04-03 08:02:46 Generating Verilog code for description 87
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Verilog code has been saved to ../log2verilog_round3/johnson_counter_4bit/johnson_counter_4bit.v
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Carrying forward already clean module decoder_3to8
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Carrying forward already clean module water_pump_controller
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Carrying forward already clean module comb_multiplier_4bit
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Processing Module 91/160: endian_conver
+[2026-04-03 08:03:22] 2026-04-03 08:03:22 Generating Verilog code for description 91
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Verilog code has been saved to ../log2verilog_round3/endian_conver/endian_conver.v
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module gray_to_bin_8bit
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module full_adder
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module hamming_encoder_12bit
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module mux_2to1
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module mux_4to1
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Carrying forward already clean module sha256
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Processing Module 98/160: rice_cooker_controller
+[2026-04-03 08:03:50] 2026-04-03 08:03:50 Generating Verilog code for description 98
+[2026-04-03 08:04:54] 2026-04-03 08:04:54 Verilog code has been saved to ../log2verilog_round3/rice_cooker_controller/rice_cooker_controller.v
+[2026-04-03 08:04:54] 2026-04-03 08:04:54 Carrying forward already clean module ring_fifo_8x8
+[2026-04-03 08:04:54] 2026-04-03 08:04:54 Processing Module 100/160: bcd_counter_4bit
+[2026-04-03 08:04:54] 2026-04-03 08:04:54 Generating Verilog code for description 100
+[2026-04-03 08:05:33] 2026-04-03 08:05:33 Verilog code has been saved to ../log2verilog_round3/bcd_counter_4bit/bcd_counter_4bit.v
+[2026-04-03 08:05:33] 2026-04-03 08:05:33 Carrying forward already clean module clock_gating
+[2026-04-03 08:05:33] 2026-04-03 08:05:33 Carrying forward already clean module edge_detect
+[2026-04-03 08:05:33] 2026-04-03 08:05:33 Processing Module 103/160: ddc_16bit
+[2026-04-03 08:05:33] 2026-04-03 08:05:33 Generating Verilog code for description 103
+[2026-04-03 08:07:34] 2026-04-03 08:07:34 Verilog code has been saved to ../log2verilog_round3/ddc_16bit/ddc_16bit.v
+[2026-04-03 08:07:34] 2026-04-03 08:07:34 Processing Module 104/160: cordic_8bit
+[2026-04-03 08:07:34] 2026-04-03 08:07:34 Generating Verilog code for description 104
+[2026-04-03 08:08:44] 2026-04-03 08:08:44 Verilog code has been saved to ../log2verilog_round3/cordic_8bit/cordic_8bit.v
+[2026-04-03 08:08:44] 2026-04-03 08:08:44 Carrying forward already clean module demux_1to4_en
+[2026-04-03 08:08:44] 2026-04-03 08:08:44 Processing Module 106/160: dualport_fifo_8x8
+[2026-04-03 08:08:44] 2026-04-03 08:08:44 Generating Verilog code for description 106
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Verilog code has been saved to ../log2verilog_round3/dualport_fifo_8x8/dualport_fifo_8x8.v
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Carrying forward already clean module handshake
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Carrying forward already clean module restoring_divider_16bit
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Carrying forward already clean module parity_checker_8bit
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Carrying forward already clean module piso_shift_reg_4bit
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Processing Module 111/160: crc16
+[2026-04-03 08:09:44] 2026-04-03 08:09:44 Generating Verilog code for description 111
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Verilog code has been saved to ../log2verilog_round3/crc16/crc16.v
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Carrying forward already clean module two_stage_synchronizer
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Carrying forward already clean module fp_adder_64bit
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Carrying forward already clean module risc_alu_8bit
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Processing Module 115/160: up_down_counter_4bit
+[2026-04-03 08:12:48] 2026-04-03 08:12:48 Generating Verilog code for description 115
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Verilog code has been saved to ../log2verilog_round3/up_down_counter_4bit/up_down_counter_4bit.v
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module pedometer_controller
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module xor_gate
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module d_ff
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module cla_adder_16bit
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module sr_ff
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module uart_tx_8bit
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module round_robin_arbiter_4
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module demux_1to16
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module smoke_detector_controller
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module half_subtractor
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module sort_desc_4
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module and_gate_4input
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module fp_multiplier_32bit
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module hamming_decoder_12bit
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module array_multiplier_4bit
+[2026-04-03 08:12:54] 2026-04-03 08:12:54 Carrying forward already clean module xnor_gate
+[2026-04-03 08:12:55] 2026-04-03 08:12:55 Carrying forward already clean module vend_controller
+[2026-04-03 08:12:55] 2026-04-03 08:12:55 Processing Module 133/160: phone_billing
+[2026-04-03 08:12:55] 2026-04-03 08:12:55 Generating Verilog code for description 133
+[2026-04-03 08:13:28] 2026-04-03 08:13:28 Verilog code has been saved to ../log2verilog_round3/phone_billing/phone_billing.v
+[2026-04-03 08:13:28] 2026-04-03 08:13:28 Carrying forward already clean module mcd_8bit
+[2026-04-03 08:13:28] 2026-04-03 08:13:28 Processing Module 135/160: gpio_8bit
+[2026-04-03 08:13:28] 2026-04-03 08:13:28 Generating Verilog code for description 135
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Verilog code has been saved to ../log2verilog_round3/gpio_8bit/gpio_8bit.v
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Carrying forward already clean module eq_comparator_8bit
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Carrying forward already clean module decoder_2to4_en
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Carrying forward already clean module demux_1to8
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Carrying forward already clean module watchdog_16bit
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Processing Module 140/160: smart_light_controller
+[2026-04-03 08:14:30] 2026-04-03 08:14:30 Generating Verilog code for description 140
+[2026-04-03 08:14:44] 2026-04-03 08:14:44 Verilog code has been saved to ../log2verilog_round3/smart_light_controller/smart_light_controller.v
+[2026-04-03 08:14:44] 2026-04-03 08:14:44 Carrying forward already clean module decoder_4to16
+[2026-04-03 08:14:44] 2026-04-03 08:14:44 Processing Module 142/160: rs_encoder_15_11
+[2026-04-03 08:14:44] 2026-04-03 08:14:44 Generating Verilog code for description 142
+[2026-04-03 08:17:39] 2026-04-03 08:17:39 Verilog code has been saved to ../log2verilog_round3/rs_encoder_15_11/rs_encoder_15_11.v
+[2026-04-03 08:17:39] 2026-04-03 08:17:39 Processing Module 143/160: pipeline_reg_3stage_8bit
+[2026-04-03 08:17:39] 2026-04-03 08:17:39 Generating Verilog code for description 143
+[2026-04-03 08:17:51] 2026-04-03 08:17:51 Verilog code has been saved to ../log2verilog_round3/pipeline_reg_3stage_8bit/pipeline_reg_3stage_8bit.v
+[2026-04-03 08:17:51] 2026-04-03 08:17:51 Carrying forward already clean module fixed_priority_arbiter_4
+[2026-04-03 08:17:51] 2026-04-03 08:17:51 Processing Module 145/160: gpio_1bit
+[2026-04-03 08:17:51] 2026-04-03 08:17:51 Generating Verilog code for description 145
+[2026-04-03 08:18:32] 2026-04-03 08:18:32 Verilog code has been saved to ../log2verilog_round3/gpio_1bit/gpio_1bit.v
+[2026-04-03 08:18:32] 2026-04-03 08:18:32 Carrying forward already clean module subway_ticket_controller
+[2026-04-03 08:18:32] 2026-04-03 08:18:32 Processing Module 147/160: sync_fifo_8x8
+[2026-04-03 08:18:32] 2026-04-03 08:18:32 Generating Verilog code for description 147
+[2026-04-03 08:18:50] 2026-04-03 08:18:50 Verilog code has been saved to ../log2verilog_round3/sync_fifo_8x8/sync_fifo_8x8.v
+[2026-04-03 08:18:50] 2026-04-03 08:18:50 Carrying forward already clean module sequence_generator
+[2026-04-03 08:18:51] 2026-04-03 08:18:51 Processing Module 149/160: traffic_light
+[2026-04-03 08:18:51] 2026-04-03 08:18:51 Generating Verilog code for description 149
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Verilog code has been saved to ../log2verilog_round3/traffic_light/traffic_light.v
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Carrying forward already clean module irrigation_controller
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Carrying forward already clean module demux_1to4
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Carrying forward already clean module gray_code_synchronizer_4bit
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Carrying forward already clean module binary_counter_8bit
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Carrying forward already clean module spi_master_8bit
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Processing Module 155/160: digital_clock_controller
+[2026-04-03 08:19:08] 2026-04-03 08:19:08 Generating Verilog code for description 155
+[2026-04-03 08:19:52] 2026-04-03 08:19:52 Verilog code has been saved to ../log2verilog_round3/digital_clock_controller/digital_clock_controller.v
+[2026-04-03 08:19:52] 2026-04-03 08:19:52 Processing Module 156/160: fir_highpass_4tap
+[2026-04-03 08:19:52] 2026-04-03 08:19:52 Generating Verilog code for description 156
+[2026-04-03 08:20:47] 2026-04-03 08:20:47 Verilog code has been saved to ../log2verilog_round3/fir_highpass_4tap/fir_highpass_4tap.v
+[2026-04-03 08:20:47] 2026-04-03 08:20:47 Carrying forward already clean module encoder_8to3
+[2026-04-03 08:20:47] 2026-04-03 08:20:47 Carrying forward already clean module security_alarm
+[2026-04-03 08:20:47] 2026-04-03 08:20:47 Carrying forward already clean module washing_machine_controller
+[2026-04-03 08:20:47] 2026-04-03 08:20:47 Carrying forward already clean module decoder_2to4

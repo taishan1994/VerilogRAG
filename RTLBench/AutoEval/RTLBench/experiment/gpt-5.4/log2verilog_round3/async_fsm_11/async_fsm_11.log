@@ -1,0 +1,42 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time =                    0, in = 0, out = x
+Time =                 2000, in = 0, out = 0
+Time =                10000, in = 1, out = 0
+Time =                12000, in = 1, out = 1
+Time =                13000, in = 1, out = 0
+Error at time                15000: in = 1, out = 0 (expected 1)
+Error at time                30000: in = 1, out = 0 (expected 1)
+Time =                40000, in = 0, out = 0
+Time =                70000, in = 1, out = 0
+Time =                72000, in = 1, out = 1
+Time =                73000, in = 1, out = 0
+Error at time                75000: in = 1, out = 0 (expected 1)
+Error at time                90000: in = 1, out = 0 (expected 1)
+Time =               100000, in = 0, out = 0
+Time =               130000, in = 1, out = 0
+Time =               132000, in = 1, out = 1
+Time =               133000, in = 1, out = 0
+Error at time               150000: in = 1, out = 0 (expected 1)
+Time =               160000, in = 0, out = 0
+Time =               175000, in = 1, out = 0
+Time =               177000, in = 1, out = 1
+Time =               178000, in = 1, out = 0
+Time =               205000, in = 0, out = 0
+Error at time               210000: in = 0, out = 0 (expected 1)
+Time =               220000, in = 1, out = 0
+Time =               222000, in = 1, out = 1
+Time =               223000, in = 1, out = 0
+Time =               250000, in = 0, out = 0
+Time =               265000, in = 1, out = 0
+Time =               267000, in = 1, out = 1
+Time =               268000, in = 1, out = 0
+Error: Continuous 1's test failed - out = 0 (expected 1)
+Time =               302000, in = 0, out = 0
+Time =               304000, in = 1, out = 0
+Time =               306000, in = 1, out = 1
+Time =               307000, in = 1, out = 0
+Exist Function Error
+tb_async_fsm_11.v:85: $finish called at 309000 (1ps)

@@ -1,0 +1,6 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+No Function Error
+tb_dec_to_bcd.v:44: $finish called at 160000 (1ps)

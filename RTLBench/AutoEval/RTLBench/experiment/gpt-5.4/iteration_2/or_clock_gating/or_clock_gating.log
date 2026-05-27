@@ -1,0 +1,16 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Time=0: clk=0, en=0, gclk=0
+Time=5000: clk=1, en=0, gclk=1
+Time=10000: clk=0, en=1, gclk=1
+Time=15000: clk=1, en=1, gclk=1
+Time=20000: clk=0, en=0, gclk=0
+Time=25000: clk=1, en=0, gclk=1
+Time=30000: clk=0, en=1, gclk=1
+No Function Error
+Time=35000: clk=1, en=1, gclk=1
+Time=40000: clk=0, en=1, gclk=1
+tb_or_clock_gating.v:66: $finish called at 45000 (1ps)
+Time=45000: clk=1, en=1, gclk=1

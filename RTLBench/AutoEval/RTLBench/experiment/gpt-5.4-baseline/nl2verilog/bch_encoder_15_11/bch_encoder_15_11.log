@@ -1,0 +1,48 @@
+## Syntax Result:
+No Syntax Error
+
+## Function Result:
+Error at test case 2: All ones
+Input: 11111111111
+Expected: 001111111111111, Got: 111111111111111
+Error at test case 3: Alternating bits
+Input: 10101010101
+Expected: 101110101010101, Got: 101010101011011
+Error at test case 4: Random pattern
+Input: 11010010110
+Expected: 110111010010110, Got: 110100101100101
+Error at test case 5: Bit 0 set
+Input: 00000000001
+Expected: 111100000000001, Got: 000000000010011
+Error at test case 5: Bit 1 set
+Input: 00000000010
+Expected: 111100000000010, Got: 000000000100110
+Error at test case 5: Bit 2 set
+Input: 00000000100
+Expected: 111100000000100, Got: 000000001001100
+Error at test case 5: Bit 3 set
+Input: 00000001000
+Expected: 011100000001000, Got: 000000010001011
+Error at test case 5: Bit 4 set
+Input: 00000010000
+Expected: 101100000010000, Got: 000000100000101
+Error at test case 5: Bit 5 set
+Input: 00000100000
+Expected: 110100000100000, Got: 000001000001010
+Error at test case 5: Bit 6 set
+Input: 00001000000
+Expected: 011000001000000, Got: 000010000000111
+Error at test case 5: Bit 7 set
+Input: 00010000000
+Expected: 101100010000000, Got: 000100000001110
+Error at test case 5: Bit 8 set
+Input: 00100000000
+Expected: 110100100000000, Got: 001000000001111
+Error at test case 5: Bit 9 set
+Input: 01000000000
+Expected: 011001000000000, Got: 010000000001101
+Error at test case 5: Bit 10 set
+Input: 10000000000
+Expected: 101110000000000, Got: 100000000001001
+Exist Function Error
+tb_bch_encoder_15_11.v:91: $finish called at 150000 (1ps)

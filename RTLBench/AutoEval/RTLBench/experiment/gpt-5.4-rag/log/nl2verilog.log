@@ -1,0 +1,224 @@
+[2026-04-02 03:25:09] Loaded RAG index with 40755 vectors
+[2026-04-02 03:25:09] Total of 160 modules
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module fft_8pt_8bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module aes_encrypt_128
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module sort_asc_4
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module spi_master_32bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module ddc_32bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module async_fifo_8x8
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module uart_tx_32bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module spi_master_16bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module encoder_4to2
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module or_clock_gating
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module half_adder
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module i2c_master_8bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module ring_counter_16bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module fan_controller
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module lcm_8bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module siso_shift_reg_4bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module async_reset_sync_release
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module sync_fsm_110
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module multicycle_multiplier_16bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module fp_adder_32bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module pipeline_fft_8pt
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Skipping already processed module cnn_accelerator
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Processing Module 23/160: signed_divider_8bit
+[2026-04-02 03:25:09] 2026-04-02 03:25:09 Generating Verilog code for description 23
+[2026-04-02 03:25:09] Performing RAG retrieval...
+[2026-04-02 03:25:10] Skipping example 3: too long (4616501 chars)
+[2026-04-02 03:25:10] Skipping example 4: too long (2011 chars)
+[2026-04-02 03:25:45] 2026-04-02 03:25:45 Verilog code has been saved to ../nl2verilog/signed_divider_8bit/signed_divider_8bit.v
+[2026-04-02 03:25:45] 2026-04-02 03:25:45 Skipping already processed module or_gate_32bit
+[2026-04-02 03:25:45] 2026-04-02 03:25:45 Processing Module 25/160: tmr_voter_8bit
+[2026-04-02 03:25:45] 2026-04-02 03:25:45 Generating Verilog code for description 25
+[2026-04-02 03:25:45] Performing RAG retrieval...
+[2026-04-02 03:25:57] 2026-04-02 03:25:57 Verilog code has been saved to ../nl2verilog/tmr_voter_8bit/tmr_voter_8bit.v
+[2026-04-02 03:25:57] 2026-04-02 03:25:57 Processing Module 26/160: multicycle_divider_16bit
+[2026-04-02 03:25:57] 2026-04-02 03:25:57 Generating Verilog code for description 26
+[2026-04-02 03:25:57] Performing RAG retrieval...
+[2026-04-02 03:25:58] Skipping example 1: too long (2101 chars)
+[2026-04-02 03:25:58] Skipping example 2: too long (2011 chars)
+[2026-04-02 03:26:32] 2026-04-02 03:26:32 Verilog code has been saved to ../nl2verilog/multicycle_divider_16bit/multicycle_divider_16bit.v
+[2026-04-02 03:26:32] 2026-04-02 03:26:32 Processing Module 27/160: sram_8x8
+[2026-04-02 03:26:32] 2026-04-02 03:26:32 Generating Verilog code for description 27
+[2026-04-02 03:26:32] Performing RAG retrieval...
+[2026-04-02 03:26:33] Skipping example 3: too long (2568 chars)
+[2026-04-02 03:26:33] Skipping example 4: too long (2568 chars)
+[2026-04-02 03:26:33] Skipping example 5: too long (2568 chars)
+[2026-04-02 03:26:39] 2026-04-02 03:26:39 Verilog code has been saved to ../nl2verilog/sram_8x8/sram_8x8.v
+[2026-04-02 03:26:39] 2026-04-02 03:26:39 Processing Module 28/160: uart_tx_16bit
+[2026-04-02 03:26:39] 2026-04-02 03:26:39 Generating Verilog code for description 28
+[2026-04-02 03:26:39] Performing RAG retrieval...
+[2026-04-02 03:26:40] Skipping example 2: too long (3606 chars)
+[2026-04-02 03:26:40] Skipping example 3: too long (4859 chars)
+[2026-04-02 03:26:40] Skipping example 4: too long (4859 chars)
+[2026-04-02 03:26:40] Skipping example 5: too long (4859 chars)
+[2026-04-02 03:27:11] 2026-04-02 03:27:11 Verilog code has been saved to ../nl2verilog/uart_tx_16bit/uart_tx_16bit.v
+[2026-04-02 03:27:11] 2026-04-02 03:27:11 Processing Module 29/160: wallace_multiplier_32bit
+[2026-04-02 03:27:11] 2026-04-02 03:27:11 Generating Verilog code for description 29
+[2026-04-02 03:27:11] Performing RAG retrieval...
+[2026-04-02 03:27:12] Skipping example 1: too long (107507 chars)
+[2026-04-02 03:27:12] Skipping example 2: too long (107507 chars)
+[2026-04-02 03:27:12] Skipping example 3: too long (107507 chars)
+[2026-04-02 03:27:48] 2026-04-02 03:27:48 Verilog code has been saved to ../nl2verilog/wallace_multiplier_32bit/wallace_multiplier_32bit.v
+[2026-04-02 03:27:48] 2026-04-02 03:27:48 Processing Module 30/160: full_subtractor
+[2026-04-02 03:27:48] 2026-04-02 03:27:48 Generating Verilog code for description 30
+[2026-04-02 03:27:48] Performing RAG retrieval...
+[2026-04-02 03:27:51] 2026-04-02 03:27:51 Verilog code has been saved to ../nl2verilog/full_subtractor/full_subtractor.v
+[2026-04-02 03:27:51] 2026-04-02 03:27:51 Processing Module 31/160: rom_8x8
+[2026-04-02 03:27:51] 2026-04-02 03:27:51 Generating Verilog code for description 31
+[2026-04-02 03:27:51] Performing RAG retrieval...
+[2026-04-02 03:27:51] Skipping example 1: too long (14166 chars)
+[2026-04-02 03:27:51] Skipping example 2: too long (14166 chars)
+[2026-04-02 03:27:51] Skipping example 3: too long (14166 chars)
+[2026-04-02 03:27:56] 2026-04-02 03:27:56 Verilog code has been saved to ../nl2verilog/rom_8x8/rom_8x8.v
+[2026-04-02 03:27:56] 2026-04-02 03:27:56 Processing Module 32/160: crc8
+[2026-04-02 03:27:56] 2026-04-02 03:27:56 Generating Verilog code for description 32
+[2026-04-02 03:27:56] Performing RAG retrieval...
+[2026-04-02 03:28:08] 2026-04-02 03:28:08 Verilog code has been saved to ../nl2verilog/crc8/crc8.v
+[2026-04-02 03:28:08] 2026-04-02 03:28:08 Processing Module 33/160: heart_rate_monitor
+[2026-04-02 03:28:08] 2026-04-02 03:28:08 Generating Verilog code for description 33
+[2026-04-02 03:28:08] Performing RAG retrieval...
+[2026-04-02 03:28:09] Skipping example 4: too long (2255 chars)
+[2026-04-02 03:28:09] Skipping example 5: too long (2255 chars)
+[2026-04-02 03:28:38] 2026-04-02 03:28:38 Verilog code has been saved to ../nl2verilog/heart_rate_monitor/heart_rate_monitor.v
+[2026-04-02 03:28:38] 2026-04-02 03:28:38 Processing Module 34/160: jk_ff
+[2026-04-02 03:28:38] 2026-04-02 03:28:38 Generating Verilog code for description 34
+[2026-04-02 03:28:38] Performing RAG retrieval...
+[2026-04-02 03:28:43] 2026-04-02 03:28:43 Verilog code has been saved to ../nl2verilog/jk_ff/jk_ff.v
+[2026-04-02 03:28:43] 2026-04-02 03:28:43 Processing Module 35/160: auto_door_controller
+[2026-04-02 03:28:43] 2026-04-02 03:28:43 Generating Verilog code for description 35
+[2026-04-02 03:28:43] Performing RAG retrieval...
+[2026-04-02 03:28:43] Skipping example 1: too long (8824 chars)
+[2026-04-02 03:28:43] Skipping example 3: too long (5640 chars)
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Verilog code has been saved to ../nl2verilog/auto_door_controller/auto_door_controller.v
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module and_clock_gating
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module data_minus
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bin_to_bcd_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module moore_fsm_101
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module simple_taxi_meter
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module pipelined_cordic_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module booth_multiplier_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bch_encoder_15_11
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module cordic_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module reset_1bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fir_lowpass_4tap
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module factory_temp_monitor
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module lfsr_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sqrt_32bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module assembly_line_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module smart_curtain_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bin_to_gray_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module pipo_shift_reg_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module unsigned_divider_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bcd_to_7seg
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module d_ff_en
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module not_gate
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bit_comparator
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fp_adder_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mag_comparator_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module pipelined_adder_16bit_4stage
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module nor_gate
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module and_gate_32bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module temp_sensor_interface
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module ddc_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mux_2to1_32bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module reset_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module i2c_slave_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fft_8pt_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mealy_fsm_101
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module iot_node_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module single_pulse_generator
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module or_gate
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module dec_to_bcd
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module smart_door_lock
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module div2
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module elevator_controller_4floor
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module dram_8x8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module t_ff
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module parking_lot_manager
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module async_fsm_11
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module div3
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module div1_5
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mux_4to1_32bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module gray_counter_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module cdc_data_transfer_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module johnson_counter_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module decoder_3to8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module water_pump_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module comb_multiplier_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module endian_conver
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module gray_to_bin_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module full_adder
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module hamming_encoder_12bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mux_2to1
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mux_4to1
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sha256
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module rice_cooker_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module ring_fifo_8x8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module bcd_counter_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module clock_gating
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module edge_detect
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module ddc_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module cordic_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module demux_1to4_en
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module dualport_fifo_8x8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module handshake
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module restoring_divider_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module parity_checker_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module piso_shift_reg_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module crc16
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module two_stage_synchronizer
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fp_adder_64bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module risc_alu_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module up_down_counter_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module pedometer_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module xor_gate
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module d_ff
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module cla_adder_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sr_ff
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module uart_tx_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module round_robin_arbiter_4
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module demux_1to16
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module smoke_detector_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module half_subtractor
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sort_desc_4
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module and_gate_4input
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fp_multiplier_32bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module hamming_decoder_12bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module array_multiplier_4bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module xnor_gate
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module vend_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module phone_billing
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module mcd_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module gpio_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module eq_comparator_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module decoder_2to4_en
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module demux_1to8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module watchdog_16bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module smart_light_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module decoder_4to16
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module rs_encoder_15_11
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module pipeline_reg_3stage_8bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module fixed_priority_arbiter_4
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module gpio_1bit
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module subway_ticket_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sync_fifo_8x8
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module sequence_generator
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Skipping already processed module traffic_light
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Processing Module 150/160: irrigation_controller
+[2026-04-02 03:29:00] 2026-04-02 03:29:00 Generating Verilog code for description 150
+[2026-04-02 03:29:00] Performing RAG retrieval...
+[2026-04-02 03:29:00] Skipping example 1: too long (15626721 chars)
+[2026-04-02 03:29:00] Skipping example 3: too long (1880942 chars)
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Verilog code has been saved to ../nl2verilog/irrigation_controller/irrigation_controller.v
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module demux_1to4
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module gray_code_synchronizer_4bit
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module binary_counter_8bit
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module spi_master_8bit
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module digital_clock_controller
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module fir_highpass_4tap
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module encoder_8to3
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module security_alarm
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module washing_machine_controller
+[2026-04-02 03:29:16] 2026-04-02 03:29:16 Skipping already processed module decoder_2to4
